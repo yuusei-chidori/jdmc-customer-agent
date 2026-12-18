@@ -1,0 +1,6 @@
+{
+  "knowledge_version": "2026-11-01",
+  "snapshot_date": "2026-11-01",
+  "source_catalog": "eval/datasets/source_catalog.json",
+  "notes": "架空の百貨店「JDMC百貨店」（東京都みどり区みどり野）の知識ベース。店舗・ブランド・催事・周辺施設・電話番号はすべて架空で、実在の店舗とは関係ない。欠落情報は推測しない。"
+}

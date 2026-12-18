@@ -1,0 +1,2347 @@
+[
+  {
+    "event_id": "event_20260911_148",
+    "title": "2026年秋のJDMC感謝会",
+    "start_date": "2026-09-11",
+    "end_date": "2026-09-12",
+    "venue": "各階",
+    "description": "キャンペーン|その他 JDMC百貨店各階 2026年 秋のJDMC感謝会 9月11日(金) 午前11時-午後8時30分",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_001"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260311_036",
+    "title": "JDMCの地域共創",
+    "start_date": "2026-03-11",
+    "end_date": "2026-03-24",
+    "venue": "JDMC百貨店（全館キャンペーン）",
+    "description": "キャンペーン  | その他 日本の春×CITY CREATIVE SALON 2026年3月11日(水)―24日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_002"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260722_123",
+    "title": "JDMCの地域共創 ~みどり野の夏~",
+    "start_date": "2026-07-22",
+    "end_date": "2026-08-18",
+    "venue": "JDMC百貨店（全館キャンペーン）",
+    "description": "キャンペーン  | その他 JDMCの地域共創 ~みどり野の夏~ 2026年7月22日(水) - 8月18日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_010"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260121_012",
+    "title": "暮らしの抽選会",
+    "start_date": "2026-01-21",
+    "end_date": "2026-01-27",
+    "venue": "7F",
+    "description": "その他|リビング・ホビー 1月21日(水)-27日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_008"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260708_116",
+    "title": "暮らしの抽選会",
+    "start_date": "2026-07-08",
+    "end_date": "2026-07-14",
+    "venue": "7F",
+    "description": "その他|リビング・ホビー 7月8日(水)-14日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_009"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260114_007",
+    "title": "JDMCクレジットカード 2026年キャンペーン",
+    "start_date": "2026-01-14",
+    "end_date": "2026-03-10",
+    "venue": "JDMC百貨店（全館キャンペーン）",
+    "description": "キャンペーン|その他 JDMCクレジットカード ご入会キャンペーン 2026年1月14日(水)-3月10日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_004"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260513_077",
+    "title": "JDMCクレジットカードご入会キャンペーン",
+    "start_date": "2026-05-13",
+    "end_date": "2026-07-21",
+    "venue": "JDMC百貨店（全館キャンペーン）",
+    "description": "キャンペーン|その他 JDMCクレジットカード ご入会キャンペーン 2026年5月13日(水)-7月21日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_004"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260826_136",
+    "title": "JDMCクレジットカードご入会キャンペーン",
+    "start_date": "2026-08-26",
+    "end_date": "2027-01-31",
+    "venue": "JDMC百貨店（全館キャンペーン）",
+    "description": "キャンペーン|その他 JDMCクレジットカード ご入会キャンペーン 2026年8月26日(水)-2027年1月31日(日)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_004"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260204_021",
+    "title": "JDMCポイントカード ポイント2倍キャンペーン",
+    "start_date": "2026-02-04",
+    "end_date": "2026-02-14",
+    "venue": "JDMC百貨店（全館キャンペーン）",
+    "description": "キャンペーン その他 JDMCポイントカード ポイント2倍 2026年2月4日(水)ー2月14日(土) 期間中、JDMCポイントカードを対象売場でのご利用でポイント2倍に。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_005"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260311_037",
+    "title": "【JDMC百貨店】ポイント2倍キャンペーン",
+    "start_date": "2026-03-11",
+    "end_date": "2026-03-24",
+    "venue": "JDMC百貨店（全館キャンペーン）",
+    "description": "キャンペーン その他 JDMCポイントカード全館ポイント2倍 2026年3月11日(水)ー24日(火) このキャンペーンは終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_006"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260520_082",
+    "title": "【JDMC百貨店】ポイント2倍キャンペーン",
+    "start_date": "2026-05-20",
+    "end_date": "2026-06-02",
+    "venue": "JDMC百貨店（全館キャンペーン）",
+    "description": "キャンペーン その他 JDMCポイントカード全館ポイント2倍 2026年5月20日(水)ー6月2日(火) 食品・飲食も!",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_007"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260415_056",
+    "title": "みんなの!JDMC百貨店大賞2026 投票キャンペーン",
+    "start_date": "2026-04-15",
+    "end_date": "2026-06-30",
+    "venue": "JDMC百貨店（全館キャンペーン）",
+    "description": "その他 「みんなの!JDMC百貨店 大賞 2026」投票キャンペーン 2026年4月15日(水)ー 6月30日(火) *本イベントは終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_003"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260317_042",
+    "title": "原作デビュー30周年記念 こぐまのメープルさん展",
+    "start_date": "2026-03-17",
+    "end_date": "2026-04-13",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会|その他 原作デビュー30周年記念 こぐまのメープルさん展",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_011"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260121_013",
+    "title": "第41回 みどり区私立小学校児童作品展「みて、つくったよ」",
+    "start_date": "2026-01-21",
+    "end_date": "2026-01-26",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会 | 美術 第 41回 みどり区私立小学校児童作品展 「みて、つくったよ」 ~子どもたちの表現を色と形で~ 2026年1月21日(水) ー 26日(月)| 入場料無料",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_012"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260708_117",
+    "title": "大佛師 杉浦慶雲公房 佛像彫刻展",
+    "start_date": "2026-07-08",
+    "end_date": "2026-07-13",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会|その他 大佛師 杉浦慶雲工房 佛像彫刻展 2026年7月8日(水) ー 13日(月)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_013"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260422_063",
+    "title": "「ガラガラドン」Animation Works展",
+    "start_date": "2026-04-22",
+    "end_date": "2026-05-11",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会|その他 「ガラガラドン」 Animation Works展 2026年4月22日(水)―5月11日(月)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_014"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260218_027",
+    "title": "第797回 デザインギャラリーJ企画展",
+    "start_date": "2026-02-18",
+    "end_date": "2026-04-13",
+    "venue": "7F デザインギャラリーJ",
+    "description": "展覧会 その他 第797回デザインギャラリーJ企画展 案内状でふりかえるデザインギャラリーJのあゆみ",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_015"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261030_174",
+    "title": "ブレイズクラウン×鋼鉄列車のカガリビ展",
+    "start_date": "2026-10-30",
+    "end_date": "2026-11-23",
+    "venue": "けやき通り館 2F ミドリノミライミュージアム",
+    "description": "展覧会|その他 2026年10月30日(金)ー11月23日(祝・月) | 全日日時指定制",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_016"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260813_132",
+    "title": "白銀の錬成師×黄昏のちぎり展",
+    "start_date": "2026-08-13",
+    "end_date": "2026-09-02",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会|その他 2026年8月13日(木)ー9月2日(水)  | 全日日時指定制",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_017"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260129_019",
+    "title": "8Fイベントスクエア:箱膳屋「木と共に暮らすII」1/29~2/2",
+    "start_date": "2026-01-29",
+    "end_date": "2026-02-02",
+    "venue": "8F イベントスクエア",
+    "description": "箱膳屋・ヴェルクマイスター 「木と共に暮らすII」 2026年1月29日(木) - 2月2日(月)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_018"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260617_102",
+    "title": "10周年記念 あさぎりみお展",
+    "start_date": "2026-06-17",
+    "end_date": "2026-06-29",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会|その他 2026年6月17日(水)―29日(月) | 一部日時指定制",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_019"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260925_156",
+    "title": "リーナ・ルンドベリ 追悼展",
+    "start_date": "2026-09-25",
+    "end_date": "2026-10-12",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会|その他 リーナ・ルンドベリの創作とその源泉をたどる",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_020"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260722_124",
+    "title": "マンガ【きらめきの子】展 -星のミチシルベ-",
+    "start_date": "2026-07-22",
+    "end_date": "2026-08-11",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会|その他 2026年7月22日(水)ー8月11日(祝・火) | 一部日時指定制",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_021"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261229_177",
+    "title": "月刊絵本「おはなしのたね」70周年記念展",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-18",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会|その他 絵本の世界を見て遊べる 月刊絵本おはなしのたね70周年記念展",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_022"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261002_158",
+    "title": "ZONE.9の世界展 -翡翠とカラスの軌跡をたどる旅-",
+    "start_date": "2026-10-02",
+    "end_date": "2026-10-26",
+    "venue": "けやき通り館 2F ミドリノミライミュージアム",
+    "description": "展覧会|その他 2026年10月2日(金)ー26日(月) | 一部日時指定制",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_023"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260722_125",
+    "title": "「おさんぽ子クジラ展 ようこSEAツアー」開催",
+    "start_date": "2026-07-22",
+    "end_date": "2026-08-11",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会|その他 おさんぽ子クジラ展 ようこSEAツアー 2026年7月22日(水)ー8月11日(祝・火) | 一部日時指定制",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_024"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260813_133",
+    "title": "こざるのピピン展 ~きみといっしょで毎日わくわく~",
+    "start_date": "2026-08-13",
+    "end_date": "2026-08-25",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会|その他 2026年8月13日(木)―8月25日(火)  | 一部日時指定制",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_025"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260827_139",
+    "title": "ゆるりぐま ポカポカミラクルワンダーランド",
+    "start_date": "2026-08-27",
+    "end_date": "2026-09-02",
+    "venue": "8F イベントスクエア",
+    "description": "期間限定ショップ|その他 2026年8月27日(木)ー9月2日(水) | 入場無料/一部日時指定制",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_026"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260603_092",
+    "title": "悪女令嬢の裏の顔展",
+    "start_date": "2026-06-03",
+    "end_date": "2026-06-15",
+    "venue": "8F イベントスクエア",
+    "description": "展覧会|その他 2026年6月3日(水) ー 15日(月) | 一部日時指定制",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_027"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260225_029",
+    "title": "あなたの1台に出会う。第54回 世界のクラシックカメラ市 in JDMC百貨店 2026",
+    "start_date": "2026-02-25",
+    "end_date": "2026-03-02",
+    "venue": "8F イベントスクエア",
+    "description": "期間限定ショップ|リビング・ホビー 第54回 世界のクラシックカメラ市 2026年2月25日(水)ー3月2日(月)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_028"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260826_137",
+    "title": "オータム コスメティック フェア 2026",
+    "start_date": "2026-08-26",
+    "end_date": "2026-09-15",
+    "venue": "1F 化粧品 / jdmc-dept.example",
+    "description": "~Color on You~ 2026年8月26日(水)-9月15日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_029"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260805_131",
+    "title": "ビューティー&ウェルネスフェア2026 サマー",
+    "start_date": "2026-08-05",
+    "end_date": "2026-08-05",
+    "venue": "7F 美と健康",
+    "description": "ビューティー&ウェルネスフェア 2026 サマー 2026年8月5日(水)一9月1日(火) 午前11時-午後8時",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_030"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260520_083",
+    "title": "JDMC百貨店「きれいになるビアガーデン」2026",
+    "start_date": "2026-05-20",
+    "end_date": "2026-09-30",
+    "venue": "屋上",
+    "description": "R 屋上 その他|レストラン・喫茶 きれいになるビアガーデン 2026年5月20日(水)-9月30日(水)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_031"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260904_145",
+    "title": "第55回 世界のクラシックカメラ市 2026",
+    "start_date": "2026-09-04",
+    "end_date": "2026-09-09",
+    "venue": "8F イベントスクエア",
+    "description": "期間限定ショップ|リビング・ホビー 第55回 世界のクラシックカメラ市 2026年9月4日(金)ー9月9日(水)※最終日午後5時閉場",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_032"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260401_049",
+    "title": "みどり野 香り 物語り",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "venue": "1F 化粧品 /",
+    "description": "スペース・オブ・ミドリノ 4月1日(水)-7日(火) 2026年3月25日(水)-4月7日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_033"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260617_103",
+    "title": "Midorino Creators’s Relay",
+    "start_date": "2026-06-17",
+    "end_date": "2026-06-17",
+    "venue": "7F ときどきギャラリー・遊びのギャラリーJ・デザインギャラリーJ・デザインコレクションイベントスペース",
+    "description": "Midorino Creators' Relay 2026年6月17日(水)‐7月14日(火) *遊びのギャラリーJ・ときどきギャラリー",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_038"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261021_166",
+    "title": "【JDMC百貨店】「みどり野のきもの」市",
+    "start_date": "2026-10-21",
+    "end_date": "2026-10-26",
+    "venue": "8F イベントスクエア",
+    "description": "「みどり野のきもの」市 10月21日(水)―26日(月) ※午前11時-午後8時",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_039"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260218_028",
+    "title": "第四回 全国伝統的工芸品祭「みどり野名匠市」",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-23",
+    "venue": "8F イベントスクエア",
+    "description": "期間限定ショップ | その他 第四回 全国伝統的工芸品祭 みどり野名匠市",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_040"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260512_076",
+    "title": "JDMC百貨店「みどり野の男」市",
+    "start_date": "2026-05-12",
+    "end_date": "2026-05-18",
+    "venue": "8F イベントスクエア",
+    "description": "「みどり野の男」市 2026年5月12日(火)-18日(月) 午前11時-午後8時",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_041"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261013_164",
+    "title": "「みどり野の男」市",
+    "start_date": "2026-10-13",
+    "end_date": "2026-10-19",
+    "venue": "8F イベントスクエア",
+    "description": "2026年10月13日(火)-19日(月) 午前11時-午後8時",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_042"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260513_078",
+    "title": "GLASSES & NOTES",
+    "start_date": "2026-05-13",
+    "end_date": "2026-05-26",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "GLASSES & NOTESーCITY SUMMER― 2026年5月13日(水)-26日(火) このイベントは終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_034"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260701_112",
+    "title": "インテリアフェア 2026",
+    "start_date": "2026-07-01",
+    "end_date": "2026-07-06",
+    "venue": "8F イベントスクエア",
+    "description": "その他|リビング・ホビー インテリアフェア 2026年7月1日(水)-6日(月)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_035"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261028_167",
+    "title": "JDMC創業記念「JDMC Anniversary Weeks 2026」",
+    "start_date": "2026-10-28",
+    "end_date": "2026-11-10",
+    "venue": "各階",
+    "description": "JDMC Anniversary Weeks 2026年10月28日(水) ー 11月10日(火) 感謝を込めた限定品や各種イベントを館内で展開します。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_037"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260617_104",
+    "title": "JDMCの地域共創~日本の夏~",
+    "start_date": "2026-06-17",
+    "end_date": "2026-07-14",
+    "venue": "JDMC百貨店（全館キャンペーン）",
+    "description": "キャンペーン  | その他 JDMCの地域共創 ~日本の夏~ 2026年6月17日(水) - 7月14日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_036"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260527_087",
+    "title": "雲澄工房のうつわ展",
+    "start_date": "2026-05-27",
+    "end_date": "2026-06-02",
+    "venue": "7F テーブルライフ",
+    "description": "「雲澄工房のうつわ展」 開催のお知らせ 2026年5月27日(水) ー 6月2日(火) (※最終日午後5時閉場)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_043"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260318_044",
+    "title": "スプリングパレット~春を彩るファッション~",
+    "start_date": "2026-03-18",
+    "end_date": "2026-03-24",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "スプリングパレット ~春を彩るファッション~ 2026年3月18日(水) ー 24日(火) ※このイベントは終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_044"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260204_022",
+    "title": "スプリングコスメティックフェア2026",
+    "start_date": "2026-02-04",
+    "end_date": "2026-02-04",
+    "venue": "1F 化粧品 / jdmc-dept.example",
+    "description": "スプリング コスメティック フェア 2026 ~Bloom in Motion~ 2026年2月4日(水)— 3月10日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_045"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260325_046",
+    "title": "春のクリエイターズフェア",
+    "start_date": "2026-03-25",
+    "end_date": "2026-03-31",
+    "venue": "1Fスペース・オブ・ミドリノ",
+    "description": "2026年3月25日(水)-31日(火) 本イベントは終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_046"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260415_057",
+    "title": "サマー コスメティック フェア 2026",
+    "start_date": "2026-04-15",
+    "end_date": "2026-05-26",
+    "venue": "1F 化粧品 / jdmc-dept.example",
+    "description": "~Sunlit Summer~ 2026年4月15日(水)-5月26日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_047"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260415_058",
+    "title": "第7回 みどり野・暮らしの商店街",
+    "start_date": "2026-04-15",
+    "end_date": "2026-04-20",
+    "venue": "8F イベントスクエア",
+    "description": "2026年4月15日(水)ー20日(月) 最終日午後5時閉場",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_048"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260527_088",
+    "title": "MIDORINOの百傘会2026",
+    "start_date": "2026-05-27",
+    "end_date": "2026-06-16",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "MIDORINOの百傘会 2026年5月27日(水)-6月16日(火) 本イベントは終了いたしました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_049"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260225_030",
+    "title": "ワールドジュエリーフォーラム",
+    "start_date": "2026-02-25",
+    "end_date": "2026-03-05",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "2026年2月25日(水)-3月5日(木) 本イベントは終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_050"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260819_134",
+    "title": "ワールドジュエリーフォーラム 2026",
+    "start_date": "2026-08-19",
+    "end_date": "2026-08-25",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "ワールドジュエリーフォーラム 2026年8月19日(水)-25日(火) ※終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_051"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260103_001",
+    "title": "~JDMC百貨店 新春特別企画~ JDMCの招福袋",
+    "start_date": "2026-01-03",
+    "end_date": "2026-01-03",
+    "venue": "B2F ライブキッチン",
+    "description": "~JDMC百貨店 新春特別企画~ JDMCの招福袋 1月3日(土)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_052"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260104_004",
+    "title": "年始の行事食",
+    "start_date": "2026-01-04",
+    "end_date": "2026-01-06",
+    "venue": "B2F ライブキッチン",
+    "description": "1月4日(日)ー1月6日(火) ※イベントは終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_053"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260107_005",
+    "title": "<三津輪屋>特別販売会",
+    "start_date": "2026-01-07",
+    "end_date": "2026-01-20",
+    "venue": "B2F ライブキッチン",
+    "description": "1月7日(水)ー1月20日(火) ※イベントは終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_054"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260520_084",
+    "title": "MOTTAI特集",
+    "start_date": "2026-05-20",
+    "end_date": "2026-05-26",
+    "venue": "B2F ライブキッチン",
+    "description": "2026年5月20日(水) ー 5月26日(火) <MOTTAI>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_055"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260527_089",
+    "title": "発酵特集2026",
+    "start_date": "2026-05-27",
+    "end_date": "2026-06-09",
+    "venue": "B2F ライブキッチン",
+    "description": "発酵特集 2026年5月27日(水) ー 6月9日(火) <こうじのね>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_056"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260610_097",
+    "title": "ヘルシー特集 2026",
+    "start_date": "2026-06-10",
+    "end_date": "2026-06-23",
+    "venue": "B2F ライブキッチン",
+    "description": "ヘルシー特集 2026年6月10日(水) ー 23日(火) <Fibrio>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_057"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260624_108",
+    "title": "夏の涼味特集",
+    "start_date": "2026-06-24",
+    "end_date": "2026-06-30",
+    "venue": "B2F ライブキッチン",
+    "description": "2026年6月24日(水) ー 30日(火) <越後竹田屋>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_058"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260701_113",
+    "title": "富山フェア 2026",
+    "start_date": "2026-07-01",
+    "end_date": "2026-07-07",
+    "venue": "B2F ライブキッチン",
+    "description": "富山フェア 2026年7月1日(水) ー 7日(火) <立山グリーンファーム>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_059"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260708_118",
+    "title": "ビューティー特集",
+    "start_date": "2026-07-08",
+    "end_date": "2026-07-14",
+    "venue": "B2F ライブキッチン",
+    "description": "2026年7月8日(水) ー 14日(火) <TsuyuLab>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_060"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260729_129",
+    "title": "マルトキジュース特集",
+    "start_date": "2026-07-29",
+    "end_date": "2026-08-04",
+    "venue": "B2F ライブキッチン",
+    "description": "2026年7月29日(水) ー 8月4日(火) <Hart & Co.>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_061"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261028_168",
+    "title": "高知フェア",
+    "start_date": "2026-10-28",
+    "end_date": "2026-11-10",
+    "venue": "B2F ライブキッチン",
+    "description": "2026年10月28日(水) ー 11月10日(火) <ヤマノベ農場>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_062"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260429_067",
+    "title": "MIDORINO食の縁日2026",
+    "start_date": "2026-04-29",
+    "end_date": "2026-05-05",
+    "venue": "B2F ライブキッチン",
+    "description": "MIDORINO 食の縁日 2026年4月29日(祝・水) ー 5月5日(祝・火) <浜田海苔>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_063"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261014_165",
+    "title": "〈森田つるや〉POP UP STORE",
+    "start_date": "2026-10-14",
+    "end_date": "2026-10-27",
+    "venue": "B2F ライブキッチン",
+    "description": "<森田つるや> 2026年 10月14日(水) ー 27日(火) <森田つるや>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_064"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260211_024",
+    "title": "長崎を感じるグルメフェア",
+    "start_date": "2026-02-11",
+    "end_date": "2026-02-17",
+    "venue": "B1F 食品催場",
+    "description": "長崎を味わうグルメフェア 2026年2月11日 (祝・水) ー 2月17日(火) <潮見堂>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_065"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260311_038",
+    "title": "桜フェア",
+    "start_date": "2026-03-11",
+    "end_date": "2026-03-31",
+    "venue": "B2F ライブキッチン",
+    "description": "※イベントは終了いたしました。 2026年3月11日(水) ー 3月31日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_066"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260506_073",
+    "title": "新緑フェア 2026",
+    "start_date": "2026-05-06",
+    "end_date": "2026-05-19",
+    "venue": "B2F ライブキッチン",
+    "description": "新緑フェア 2026年5月6日(水) ー 5月19日(火) <山辺食品>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_067"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260401_050",
+    "title": "<梢屋本店>特集",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-14",
+    "venue": "B2F ライブキッチン",
+    "description": "2026年4月1日(水) ー 4月14日(火) ※イベントは終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_068"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261001_157",
+    "title": "月刊ホームグラフ×MIDORINO FROZEN GOURMET",
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-01",
+    "venue": "B2F ミドリノ フローズン グルメ",
+    "description": "月刊ホームグラフ×MIDORINO FROZEN GOURMET 特別コラボレーション商品発売 2026年10月1日(木) ※なくなり次第終了",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_069"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260204_023",
+    "title": "Midorino Valentine World 2026",
+    "start_date": "2026-02-04",
+    "end_date": "2026-02-14",
+    "venue": "8F イベントスクエア , B1F 洋菓子, JDMCオンラインストア",
+    "description": "Midorino Valentine World 2026年2月4日(水)ー14日(土) カカオの魅力を五感で味わうバレンタイン催事。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_070"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260131_020",
+    "title": "ル・ショコラ・セドリック・ラヴァンがJDMC百貨店に初登場!2026年3月17日まで",
+    "start_date": "2026-01-31",
+    "end_date": "2026-03-17",
+    "venue": "B1F 洋菓子",
+    "description": "「LE CHOCOLAT CEDRIC LAVANT(ル・ショコラ・セドリック・ラヴァン)」 長期ポップアップストア 2026年1月31日(土)-3月17日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_071"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260103_002",
+    "title": "新春の味",
+    "start_date": "2026-01-03",
+    "end_date": "2026-01-06",
+    "venue": "B1F 食品催場",
+    "description": "1月3日(土)ー1月6日(火) ※イベントは終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_072"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260107_006",
+    "title": "1月の美味しいもの特集",
+    "start_date": "2026-01-07",
+    "end_date": "2026-01-13",
+    "venue": "B1F 食品催場",
+    "description": "1月7日(水)ー1月13日(火) ※イベントは終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_073"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260114_008",
+    "title": "青森の美味しいもの&バラエティ特集",
+    "start_date": "2026-01-14",
+    "end_date": "2026-01-20",
+    "venue": "B1F 食品催場",
+    "description": "1月14日(水)ー1月20日(火) ※イベントは終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_074"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260121_014",
+    "title": "くまもと逸品 グルメフェア",
+    "start_date": "2026-01-21",
+    "end_date": "2026-01-27",
+    "venue": "B1F 食品催場",
+    "description": "1月21日(水)ー1月27日(火) ※イベントは終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_075"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260304_033",
+    "title": "JDMC感謝会グルメフェア 2026",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-10",
+    "venue": "B1F 食品催場",
+    "description": "JDMC感謝会グルメフェア 2026年3月4日(水) ー 3月10日(火) ※イベントは終了いたしました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_076"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260311_039",
+    "title": "ふくしま、未来へつなぐ味",
+    "start_date": "2026-03-11",
+    "end_date": "2026-03-17",
+    "venue": "B1F 食品催場",
+    "description": "2026年3月11日(水) ー 3月17日(火) ※イベントは終了いたしました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_077"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260318_045",
+    "title": "春のグルメウィーク",
+    "start_date": "2026-03-18",
+    "end_date": "2026-03-24",
+    "venue": "B1F 食品催場",
+    "description": "2026年3月18日(水) ー 3月24日(火) ※このイベントは終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_078"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260325_047",
+    "title": "春の京都フェア",
+    "start_date": "2026-03-25",
+    "end_date": "2026-03-31",
+    "venue": "B1F 食品催場",
+    "description": "※イベントは終了いたしました。 2026年3月25日(水) ー 3月31日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_079"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260401_051",
+    "title": "4月の美味しいもの特集",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "venue": "B1F 食品催場",
+    "description": "2026年4月1日(水) ー 7日(火) ※イベントは終了いたしました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_080"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260408_053",
+    "title": "卯月バラエティ",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-14",
+    "venue": "B1F 食品催場",
+    "description": "2026年4月8日(水) ー 14日(火) <寿司割烹 すし岬>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_081"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260415_059",
+    "title": "古今東西香るスパイスフェア Part1",
+    "start_date": "2026-04-15",
+    "end_date": "2026-04-21",
+    "venue": "B1F 食品催場",
+    "description": "古今東西香るスパイスフェア part1 2026年4月15日(水) ー 21日(火) ※本活动已结束。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_082"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260422_064",
+    "title": "古今東西香るスパイスフェア Part2",
+    "start_date": "2026-04-22",
+    "end_date": "2026-04-28",
+    "venue": "B1F 食品催場",
+    "description": "古今東西香るスパイスフェア part2 2026年4月22日(水) ー 28日(火) ※このイベントは終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_083"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260429_068",
+    "title": "味わう縁日 2026",
+    "start_date": "2026-04-29",
+    "end_date": "2026-05-05",
+    "venue": "B1F 食品催場",
+    "description": "味わうMIDORINO縁日グルメフェア 2026年4月29日(祝・水) ー 5月5日(祝・火) <ビストロ北斗>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_084"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260506_074",
+    "title": "人気の味特集 2026",
+    "start_date": "2026-05-06",
+    "end_date": "2026-05-12",
+    "venue": "B1F 食品催場",
+    "description": "人気の味特集 2026年5月6日(振・水) ー 12日(火) <いかやきうみまるさくら橋本店>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_085"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260513_079",
+    "title": "群馬おいしいもの紀行2026",
+    "start_date": "2026-05-13",
+    "end_date": "2026-05-19",
+    "venue": "B1F 食品催場",
+    "description": "群馬おいしいもの紀行 2026年5月13日(水) ー 19日(火) <和菓子匠はなぶさ>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_086"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260520_085",
+    "title": "皐月グルメバラエティ2026",
+    "start_date": "2026-05-20",
+    "end_date": "2026-05-26",
+    "venue": "B1F 食品催場",
+    "description": "皐月グルメバラエティ 2026年5月20日(水) ー 26日(火) <Dining千福>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_087"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260603_093",
+    "title": "初夏のスタミナフェア 2026",
+    "start_date": "2026-06-03",
+    "end_date": "2026-06-09",
+    "venue": "B1F 食品催場",
+    "description": "初夏のスタミナフェア 2026年6月3日(水) ー 9日(火) <ガーリック・テーブル>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_088"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260610_098",
+    "title": "6月の美味しいもの特集",
+    "start_date": "2026-06-10",
+    "end_date": "2026-06-16",
+    "venue": "B1F 食品催場",
+    "description": "2026年6月10日(水) ー 16日(火) <あおくま>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_089"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260617_105",
+    "title": "父の日グルメウィーク 2026",
+    "start_date": "2026-06-17",
+    "end_date": "2026-06-23",
+    "venue": "B1F 食品催場",
+    "description": "父の日グルメウィーク 2026年6月17日(水)ー 23日(火) <SMOKE CRAFT MIDORI>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_090"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260624_109",
+    "title": "水無月フェア",
+    "start_date": "2026-06-24",
+    "end_date": "2026-06-30",
+    "venue": "B1F 食品催場",
+    "description": "2026年6月24日(水) ー 30日(火) <フロマージュ・ルミエ>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_091"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260701_114",
+    "title": "富山の美味しい&バラエティ特集",
+    "start_date": "2026-07-01",
+    "end_date": "2026-07-07",
+    "venue": "B1F 食品催場",
+    "description": "2026年7月1日(水) ー 7日(火) <白えび処 なぎさ>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_092"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260729_130",
+    "title": "真夏のグルメウィーク",
+    "start_date": "2026-07-29",
+    "end_date": "2026-08-04",
+    "venue": "B1F 食品催場",
+    "description": "2026年7月29日(水) ー 8月4日(火) <おはな寿司>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_093"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261028_169",
+    "title": "JDMC Anniversary Food Collection",
+    "start_date": "2026-10-28",
+    "end_date": "2026-11-03",
+    "venue": "B1F 食品催場",
+    "description": "2026年10月28日(水) ー 11月3日(祝・火) <氷河サーモンみどり野店>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_094"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260708_119",
+    "title": "7月の美味しいもの特集",
+    "start_date": "2026-07-08",
+    "end_date": "2026-07-14",
+    "venue": "B1F 食品催場",
+    "description": "2026年7月8日(水) ー 14日(火) <会津串亀>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_095"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260527_090",
+    "title": "めんそーれ!沖縄グルメフェア2026",
+    "start_date": "2026-05-27",
+    "end_date": "2026-06-02",
+    "venue": "B1F 食品催場",
+    "description": "めんそーれ!沖縄グルメフェア 2026年5月27日(水)ー6月2日(火) <CHURA ANDAGI>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_096"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260919_153",
+    "title": "シルバーウィーク ワインフェア",
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-23",
+    "venue": "B1F デリマルシェ ヴァン",
+    "description": "2026年9月19日(土) ー 23日(祝・水) ※正午12時-午後7時30分(デギュスタパスの購入は午後6時30分まで)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_097"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260103_003",
+    "title": "今週のMIDORINOスイート:京 嵯峨野 笹音庵、ミドリノ プティ フラン",
+    "start_date": "2026-01-03",
+    "end_date": "2026-01-13",
+    "venue": "B1F MIDORINOスイート",
+    "description": "今週のMIDORINOスイート 1月3日(土)ー1月13日(火) <京 嵯峨野 笹音庵 > ↓<ミドリノ プティ フラン> ↓",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_098"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260114_009",
+    "title": "今週のMIDORINOスイート:TOMOYA COFFEE、口ひげのシュークリーム工房",
+    "start_date": "2026-01-14",
+    "end_date": "2026-01-20",
+    "venue": "B1F MIDORINOスイート",
+    "description": "今週のMIDORINOスイート 1月14日(水)ー1月20日(火) <TOMOYA COFFEE > ↓<口ひげのシュークリーム工房> ↓",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_099"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260121_015",
+    "title": "今週のMIDORINOスイート:Kotone、10時のドーナツ、菓舗まるやま",
+    "start_date": "2026-01-21",
+    "end_date": "2026-01-27",
+    "venue": "B1F MIDORINOスイート",
+    "description": "今週のMIDORINOスイート 1月21日(水)ー1月27日(火) <Kotone> ↓<10時のドーナツ> ↓<菓舗まるやま> ↓",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_100"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260215_026",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-02-15",
+    "end_date": "2026-02-24",
+    "venue": "B1F MIDORINOスイート",
+    "description": "今週のMIDORINOスイート <モンフルール><千羽屋> 2026年2月15日(日) ー 2月24日(火) イベントは終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_101"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260225_031",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-02-25",
+    "end_date": "2026-03-03",
+    "venue": "B1F MIDORINOスイート",
+    "description": "今週のMIDORINOスイート <花こよみ><星乃舎> 2026年2月25日(日) ー 3月3日(火) イベントは終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_102"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260304_034",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-14",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<NORDRI (ノルドリ)><KARINA CHOCOLATE><7th Street Chocolatiere><マッテオ ガリーニ> 2026年3月4日(水) ー 3月14日(土)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_103"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260315_041",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-03-15",
+    "end_date": "2026-03-24",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<nocca><与平だんご> 2026年3月15日(日) ー 3月24日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_104"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260325_048",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-03-25",
+    "end_date": "2026-03-31",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<パティスリーショコラトリーミエル><ÉCLAT doré> ※イベントは終了いたしました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_105"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260401_052",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<テトラベーグル><京だんご萩乃美> 2026年4月1日(水) ー 4月7日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_106"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260408_054",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-14",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<SANDO books&coffee><洋燈堂> 2026年4月8日(水) ー 14日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_107"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260415_060",
+    "title": "MIDORINOスイート",
+    "start_date": "2026-04-15",
+    "end_date": "2026-04-21",
+    "venue": "B1F MIDORINOスイート",
+    "description": "今週のMIDORINOスイート <湯布院 ブルースとようかん /EBB & FLOW SHOW><ミドリノ プティ フラン> 2026年4月15日(水) ー 21日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_108"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260422_065",
+    "title": "今週のMIDORINOスイート 2026",
+    "start_date": "2026-04-22",
+    "end_date": "2026-04-28",
+    "venue": "B1F MIDORINOスイート",
+    "description": "今週のMIDORINOスイート<TERROIR by Haruki Mizusawa><ミドリノ プティ フラン> 2026年4月22日(水) ー 4月28日(火) ※このイベントは終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_109"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260429_069",
+    "title": "今週のMIDORINOスイート 2026",
+    "start_date": "2026-04-29",
+    "end_date": "2026-05-05",
+    "venue": "B1F MIDORINOスイート",
+    "description": "今週のMIDORINOスイート <夢想香貯古齢糖><soraka> 2026年4月29日(祝・水) ー 5月5日(祝・火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_110"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260506_075",
+    "title": "MIDORINOスイート",
+    "start_date": "2026-05-06",
+    "end_date": "2026-05-12",
+    "venue": "B1F MIDORINOスイート",
+    "description": "今週のMIDORINOスイート <FLORY><パティスリー・ムラングリー> 2026年5月6日(振・水) ー 12日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_111"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260513_080",
+    "title": "今週のMIDORINOスイート2026",
+    "start_date": "2026-05-13",
+    "end_date": "2026-05-05",
+    "venue": "B1F MIDORINOスイート",
+    "description": "今週のMIDORINOスイート <をぐらの・若葉> <東京あんまきふくろうや>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_112"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261007_159",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-10-07",
+    "end_date": "2026-10-13",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<サンドー ブックス アンド コーヒー> <京だんご 萩乃美>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_113"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261028_170",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-10-28",
+    "end_date": "2026-11-03",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<ルミー バイ ユイ タカノ> <ヒカリサヴール>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_114"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260602_091",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-06-02",
+    "end_date": "2026-06-02",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<LITTLE FIELDHOUSE> <京 嵯峨野 笹音庵>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_115"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260603_094",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-06-03",
+    "end_date": "2026-06-09",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<口ひげのシュークリーム工房> <葵屋綾居>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_116"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260610_099",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-06-10",
+    "end_date": "2026-06-16",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<与平だんご> <DRESS KANO RYOTA LAB.>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_117"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260617_106",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-06-17",
+    "end_date": "2026-06-23",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<TOMOYA COFFEE> <笹葉屋茶寮/OKASHIDO>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_118"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260624_110",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-06-24",
+    "end_date": "2026-06-30",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<御菓子司 しろ吉老舗> <菓匠 白柳正家>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_119"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260701_115",
+    "title": "富山銘菓が集結",
+    "start_date": "2026-07-01",
+    "end_date": "2026-07-07",
+    "venue": "B1F MIDORINOスイート",
+    "description": "今週のMIDORINOスイート <薄雪本舗 六郎丸屋><ボン・ミリアン> <雄山堂餅店><石野もちや>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_120"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260708_120",
+    "title": "今週のMIDORINOスイート",
+    "start_date": "2026-07-08",
+    "end_date": "2026-07-14",
+    "venue": "B1F MIDORINOスイート",
+    "description": "<与平だんご> <星乃舎>",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_121"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260513_081",
+    "title": "ラヴェリエ ルミエール グロウ リップスティック",
+    "start_date": "2026-05-13",
+    "end_date": "2026-05-19",
+    "venue": "1F 正面入り口前プロモーションスペース",
+    "description": "2026年5月13日(水) - 5月19日(火) ※本イベントは終了いたしました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_122"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260826_138",
+    "title": "New Jewelry - Curated Jewelry Collection -",
+    "start_date": "2026-08-26",
+    "end_date": "2026-09-01",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "New Jewelry- Curated Jewelry Collection - WEEK1/2026年8月26日(水)-9月1日(火) WEEK2/2026年9月2日(水)-8日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_123"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260227_032",
+    "title": "【2025年2月27日NEW OPEN】ナチュレーズみどり野",
+    "start_date": "2026-02-27",
+    "end_date": "2026-02-27",
+    "venue": "7F 美と健康",
+    "description": "ナチュレーズみどり野 2月27日(金)NEW OPEN ビタミンAを軸にした処方で知られるスキンケアブランド、ナチュレーズのサロンが登場します。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_124"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260603_095",
+    "title": "グランドホテルみどり野スイーツブティック NEW OPEN",
+    "start_date": "2026-06-03",
+    "end_date": "2026-06-03",
+    "venue": "B1F 洋菓子",
+    "description": "NEW OPEN<グランドホテルみどり野スイーツブティック> 6月3日(水) ホテルのパティシエが手がける上品なスイーツを、JDMC百貨店でお求めいただけます。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_125"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261009_162",
+    "title": "アルプス・エクセレンス",
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-09",
+    "venue": "7F 美と健康",
+    "description": "<アルプス・エクセレンス> 2026年10月9日(金) NEW OPEN アルプス・エクセレンスは、スイス生まれの細胞研究を背景にしたラグジュアリースキンケアブランドです。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_126"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261028_171",
+    "title": "【JDMC百貨店】〈ノーヴァ「Coat of Mine わたしとコート」〉 期間限定ショップ",
+    "start_date": "2026-10-28",
+    "end_date": "2026-11-03",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "「Coat of Mine わたしとコート」 2026年10月28日(水)ー11月3日(祝・火) ノーヴァが「Coat of Mine ― わたしとコート」をテーマに、上質なイタリア製生地のコートを中心としたコレクションをご紹介します。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_127"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260617_107",
+    "title": "THE MARKET by atelier VELURA",
+    "start_date": "2026-06-17",
+    "end_date": "2026-06-23",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "2026年6月17日(水)-23日(火) ※このイベントは終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_128"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260429_070",
+    "title": "ベルポム ボーテ POPUP",
+    "start_date": "2026-04-29",
+    "end_date": "2026-05-12",
+    "venue": "1F 正面入り口前プロモーションスペース",
+    "description": "Belpomme Beaute POPUP 2026年4月29日(祝・水) ー 5月12日(火) *このイベントは終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_129"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260722_128",
+    "title": "HARLOW ポップアップ ストア",
+    "start_date": "2026-07-22",
+    "end_date": "2026-08-18",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "<HARLOW/ハーロウ> ポップアップ ストア 2026年7月22日(水) ー 8月18日(火) ※終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_135"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261104_175",
+    "title": "WEAVE POP UP SHOP",
+    "start_date": "2026-11-04",
+    "end_date": "2026-11-17",
+    "venue": "7F THE LIVING",
+    "description": "その他|リビング・ホビー WEAVE POP UP SHOP",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_131"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260121_016",
+    "title": "〈クラフトマンワールド〉職人技が光る革小物とジュエリーの展示会",
+    "start_date": "2026-01-21",
+    "end_date": "2026-01-27",
+    "venue": "1F スペースオブミドリノ",
+    "description": "クラフトマンワールド 2026年1月21日(水)―27日(火) ※終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_132"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260624_111",
+    "title": "クラフトマンワールド",
+    "start_date": "2026-06-24",
+    "end_date": "2026-07-07",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "2026年6月24日(水) ー 7月7日(火) ※本イベントは終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_133"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261104_176",
+    "title": "lumena GIFT ~FINEST DAYS~",
+    "start_date": "2026-11-04",
+    "end_date": "2026-11-10",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "〈lumena〉GIFT ~FINEST DAYS~ 2026年11月4日(水) ー 10日(火) 10周年を迎える〈lumena〉がJDMC百貨店に初出店。「GIFT」をテーマに、秋冬のコートを中心としたアイテムを揃えます。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_134"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260520_086",
+    "title": "MIDORINO ART FESTA 2026",
+    "start_date": "2026-05-20",
+    "end_date": "2026-06-01",
+    "venue": "8F イベントスクエア",
+    "description": "MIDORINO ART FESTA 2026年5月20日(水) ー 6月1日(月) ※5月25日(水)は午後5時閉場、26日(火)は午後2時開場、最終日午後5時閉場",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_144"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261028_172",
+    "title": "MIDORINO ART FESTA",
+    "start_date": "2026-10-28",
+    "end_date": "2026-11-09",
+    "venue": "8F イベントスクエア",
+    "description": "2026年10月28日(水) ー 11月9日(月) ※11月2日(月)午後5時閉場、3日(祝・火)午後2時開場、最終日午後5時閉場",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_145"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260603_096",
+    "title": "MIDORINO DOG ウェルネス サマー",
+    "start_date": "2026-06-03",
+    "end_date": "2026-06-08",
+    "venue": "8F イベントスクエア",
+    "description": "愛犬と楽しむ、夏のうるおいケア。 2026年6月3日(水) ー 8日(月)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_146"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260819_135",
+    "title": "kozue POP UP SHOP",
+    "start_date": "2026-08-19",
+    "end_date": "2026-09-15",
+    "venue": "7F THE LIVING",
+    "description": "その他|リビング・ホビー kozue POP UP SHOP",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_137"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260923_154",
+    "title": "Brandt POP UP SHOP",
+    "start_date": "2026-09-23",
+    "end_date": "2026-10-20",
+    "venue": "7F THE LIVING",
+    "description": "その他|リビング・ホビー Brandt POP UP SHOP",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_138"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260317_043",
+    "title": "ポッピンデパート",
+    "start_date": "2026-03-17",
+    "end_date": "2026-04-13",
+    "venue": "8F イベントスクエア",
+    "description": "期間限定ショップ | その他 LIKE it!5th ANNIVERSARY",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_139"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261007_160",
+    "title": "LYSFOLDのある暮らし",
+    "start_date": "2026-10-07",
+    "end_date": "2026-11-17",
+    "venue": "7F THE LIVING",
+    "description": "その他|リビング・ホビー 2026年10月7(水)ー11月17日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_140"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260717_122",
+    "title": "forme douce POP UP SHOP",
+    "start_date": "2026-07-17",
+    "end_date": "2026-08-18",
+    "venue": "7F THE LIVING",
+    "description": "その他|リビング・ホビー Forme Douce POP UP SHOP",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_141"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260408_055",
+    "title": "Meet Jewelry ~2026年4月8日スタート",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-14",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "Meet Jewelry ~#ジュエリー #ジュエリーデザイナー #会える~ 2026年4月8日(水) ー 14日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_142"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260923_155",
+    "title": "【JDMC百貨店】Meet Jewelry",
+    "start_date": "2026-09-23",
+    "end_date": "2026-09-29",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "Meet Jewelry ~#ジュエリー #ジュエリーデザイナー #会える~ 2026年9月23日(祝・水) ー 29日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_143"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260422_066",
+    "title": "うさぎのルルと楽しむ期間限定ショップ",
+    "start_date": "2026-04-22",
+    "end_date": "2026-05-11",
+    "venue": "8F イベントスクエア",
+    "description": "期間限定ショップ|その他 lulu+Midorino うさぎのルルとめぐる かわいくて おいしい お店",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_147"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260114_010",
+    "title": "フムラ × フォルム・ドゥース コラボPOP UP",
+    "start_date": "2026-01-14",
+    "end_date": "2026-02-03",
+    "venue": "7F THE LIVING",
+    "description": "その他|リビング・ホビー HUMLA×Forme Douce コラボレーションPOP UP SHOP",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_136"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260415_062",
+    "title": "〈フィールドハウス〉20周年記念POP UP",
+    "start_date": "2026-04-15",
+    "end_date": "2026-04-28",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "〈フィールドハウス〉20周年POP UP 「Shape the World-素材から、かたちへ-」 2026年4月15日(水)-28日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_148"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260211_025",
+    "title": "SORAKIHON",
+    "start_date": "2026-02-11",
+    "end_date": "2026-02-17",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "期間限定ショップ | その他 <ソラキホン> 「工程から生まれる、ものづくりの考え方展」",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_156"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260429_072",
+    "title": "アクセル・ヨルゲン&サン POP UP SHOP",
+    "start_date": "2026-04-29",
+    "end_date": "2026-06-02",
+    "venue": "7F THE LIVING",
+    "description": "その他|リビング・ホビー 日本ノルディカ POP UP SHOP 2026年4月29日(水) ー 6月2日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_149"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260708_121",
+    "title": "CHUSHIN",
+    "start_date": "2026-07-08",
+    "end_date": "2026-07-14",
+    "venue": "1F スペースオブミドリノ",
+    "description": "CHUSHIN | CS by CHUSHIN POP UP STORE 2026年7月8日(水) ー14日(火) ※午前11時ー午後8時",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_130"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260610_101",
+    "title": "Tröpfchen ジュエリー展:JDMC百貨店デザインギャラリーJ(6/10〜16)",
+    "start_date": "2026-06-10",
+    "end_date": "2026-06-16",
+    "venue": "7F デザインギャラリーJ",
+    "description": "Tröpfchen jewelry exhibition 2026年6月10日(水)-6月16日(火) 最終日午後5時閉場",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_150"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260311_040",
+    "title": "アスコット エドワード グレイ「アスコット カントリー」ポップアップストア",
+    "start_date": "2026-03-11",
+    "end_date": "2026-03-17",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "アスコットエドワードグレイ アスコット カントリー ポップアップストア ”Ascot Country Pop Up Store\" 2026年3月11日(水) ー 17日(火) 本イベントは終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_151"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260916_151",
+    "title": "SHIROTSUME 30周年『くすっ』な暮らし展",
+    "start_date": "2026-09-16",
+    "end_date": "2026-09-22",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "SHIROTSUME 30th Anniversary Exhibition — 土からはじまる暮らし — 『くすっ』な暮らし展",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_154"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261007_161",
+    "title": "マノン SPECIAL POP-UP STORE",
+    "start_date": "2026-10-07",
+    "end_date": "2026-10-13",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "<マノン >SPECIAL POP-UP STORE 2026年10月7日(水) ー 13日(火) ※終了しました",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_152"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261028_173",
+    "title": "ガストン ルヴェル ポップインイベント",
+    "start_date": "2026-10-28",
+    "end_date": "2026-11-03",
+    "venue": "2F ガストン ルヴェル",
+    "description": "2026年10月28日(水) ー 11月3日(祝・火) ガストン ルヴェルが2026-27年秋冬コレクションのポップイン「エスキス:誘いのかたち」を開催します。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_153"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260128_017",
+    "title": "新ブランド<ルシニャン> フレグランスイベント",
+    "start_date": "2026-01-28",
+    "end_date": "2026-02-03",
+    "venue": "1F プロモーション スペース",
+    "description": "新ブランド<ルシニャン> フレグランス イベント 1月28日(水)- 2月3日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_155"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260114_011",
+    "title": "津軽ツナガルマルシェ",
+    "start_date": "2026-01-14",
+    "end_date": "2026-01-20",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "1F 正面口プロモーションスペース 1月14日(水)―20日(火)",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_157"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260429_071",
+    "title": "kotorimon POP UP SHOP 2026",
+    "start_date": "2026-04-29",
+    "end_date": "2026-05-05",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "kotorimon POP UP SHOP 2026年4月29日(祝・水)-5月5日(祝・火) ※終了しました。",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_158"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20261009_163",
+    "title": "「ソランジュ」リニューアルオープン! JDMC百貨店限定アイテムも登場 - 10月9日(金)",
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-09",
+    "venue": "JDMC百貨店けやき通り館1階",
+    "description": "<ソランジュ> 10月9日(金) リニューアルオープン 10月9日(金)、JDMC百貨店けやき通り館に移転してリニューアルオープン!",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_159"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260306_035",
+    "title": "2026年春のJDMC感謝会",
+    "start_date": "2026-03-06",
+    "end_date": "2026-03-07",
+    "venue": "各階",
+    "description": "キャンペーン|その他 JDMC百貨店各階 2026年 春のJDMC感謝会 3月6日(金) 午前11時-午後8時30分",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_160"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260905_146",
+    "title": "アニメ天灯花縁展 -星河流転-",
+    "start_date": "2026-09-05",
+    "end_date": "2026-09-29",
+    "venue": "けやき通り館 2Fミドリノミライミュージアム",
+    "description": "展覧会|その他 2026年9月5日(土)ー29日(火) | 全日日時指定制",
+    "keywords": [],
+    "source_ids": [
+      "SRC_EVENT_161"
+    ],
+    "snapshot_date": "2026-11-01"
+  },
+  {
+    "event_id": "event_20260128_018",
+    "title": "HALDEN POP-UP STORE",
+    "start_date": "2026-01-28",
+    "end_date": "2026-02-10",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "HALDENのポップアップストア",
+    "keywords": [
+      "HALDEN",
+      "ハルデン"
+    ],
+    "source_ids": [
+      "SRC_HALDEN"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260415_061",
+    "title": "京都七味ひとふりや特別販売",
+    "start_date": "2026-04-15",
+    "end_date": "2026-04-28",
+    "venue": "B2F ライブキッチン",
+    "description": "京都七味の特別販売",
+    "keywords": [
+      "京都七味",
+      "ひとふりや"
+    ],
+    "source_ids": [
+      "SRC_KYOTO_FAIR"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260901_141",
+    "title": "B2Fライブキッチン カレーフェア",
+    "start_date": "2026-09-01",
+    "end_date": "2026-09-08",
+    "venue": "B2F ライブキッチン",
+    "description": "カレーフェア",
+    "keywords": [
+      "カレー"
+    ],
+    "source_ids": [
+      "SRC_CURRY"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260902_143",
+    "title": "September Delicacies",
+    "start_date": "2026-09-02",
+    "end_date": "2026-09-08",
+    "venue": "B1F 食品催事場",
+    "description": "9月上旬の食品催事",
+    "keywords": [
+      "食品催事",
+      "9月2日"
+    ],
+    "source_ids": [
+      "SRC_SEP_FOOD"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260901_142",
+    "title": "JDMC百貨店のメイクレッスン",
+    "start_date": "2026-09-01",
+    "end_date": "2026-09-30",
+    "venue": "1F 化粧品売場",
+    "description": "瑞香堂、ペルル・ド・ニュイ ボーテ、N·O·A、KTLのメイクレッスン",
+    "keywords": [
+      "メイク",
+      "瑞香堂",
+      "KTL"
+    ],
+    "source_ids": [
+      "SRC_MAKEUP"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260911_149",
+    "title": "2026年秋のJDMC感謝会 化粧品アーティスト入店",
+    "start_date": "2026-09-11",
+    "end_date": "2026-09-12",
+    "venue": "1F 化粧品売場",
+    "description": "KTL、マルク・ドラン、オーベリー、MIKURIのアーティスト企画",
+    "keywords": [
+      "JDMC感謝会",
+      "アーティスト",
+      "MIKURI"
+    ],
+    "source_ids": [
+      "SRC_THANKS_FAIR_ARTIST"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260903_144",
+    "title": "SHIRANAMI 期間限定オープン",
+    "start_date": "2026-09-03",
+    "end_date": null,
+    "venue": "2F",
+    "description": "SHIRANAMI期間限定オープン",
+    "keywords": [
+      "SHIRANAMI",
+      "シラナミ"
+    ],
+    "source_ids": [
+      "SRC_SHIRANAMI"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260828_140",
+    "title": "Hansen & Lund JDMC百貨店オープン",
+    "start_date": "2026-08-28",
+    "end_date": null,
+    "venue": "7F",
+    "description": "店舗オープン",
+    "keywords": [
+      "Hansen & Lund"
+    ],
+    "source_ids": [
+      "SRC_CURRENT_CAL"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260722_127",
+    "title": "kozue POP UP SHOP",
+    "start_date": "2026-07-22",
+    "end_date": "2026-08-18",
+    "venue": "7F",
+    "description": "kozueポップアップ",
+    "keywords": [
+      "kozue",
+      "コズエ"
+    ],
+    "source_ids": [
+      "SRC_CURRENT_CAL"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260722_126",
+    "title": "MIDORINOかき氷セレクション",
+    "start_date": "2026-07-22",
+    "end_date": "2026-09-30",
+    "venue": "8F Restaurant City MIDORINO",
+    "description": "館内の食イベント",
+    "keywords": [
+      "かき氷",
+      "食イベント"
+    ],
+    "source_ids": [
+      "SRC_CURRENT_CAL"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260610_100",
+    "title": "JDMC百貨店×まんぷく屋FOODS『JDMCPREMIUM』",
+    "start_date": "2026-06-10",
+    "end_date": null,
+    "venue": "B1F 惣菜売場",
+    "description": "まんぷく屋FOODSとの企画",
+    "keywords": [
+      "まんぷく屋FOODS",
+      "PREMIUM",
+      "デパ地下"
+    ],
+    "source_ids": [
+      "SRC_CURRENT_CAL"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260916_152",
+    "title": "第18回 みどり野・手仕事直売所",
+    "start_date": "2026-09-16",
+    "end_date": "2026-09-22",
+    "venue": "8F イベントスクエア・7F 特設会場",
+    "description": "手仕事の催事",
+    "keywords": [
+      "手仕事",
+      "直売所"
+    ],
+    "source_ids": [
+      "SRC_CURRENT_CAL"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260916_150",
+    "title": "モルラン新作香水ポップアップ",
+    "start_date": "2026-09-16",
+    "end_date": "2026-09-22",
+    "venue": "1F 正面入口前プロモーション",
+    "description": "新作香水ポップアップ",
+    "keywords": [
+      "モルラン",
+      "香水"
+    ],
+    "source_ids": [
+      "SRC_CURRENT_CAL"
+    ],
+    "snapshot_date": "2026-09-12"
+  },
+  {
+    "event_id": "event_20260909_147",
+    "title": "はるかなる峰 岳野晴臣展",
+    "start_date": "2026-09-09",
+    "end_date": "2026-09-15",
+    "venue": "1F スペース・オブ・ミドリノ",
+    "description": "岳野晴臣の展示",
+    "keywords": [
+      "岳野晴臣",
+      "はるかなる峰",
+      "展示"
+    ],
+    "source_ids": [
+      "SRC_CURRENT_CAL"
+    ],
+    "snapshot_date": "2026-09-12"
+  }
+]

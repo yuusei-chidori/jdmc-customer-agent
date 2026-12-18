@@ -1,0 +1,4 @@
+interface:
+  display_name: "Track GitHub Projects"
+  short_description: "Track delivery through GitHub Projects"
+  default_prompt: "Use $track-github-projects to update project progress."

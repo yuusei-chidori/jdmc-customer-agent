@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage Model Evaluations"
+  short_description: "Preserve reproducible and comparable model baselines"
+  default_prompt: "Use $manage-model-evaluations to manage this model evaluation and its artifacts."

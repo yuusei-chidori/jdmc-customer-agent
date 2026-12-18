@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage GitHub Issues"
+  short_description: "Manage traceable GitHub Issues safely"
+  default_prompt: "Use $manage-github-issues to organize this work as GitHub Issues."

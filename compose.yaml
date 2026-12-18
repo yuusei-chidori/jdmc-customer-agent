@@ -1,0 +1,21 @@
+services:
+  harness:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      PYTHONPATH: /app/src
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./Makefile:/app/Makefile:ro
+      - ./src:/app/src:ro
+      - ./tests:/app/tests:ro
+      - ./agent:/app/agent
+      - ./data:/app/data:ro
+      - ./eval:/app/eval
+      - ./improvement:/app/improvement
+    stdin_open: true
+    tty: true

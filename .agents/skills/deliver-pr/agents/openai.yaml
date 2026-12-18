@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deliver PR"
+  short_description: "Implement, evaluate, commit, open"
+  default_prompt: "Use $deliver-pr to deliver this change as a pull request."

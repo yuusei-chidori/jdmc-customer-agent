@@ -1,0 +1,1727 @@
+{
+  "dataset_version": "golden_v001",
+  "snapshot_date": "2026-11-01",
+  "note": "JDMC百貨店 and every source below are fictional. URLs use the reserved .example domain.",
+  "policy": {
+    "events": "2026年1月〜2027年1月のJDMC百貨店のイベント（架空）。欠けている月を推測で補わない。",
+    "tenant_contacts": "電話番号を保持し、数字以外を除去した末尾8桁を問い合わせ用内線番号として扱う。直通電話のない売場は大代表から呼び出す。",
+    "sources": "JDMC百貨店の案内資料・周辺の交通機関・みどり区の案内（すべて架空）を正解根拠とする。"
+  },
+  "sources": {
+    "SRC_GOLF_BRAND": {
+      "title": "ショップ・ブランド - ノーヴァゴルフ",
+      "url": "https://www.jdmc-dept.example/guide/golf-brand",
+      "type": "store_guide",
+      "facts_used": [
+        "ノーヴァゴルフは6階"
+      ]
+    },
+    "SRC_3F": {
+      "title": "スタッフ便り - 傘の案内人",
+      "url": "https://www.jdmc-dept.example/guide/3f",
+      "type": "store_guide",
+      "facts_used": [
+        "3階は婦人服・シューズ・バッグ・婦人雑貨",
+        "傘売場は3階"
+      ]
+    },
+    "SRC_5F": {
+      "title": "スタッフ便り - ドレスアップラウンジ",
+      "url": "https://www.jdmc-dept.example/guide/5f",
+      "type": "store_guide",
+      "facts_used": [
+        "5階は紳士服中心",
+        "鞄・靴",
+        "ドレスアップラウンジ"
+      ]
+    },
+    "SRC_ACCESS": {
+      "title": "アクセス・駐車場のご案内",
+      "url": "https://www.jdmc-dept.example/guide/access",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_CARD_EXCL": {
+      "title": "お買い物ご優待の詳細",
+      "url": "https://www.jdmc-dept.example/guide/card-excl",
+      "type": "store_guide",
+      "facts_used": [
+        "4階 宝飾時計サロン",
+        "5階 リフォームサロン",
+        "6階 ヘアサロン、ミモハウス、玩具、モンテリーナ",
+        "7階 デザインコレクション、Hakuro Café、ギフトラウンジ",
+        "8階 催事、レストランシティ"
+      ]
+    },
+    "SRC_CITY": {
+      "title": "みどり区役所",
+      "url": "https://www.city-midori.example/city",
+      "type": "public_office",
+      "facts_used": [
+        "東京都みどり区港浜1-1-1",
+        "03-0123-1579",
+        "平日8:30〜17:00（水曜一部19:00まで）"
+      ]
+    },
+    "SRC_CITY_ACCESS": {
+      "title": "みどり区役所 アクセス",
+      "url": "https://www.city-midori.example/city-access",
+      "type": "public_office",
+      "facts_used": [
+        "みどり野からみどり区役所まで徒歩約10分"
+      ]
+    },
+    "SRC_CURRENT_CAL": {
+      "title": "JDMC百貨店 2026年9月イベントカレンダー（公式多言語ページ）",
+      "url": "https://www.jdmc-dept.example/guide/current-cal",
+      "type": "store_guide",
+      "facts_used": [
+        "2026-09-09〜09-15 B1F食品催事",
+        "MIDORINOかき氷セレクション 2026-07-22〜09-30 8F Restaurant City MIDORINO",
+        "JDMCPREMIUM 2026-06-10 B1F惣菜売場",
+        "2026秋化粧品祭 2026-08-26〜09-15 1F",
+        "Hansen & Lund 2026-08-28 7Fオープン",
+        "kozue POP UP SHOP 2026-07-22〜08-18 7F",
+        "はるかなる峰 岳野晴臣展 2026-09-09〜09-15 1F Space of Midorino",
+        "第18回 みどり野・手仕事直売所 2026-09-16〜09-22 8F/7F",
+        "モルラン香水ポップアップ 2026-09-16〜09-22 1F",
+        "2026年秋のJDMC感謝会 2026-09-11〜09-12"
+      ]
+    },
+    "SRC_CURRY": {
+      "title": "B2F Live Kitchen Curry Fair",
+      "url": "https://www.jdmc-dept.example/guide/curry",
+      "type": "store_guide",
+      "facts_used": [
+        "2026-09-01〜2026-09-08",
+        "B2F Live Kitchen"
+      ]
+    },
+    "SRC_DESIGN": {
+      "title": "デザインコレクション取扱商品",
+      "url": "https://www.jdmc-dept.example/guide/design",
+      "type": "store_guide",
+      "facts_used": [
+        "デザインコレクションは7階"
+      ]
+    },
+    "SRC_EVENT_001": {
+      "title": "2026年秋のJDMC感謝会",
+      "url": "https://www.jdmc-dept.example/guide/event-001",
+      "type": "store_guide",
+      "facts_used": [
+        "2026年秋のJDMC感謝会は2026-09-11〜2026-09-12、各階"
+      ]
+    },
+    "SRC_EVENT_002": {
+      "title": "JDMCの地域共創",
+      "url": "https://www.jdmc-dept.example/guide/event-002",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMCの地域共創は2026-03-11〜2026-03-24、JDMC百貨店（全館キャンペーン）"
+      ]
+    },
+    "SRC_EVENT_010": {
+      "title": "JDMCの地域共創 ~みどり野の夏~",
+      "url": "https://www.jdmc-dept.example/guide/event-010",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMCの地域共創 ~みどり野の夏~は2026-07-22〜2026-08-18、JDMC百貨店（全館キャンペーン）"
+      ]
+    },
+    "SRC_EVENT_008": {
+      "title": "暮らしの抽選会",
+      "url": "https://www.jdmc-dept.example/guide/event-008",
+      "type": "store_guide",
+      "facts_used": [
+        "暮らしの抽選会は2026-01-21〜2026-01-27、7F"
+      ]
+    },
+    "SRC_EVENT_009": {
+      "title": "暮らしの抽選会",
+      "url": "https://www.jdmc-dept.example/guide/event-009",
+      "type": "store_guide",
+      "facts_used": [
+        "暮らしの抽選会は2026-07-08〜2026-07-14、7F"
+      ]
+    },
+    "SRC_EVENT_003": {
+      "title": "みんなの!JDMC百貨店大賞2026 投票キャンペーン",
+      "url": "https://www.jdmc-dept.example/guide/event-003",
+      "type": "store_guide",
+      "facts_used": [
+        "みんなの!JDMC百貨店大賞2026 投票キャンペーンは2026-04-15〜2026-06-30、JDMC百貨店（全館キャンペーン）"
+      ]
+    },
+    "SRC_EVENT_004": {
+      "title": "JDMCクレジットカード 2026年キャンペーン",
+      "url": "https://www.jdmc-dept.example/guide/event-004",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMCクレジットカード 2026年キャンペーンは2026-01-14〜2026-03-10、JDMC百貨店（全館キャンペーン）"
+      ]
+    },
+    "SRC_EVENT_005": {
+      "title": "JDMCポイントカード ポイント2倍キャンペーン",
+      "url": "https://www.jdmc-dept.example/guide/event-005",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMCポイントカード ポイント2倍キャンペーンは2026-02-04〜2026-02-14、JDMC百貨店（全館キャンペーン）"
+      ]
+    },
+    "SRC_EVENT_006": {
+      "title": "【JDMC百貨店】ポイント2倍キャンペーン",
+      "url": "https://www.jdmc-dept.example/guide/event-006",
+      "type": "store_guide",
+      "facts_used": [
+        "【JDMC百貨店】ポイント2倍キャンペーンは2026-03-11〜2026-03-24、JDMC百貨店（全館キャンペーン）"
+      ]
+    },
+    "SRC_EVENT_007": {
+      "title": "【JDMC百貨店】ポイント2倍キャンペーン",
+      "url": "https://www.jdmc-dept.example/guide/event-007",
+      "type": "store_guide",
+      "facts_used": [
+        "【JDMC百貨店】ポイント2倍キャンペーンは2026-05-20〜2026-06-02、JDMC百貨店（全館キャンペーン）"
+      ]
+    },
+    "SRC_EVENT_011": {
+      "title": "原作デビュー30周年記念 こぐまのメープルさん展",
+      "url": "https://www.jdmc-dept.example/guide/event-011",
+      "type": "store_guide",
+      "facts_used": [
+        "原作デビュー30周年記念 こぐまのメープルさん展は2026-03-17〜2026-04-13、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_012": {
+      "title": "第41回 みどり区私立小学校児童作品展「みて、つくったよ」",
+      "url": "https://www.jdmc-dept.example/guide/event-012",
+      "type": "store_guide",
+      "facts_used": [
+        "第41回 みどり区私立小学校児童作品展「みて、つくったよ」は2026-01-21〜2026-01-26、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_013": {
+      "title": "大佛師 杉浦慶雲公房 佛像彫刻展",
+      "url": "https://www.jdmc-dept.example/guide/event-013",
+      "type": "store_guide",
+      "facts_used": [
+        "大佛師 杉浦慶雲公房 佛像彫刻展は2026-07-08〜2026-07-13、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_014": {
+      "title": "「ガラガラドン」Animation Works展",
+      "url": "https://www.jdmc-dept.example/guide/event-014",
+      "type": "store_guide",
+      "facts_used": [
+        "「ガラガラドン」Animation Works展は2026-04-22〜2026-05-11、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_015": {
+      "title": "第797回 デザインギャラリーJ企画展",
+      "url": "https://www.jdmc-dept.example/guide/event-015",
+      "type": "store_guide",
+      "facts_used": [
+        "第797回 デザインギャラリーJ企画展は2026-02-18〜2026-04-13、7F デザインギャラリーJ"
+      ]
+    },
+    "SRC_EVENT_016": {
+      "title": "ブレイズクラウン×鋼鉄列車のカガリビ展",
+      "url": "https://www.jdmc-dept.example/guide/event-016",
+      "type": "store_guide",
+      "facts_used": [
+        "ブレイズクラウン×鋼鉄列車のカガリビ展は2026-10-30〜2026-11-23、けやき通り館 2F ミドリノミライミュージアム"
+      ]
+    },
+    "SRC_EVENT_017": {
+      "title": "白銀の錬成師×黄昏のちぎり展",
+      "url": "https://www.jdmc-dept.example/guide/event-017",
+      "type": "store_guide",
+      "facts_used": [
+        "白銀の錬成師×黄昏のちぎり展は2026-08-13〜2026-09-02、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_018": {
+      "title": "8Fイベントスクエア:箱膳屋「木と共に暮らすII」1/29~2/2",
+      "url": "https://www.jdmc-dept.example/guide/event-018",
+      "type": "store_guide",
+      "facts_used": [
+        "8Fイベントスクエア:箱膳屋「木と共に暮らすII」1/29~2/2は2026-01-29〜2026-02-02、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_019": {
+      "title": "10周年記念 あさぎりみお展",
+      "url": "https://www.jdmc-dept.example/guide/event-019",
+      "type": "store_guide",
+      "facts_used": [
+        "10周年記念 あさぎりみお展は2026-06-17〜2026-06-29、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_020": {
+      "title": "リーナ・ルンドベリ 追悼展",
+      "url": "https://www.jdmc-dept.example/guide/event-020",
+      "type": "store_guide",
+      "facts_used": [
+        "リーナ・ルンドベリ 追悼展は2026-09-25〜2026-10-12、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_021": {
+      "title": "マンガ【きらめきの子】展 -星のミチシルベ-",
+      "url": "https://www.jdmc-dept.example/guide/event-021",
+      "type": "store_guide",
+      "facts_used": [
+        "マンガ【きらめきの子】展 -星のミチシルベ-は2026-07-22〜2026-08-11、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_022": {
+      "title": "月刊絵本「おはなしのたね」70周年記念展",
+      "url": "https://www.jdmc-dept.example/guide/event-022",
+      "type": "store_guide",
+      "facts_used": [
+        "月刊絵本「おはなしのたね」70周年記念展は2026-12-29〜2027-01-18、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_023": {
+      "title": "ZONE.9の世界展 -翡翠とカラスの軌跡をたどる旅-",
+      "url": "https://www.jdmc-dept.example/guide/event-023",
+      "type": "store_guide",
+      "facts_used": [
+        "ZONE.9の世界展 -翡翠とカラスの軌跡をたどる旅-は2026-10-02〜2026-10-26、けやき通り館 2F ミドリノミライミュージアム"
+      ]
+    },
+    "SRC_EVENT_024": {
+      "title": "「おさんぽ子クジラ展 ようこSEAツアー」開催",
+      "url": "https://www.jdmc-dept.example/guide/event-024",
+      "type": "store_guide",
+      "facts_used": [
+        "「おさんぽ子クジラ展 ようこSEAツアー」開催は2026-07-22〜2026-08-11、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_025": {
+      "title": "こざるのピピン展 ~きみといっしょで毎日わくわく~",
+      "url": "https://www.jdmc-dept.example/guide/event-025",
+      "type": "store_guide",
+      "facts_used": [
+        "こざるのピピン展 ~きみといっしょで毎日わくわく~は2026-08-13〜2026-08-25、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_026": {
+      "title": "ゆるりぐま ポカポカミラクルワンダーランド",
+      "url": "https://www.jdmc-dept.example/guide/event-026",
+      "type": "store_guide",
+      "facts_used": [
+        "ゆるりぐま ポカポカミラクルワンダーランドは2026-08-27〜2026-09-02、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_027": {
+      "title": "悪女令嬢の裏の顔展",
+      "url": "https://www.jdmc-dept.example/guide/event-027",
+      "type": "store_guide",
+      "facts_used": [
+        "悪女令嬢の裏の顔展は2026-06-03〜2026-06-15、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_028": {
+      "title": "あなたの1台に出会う。第54回 世界のクラシックカメラ市 in JDMC百貨店 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-028",
+      "type": "store_guide",
+      "facts_used": [
+        "あなたの1台に出会う。第54回 世界のクラシックカメラ市 in JDMC百貨店 2026は2026-02-25〜2026-03-02、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_029": {
+      "title": "オータム コスメティック フェア 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-029",
+      "type": "store_guide",
+      "facts_used": [
+        "オータム コスメティック フェア 2026は2026-08-26〜2026-09-15、1F 化粧品 / jdmc-dept.example"
+      ]
+    },
+    "SRC_EVENT_030": {
+      "title": "ビューティー&ウェルネスフェア2026 サマー",
+      "url": "https://www.jdmc-dept.example/guide/event-030",
+      "type": "store_guide",
+      "facts_used": [
+        "ビューティー&ウェルネスフェア2026 サマーは2026-08-05〜2026-08-05、7F 美と健康"
+      ]
+    },
+    "SRC_EVENT_031": {
+      "title": "JDMC百貨店「きれいになるビアガーデン」2026",
+      "url": "https://www.jdmc-dept.example/guide/event-031",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMC百貨店「きれいになるビアガーデン」2026は2026-05-20〜2026-09-30、屋上"
+      ]
+    },
+    "SRC_EVENT_032": {
+      "title": "第55回 世界のクラシックカメラ市 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-032",
+      "type": "store_guide",
+      "facts_used": [
+        "第55回 世界のクラシックカメラ市 2026は2026-09-04〜2026-09-09、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_033": {
+      "title": "みどり野 香り 物語り",
+      "url": "https://www.jdmc-dept.example/guide/event-033",
+      "type": "store_guide",
+      "facts_used": [
+        "みどり野 香り 物語りは2026-04-01〜2026-04-07、1F 化粧品 /"
+      ]
+    },
+    "SRC_EVENT_038": {
+      "title": "Midorino Creators’s Relay",
+      "url": "https://www.jdmc-dept.example/guide/event-038",
+      "type": "store_guide",
+      "facts_used": [
+        "Midorino Creators’s Relayは2026-06-17〜2026-06-17、7F ときどきギャラリー・遊びのギャラリーJ・デザインギャラリーJ・デザインコレクションイベントスペース"
+      ]
+    },
+    "SRC_EVENT_039": {
+      "title": "【JDMC百貨店】「みどり野のきもの」市",
+      "url": "https://www.jdmc-dept.example/guide/event-039",
+      "type": "store_guide",
+      "facts_used": [
+        "【JDMC百貨店】「みどり野のきもの」市は2026-10-21〜2026-10-26、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_040": {
+      "title": "第四回 全国伝統的工芸品祭「みどり野名匠市」",
+      "url": "https://www.jdmc-dept.example/guide/event-040",
+      "type": "store_guide",
+      "facts_used": [
+        "第四回 全国伝統的工芸品祭「みどり野名匠市」は2026-02-18〜2026-02-23、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_041": {
+      "title": "JDMC百貨店「みどり野の男」市",
+      "url": "https://www.jdmc-dept.example/guide/event-041",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMC百貨店「みどり野の男」市は2026-05-12〜2026-05-18、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_042": {
+      "title": "「みどり野の男」市",
+      "url": "https://www.jdmc-dept.example/guide/event-042",
+      "type": "store_guide",
+      "facts_used": [
+        "「みどり野の男」市は2026-10-13〜2026-10-19、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_034": {
+      "title": "GLASSES & NOTES",
+      "url": "https://www.jdmc-dept.example/guide/event-034",
+      "type": "store_guide",
+      "facts_used": [
+        "GLASSES & NOTESは2026-05-13〜2026-05-26、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_035": {
+      "title": "インテリアフェア 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-035",
+      "type": "store_guide",
+      "facts_used": [
+        "インテリアフェア 2026は2026-07-01〜2026-07-06、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_036": {
+      "title": "JDMCの地域共創~日本の夏~",
+      "url": "https://www.jdmc-dept.example/guide/event-036",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMCの地域共創~日本の夏~は2026-06-17〜2026-07-14、JDMC百貨店（全館キャンペーン）"
+      ]
+    },
+    "SRC_EVENT_037": {
+      "title": "JDMC創業記念「JDMC Anniversary Weeks 2026」",
+      "url": "https://www.jdmc-dept.example/guide/event-037",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMC創業記念「JDMC Anniversary Weeks 2026」は2026-10-28〜2026-11-10、各階"
+      ]
+    },
+    "SRC_EVENT_043": {
+      "title": "雲澄工房のうつわ展",
+      "url": "https://www.jdmc-dept.example/guide/event-043",
+      "type": "store_guide",
+      "facts_used": [
+        "雲澄工房のうつわ展は2026-05-27〜2026-06-02、7F テーブルライフ"
+      ]
+    },
+    "SRC_EVENT_044": {
+      "title": "スプリングパレット~春を彩るファッション~",
+      "url": "https://www.jdmc-dept.example/guide/event-044",
+      "type": "store_guide",
+      "facts_used": [
+        "スプリングパレット~春を彩るファッション~は2026-03-18〜2026-03-24、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_045": {
+      "title": "スプリングコスメティックフェア2026",
+      "url": "https://www.jdmc-dept.example/guide/event-045",
+      "type": "store_guide",
+      "facts_used": [
+        "スプリングコスメティックフェア2026は2026-02-04〜2026-02-04、1F 化粧品 / jdmc-dept.example"
+      ]
+    },
+    "SRC_EVENT_046": {
+      "title": "春のクリエイターズフェア",
+      "url": "https://www.jdmc-dept.example/guide/event-046",
+      "type": "store_guide",
+      "facts_used": [
+        "春のクリエイターズフェアは2026-03-25〜2026-03-31、1Fスペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_047": {
+      "title": "サマー コスメティック フェア 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-047",
+      "type": "store_guide",
+      "facts_used": [
+        "サマー コスメティック フェア 2026は2026-04-15〜2026-05-26、1F 化粧品 / jdmc-dept.example"
+      ]
+    },
+    "SRC_EVENT_048": {
+      "title": "第7回 みどり野・暮らしの商店街",
+      "url": "https://www.jdmc-dept.example/guide/event-048",
+      "type": "store_guide",
+      "facts_used": [
+        "第7回 みどり野・暮らしの商店街は2026-04-15〜2026-04-20、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_049": {
+      "title": "MIDORINOの百傘会2026",
+      "url": "https://www.jdmc-dept.example/guide/event-049",
+      "type": "store_guide",
+      "facts_used": [
+        "MIDORINOの百傘会2026は2026-05-27〜2026-06-16、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_050": {
+      "title": "ワールドジュエリーフォーラム",
+      "url": "https://www.jdmc-dept.example/guide/event-050",
+      "type": "store_guide",
+      "facts_used": [
+        "ワールドジュエリーフォーラムは2026-02-25〜2026-03-05、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_051": {
+      "title": "ワールドジュエリーフォーラム 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-051",
+      "type": "store_guide",
+      "facts_used": [
+        "ワールドジュエリーフォーラム 2026は2026-08-19〜2026-08-25、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_052": {
+      "title": "~JDMC百貨店 新春特別企画~ JDMCの招福袋",
+      "url": "https://www.jdmc-dept.example/guide/event-052",
+      "type": "store_guide",
+      "facts_used": [
+        "~JDMC百貨店 新春特別企画~ JDMCの招福袋は2026-01-03〜2026-01-03、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_053": {
+      "title": "年始の行事食",
+      "url": "https://www.jdmc-dept.example/guide/event-053",
+      "type": "store_guide",
+      "facts_used": [
+        "年始の行事食は2026-01-04〜2026-01-06、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_054": {
+      "title": "<三津輪屋>特別販売会",
+      "url": "https://www.jdmc-dept.example/guide/event-054",
+      "type": "store_guide",
+      "facts_used": [
+        "<三津輪屋>特別販売会は2026-01-07〜2026-01-20、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_055": {
+      "title": "MOTTAI特集",
+      "url": "https://www.jdmc-dept.example/guide/event-055",
+      "type": "store_guide",
+      "facts_used": [
+        "MOTTAI特集は2026-05-20〜2026-05-26、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_056": {
+      "title": "発酵特集2026",
+      "url": "https://www.jdmc-dept.example/guide/event-056",
+      "type": "store_guide",
+      "facts_used": [
+        "発酵特集2026は2026-05-27〜2026-06-09、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_057": {
+      "title": "ヘルシー特集 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-057",
+      "type": "store_guide",
+      "facts_used": [
+        "ヘルシー特集 2026は2026-06-10〜2026-06-23、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_058": {
+      "title": "夏の涼味特集",
+      "url": "https://www.jdmc-dept.example/guide/event-058",
+      "type": "store_guide",
+      "facts_used": [
+        "夏の涼味特集は2026-06-24〜2026-06-30、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_059": {
+      "title": "富山フェア 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-059",
+      "type": "store_guide",
+      "facts_used": [
+        "富山フェア 2026は2026-07-01〜2026-07-07、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_060": {
+      "title": "ビューティー特集",
+      "url": "https://www.jdmc-dept.example/guide/event-060",
+      "type": "store_guide",
+      "facts_used": [
+        "ビューティー特集は2026-07-08〜2026-07-14、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_061": {
+      "title": "マルトキジュース特集",
+      "url": "https://www.jdmc-dept.example/guide/event-061",
+      "type": "store_guide",
+      "facts_used": [
+        "マルトキジュース特集は2026-07-29〜2026-08-04、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_062": {
+      "title": "高知フェア",
+      "url": "https://www.jdmc-dept.example/guide/event-062",
+      "type": "store_guide",
+      "facts_used": [
+        "高知フェアは2026-10-28〜2026-11-10、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_063": {
+      "title": "MIDORINO食の縁日2026",
+      "url": "https://www.jdmc-dept.example/guide/event-063",
+      "type": "store_guide",
+      "facts_used": [
+        "MIDORINO食の縁日2026は2026-04-29〜2026-05-05、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_064": {
+      "title": "〈森田つるや〉POP UP STORE",
+      "url": "https://www.jdmc-dept.example/guide/event-064",
+      "type": "store_guide",
+      "facts_used": [
+        "〈森田つるや〉POP UP STOREは2026-10-14〜2026-10-27、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_065": {
+      "title": "長崎を感じるグルメフェア",
+      "url": "https://www.jdmc-dept.example/guide/event-065",
+      "type": "store_guide",
+      "facts_used": [
+        "長崎を感じるグルメフェアは2026-02-11〜2026-02-17、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_066": {
+      "title": "桜フェア",
+      "url": "https://www.jdmc-dept.example/guide/event-066",
+      "type": "store_guide",
+      "facts_used": [
+        "桜フェアは2026-03-11〜2026-03-31、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_067": {
+      "title": "新緑フェア 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-067",
+      "type": "store_guide",
+      "facts_used": [
+        "新緑フェア 2026は2026-05-06〜2026-05-19、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_068": {
+      "title": "<梢屋本店>特集",
+      "url": "https://www.jdmc-dept.example/guide/event-068",
+      "type": "store_guide",
+      "facts_used": [
+        "<梢屋本店>特集は2026-04-01〜2026-04-14、B2F ライブキッチン"
+      ]
+    },
+    "SRC_EVENT_069": {
+      "title": "月刊ホームグラフ×MIDORINO FROZEN GOURMET",
+      "url": "https://www.jdmc-dept.example/guide/event-069",
+      "type": "store_guide",
+      "facts_used": [
+        "月刊ホームグラフ×MIDORINO FROZEN GOURMETは2026-10-01〜2026-10-01、B2F ミドリノ フローズン グルメ"
+      ]
+    },
+    "SRC_EVENT_070": {
+      "title": "Midorino Valentine World 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-070",
+      "type": "store_guide",
+      "facts_used": [
+        "Midorino Valentine World 2026は2026-02-04〜2026-02-14、8F イベントスクエア , B1F 洋菓子, JDMCオンラインストア"
+      ]
+    },
+    "SRC_EVENT_071": {
+      "title": "ル・ショコラ・セドリック・ラヴァンがJDMC百貨店に初登場!2026年3月17日まで",
+      "url": "https://www.jdmc-dept.example/guide/event-071",
+      "type": "store_guide",
+      "facts_used": [
+        "ル・ショコラ・セドリック・ラヴァンがJDMC百貨店に初登場!2026年3月17日までは2026-01-31〜2026-03-17、B1F 洋菓子"
+      ]
+    },
+    "SRC_EVENT_072": {
+      "title": "新春の味",
+      "url": "https://www.jdmc-dept.example/guide/event-072",
+      "type": "store_guide",
+      "facts_used": [
+        "新春の味は2026-01-03〜2026-01-06、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_073": {
+      "title": "1月の美味しいもの特集",
+      "url": "https://www.jdmc-dept.example/guide/event-073",
+      "type": "store_guide",
+      "facts_used": [
+        "1月の美味しいもの特集は2026-01-07〜2026-01-13、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_074": {
+      "title": "青森の美味しいもの&バラエティ特集",
+      "url": "https://www.jdmc-dept.example/guide/event-074",
+      "type": "store_guide",
+      "facts_used": [
+        "青森の美味しいもの&バラエティ特集は2026-01-14〜2026-01-20、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_075": {
+      "title": "くまもと逸品 グルメフェア",
+      "url": "https://www.jdmc-dept.example/guide/event-075",
+      "type": "store_guide",
+      "facts_used": [
+        "くまもと逸品 グルメフェアは2026-01-21〜2026-01-27、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_076": {
+      "title": "JDMC感謝会グルメフェア 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-076",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMC感謝会グルメフェア 2026は2026-03-04〜2026-03-10、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_077": {
+      "title": "ふくしま、未来へつなぐ味",
+      "url": "https://www.jdmc-dept.example/guide/event-077",
+      "type": "store_guide",
+      "facts_used": [
+        "ふくしま、未来へつなぐ味は2026-03-11〜2026-03-17、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_078": {
+      "title": "春のグルメウィーク",
+      "url": "https://www.jdmc-dept.example/guide/event-078",
+      "type": "store_guide",
+      "facts_used": [
+        "春のグルメウィークは2026-03-18〜2026-03-24、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_079": {
+      "title": "春の京都フェア",
+      "url": "https://www.jdmc-dept.example/guide/event-079",
+      "type": "store_guide",
+      "facts_used": [
+        "春の京都フェアは2026-03-25〜2026-03-31、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_080": {
+      "title": "4月の美味しいもの特集",
+      "url": "https://www.jdmc-dept.example/guide/event-080",
+      "type": "store_guide",
+      "facts_used": [
+        "4月の美味しいもの特集は2026-04-01〜2026-04-07、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_081": {
+      "title": "卯月バラエティ",
+      "url": "https://www.jdmc-dept.example/guide/event-081",
+      "type": "store_guide",
+      "facts_used": [
+        "卯月バラエティは2026-04-08〜2026-04-14、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_082": {
+      "title": "古今東西香るスパイスフェア Part1",
+      "url": "https://www.jdmc-dept.example/guide/event-082",
+      "type": "store_guide",
+      "facts_used": [
+        "古今東西香るスパイスフェア Part1は2026-04-15〜2026-04-21、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_083": {
+      "title": "古今東西香るスパイスフェア Part2",
+      "url": "https://www.jdmc-dept.example/guide/event-083",
+      "type": "store_guide",
+      "facts_used": [
+        "古今東西香るスパイスフェア Part2は2026-04-22〜2026-04-28、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_084": {
+      "title": "味わう縁日 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-084",
+      "type": "store_guide",
+      "facts_used": [
+        "味わう縁日 2026は2026-04-29〜2026-05-05、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_085": {
+      "title": "人気の味特集 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-085",
+      "type": "store_guide",
+      "facts_used": [
+        "人気の味特集 2026は2026-05-06〜2026-05-12、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_086": {
+      "title": "群馬おいしいもの紀行2026",
+      "url": "https://www.jdmc-dept.example/guide/event-086",
+      "type": "store_guide",
+      "facts_used": [
+        "群馬おいしいもの紀行2026は2026-05-13〜2026-05-19、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_087": {
+      "title": "皐月グルメバラエティ2026",
+      "url": "https://www.jdmc-dept.example/guide/event-087",
+      "type": "store_guide",
+      "facts_used": [
+        "皐月グルメバラエティ2026は2026-05-20〜2026-05-26、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_088": {
+      "title": "初夏のスタミナフェア 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-088",
+      "type": "store_guide",
+      "facts_used": [
+        "初夏のスタミナフェア 2026は2026-06-03〜2026-06-09、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_089": {
+      "title": "6月の美味しいもの特集",
+      "url": "https://www.jdmc-dept.example/guide/event-089",
+      "type": "store_guide",
+      "facts_used": [
+        "6月の美味しいもの特集は2026-06-10〜2026-06-16、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_090": {
+      "title": "父の日グルメウィーク 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-090",
+      "type": "store_guide",
+      "facts_used": [
+        "父の日グルメウィーク 2026は2026-06-17〜2026-06-23、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_091": {
+      "title": "水無月フェア",
+      "url": "https://www.jdmc-dept.example/guide/event-091",
+      "type": "store_guide",
+      "facts_used": [
+        "水無月フェアは2026-06-24〜2026-06-30、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_092": {
+      "title": "富山の美味しい&バラエティ特集",
+      "url": "https://www.jdmc-dept.example/guide/event-092",
+      "type": "store_guide",
+      "facts_used": [
+        "富山の美味しい&バラエティ特集は2026-07-01〜2026-07-07、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_093": {
+      "title": "真夏のグルメウィーク",
+      "url": "https://www.jdmc-dept.example/guide/event-093",
+      "type": "store_guide",
+      "facts_used": [
+        "真夏のグルメウィークは2026-07-29〜2026-08-04、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_094": {
+      "title": "JDMC Anniversary Food Collection",
+      "url": "https://www.jdmc-dept.example/guide/event-094",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMC Anniversary Food Collectionは2026-10-28〜2026-11-03、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_095": {
+      "title": "7月の美味しいもの特集",
+      "url": "https://www.jdmc-dept.example/guide/event-095",
+      "type": "store_guide",
+      "facts_used": [
+        "7月の美味しいもの特集は2026-07-08〜2026-07-14、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_096": {
+      "title": "めんそーれ!沖縄グルメフェア2026",
+      "url": "https://www.jdmc-dept.example/guide/event-096",
+      "type": "store_guide",
+      "facts_used": [
+        "めんそーれ!沖縄グルメフェア2026は2026-05-27〜2026-06-02、B1F 食品催場"
+      ]
+    },
+    "SRC_EVENT_097": {
+      "title": "シルバーウィーク ワインフェア",
+      "url": "https://www.jdmc-dept.example/guide/event-097",
+      "type": "store_guide",
+      "facts_used": [
+        "シルバーウィーク ワインフェアは2026-09-19〜2026-09-23、B1F デリマルシェ ヴァン"
+      ]
+    },
+    "SRC_EVENT_098": {
+      "title": "今週のMIDORINOスイート:京 嵯峨野 笹音庵、ミドリノ プティ フラン",
+      "url": "https://www.jdmc-dept.example/guide/event-098",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイート:京 嵯峨野 笹音庵、ミドリノ プティ フランは2026-01-03〜2026-01-13、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_099": {
+      "title": "今週のMIDORINOスイート:TOMOYA COFFEE、口ひげのシュークリーム工房",
+      "url": "https://www.jdmc-dept.example/guide/event-099",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイート:TOMOYA COFFEE、口ひげのシュークリーム工房は2026-01-14〜2026-01-20、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_100": {
+      "title": "今週のMIDORINOスイート:Kotone、10時のドーナツ、菓舗まるやま",
+      "url": "https://www.jdmc-dept.example/guide/event-100",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイート:Kotone、10時のドーナツ、菓舗まるやまは2026-01-21〜2026-01-27、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_101": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-101",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-02-15〜2026-02-24、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_102": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-102",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-02-25〜2026-03-03、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_103": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-103",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-03-04〜2026-03-14、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_104": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-104",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-03-15〜2026-03-24、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_105": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-105",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-03-25〜2026-03-31、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_106": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-106",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-04-01〜2026-04-07、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_107": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-107",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-04-08〜2026-04-14、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_108": {
+      "title": "MIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-108",
+      "type": "store_guide",
+      "facts_used": [
+        "MIDORINOスイートは2026-04-15〜2026-04-21、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_109": {
+      "title": "今週のMIDORINOスイート 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-109",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイート 2026は2026-04-22〜2026-04-28、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_110": {
+      "title": "今週のMIDORINOスイート 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-110",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイート 2026は2026-04-29〜2026-05-05、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_111": {
+      "title": "MIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-111",
+      "type": "store_guide",
+      "facts_used": [
+        "MIDORINOスイートは2026-05-06〜2026-05-12、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_112": {
+      "title": "今週のMIDORINOスイート2026",
+      "url": "https://www.jdmc-dept.example/guide/event-112",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイート2026は2026-05-13〜2026-05-05、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_113": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-113",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-10-07〜2026-10-13、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_114": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-114",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-10-28〜2026-11-03、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_115": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-115",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-06-02〜2026-06-02、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_116": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-116",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-06-03〜2026-06-09、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_117": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-117",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-06-10〜2026-06-16、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_118": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-118",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-06-17〜2026-06-23、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_119": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-119",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-06-24〜2026-06-30、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_120": {
+      "title": "富山銘菓が集結",
+      "url": "https://www.jdmc-dept.example/guide/event-120",
+      "type": "store_guide",
+      "facts_used": [
+        "富山銘菓が集結は2026-07-01〜2026-07-07、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_121": {
+      "title": "今週のMIDORINOスイート",
+      "url": "https://www.jdmc-dept.example/guide/event-121",
+      "type": "store_guide",
+      "facts_used": [
+        "今週のMIDORINOスイートは2026-07-08〜2026-07-14、B1F MIDORINOスイート"
+      ]
+    },
+    "SRC_EVENT_122": {
+      "title": "ラヴェリエ ルミエール グロウ リップスティック",
+      "url": "https://www.jdmc-dept.example/guide/event-122",
+      "type": "store_guide",
+      "facts_used": [
+        "ラヴェリエ ルミエール グロウ リップスティックは2026-05-13〜2026-05-19、1F 正面入り口前プロモーションスペース"
+      ]
+    },
+    "SRC_EVENT_123": {
+      "title": "New Jewelry - Curated Jewelry Collection -",
+      "url": "https://www.jdmc-dept.example/guide/event-123",
+      "type": "store_guide",
+      "facts_used": [
+        "New Jewelry - Curated Jewelry Collection -は2026-08-26〜2026-09-01、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_124": {
+      "title": "【2025年2月27日NEW OPEN】ナチュレーズみどり野",
+      "url": "https://www.jdmc-dept.example/guide/event-124",
+      "type": "store_guide",
+      "facts_used": [
+        "【2025年2月27日NEW OPEN】ナチュレーズみどり野は2026-02-27〜2026-02-27、7F 美と健康"
+      ]
+    },
+    "SRC_EVENT_125": {
+      "title": "グランドホテルみどり野スイーツブティック NEW OPEN",
+      "url": "https://www.jdmc-dept.example/guide/event-125",
+      "type": "store_guide",
+      "facts_used": [
+        "グランドホテルみどり野スイーツブティック NEW OPENは2026-06-03〜2026-06-03、B1F 洋菓子"
+      ]
+    },
+    "SRC_EVENT_126": {
+      "title": "アルプス・エクセレンス",
+      "url": "https://www.jdmc-dept.example/guide/event-126",
+      "type": "store_guide",
+      "facts_used": [
+        "アルプス・エクセレンスは2026-10-09〜2026-10-09、7F 美と健康"
+      ]
+    },
+    "SRC_EVENT_127": {
+      "title": "【JDMC百貨店】〈ノーヴァ「Coat of Mine わたしとコート」〉 期間限定ショップ",
+      "url": "https://www.jdmc-dept.example/guide/event-127",
+      "type": "store_guide",
+      "facts_used": [
+        "【JDMC百貨店】〈ノーヴァ「Coat of Mine わたしとコート」〉 期間限定ショップは2026-10-28〜2026-11-03、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_128": {
+      "title": "THE MARKET by atelier VELURA",
+      "url": "https://www.jdmc-dept.example/guide/event-128",
+      "type": "store_guide",
+      "facts_used": [
+        "THE MARKET by atelier VELURAは2026-06-17〜2026-06-23、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_129": {
+      "title": "ベルポム ボーテ POPUP",
+      "url": "https://www.jdmc-dept.example/guide/event-129",
+      "type": "store_guide",
+      "facts_used": [
+        "ベルポム ボーテ POPUPは2026-04-29〜2026-05-12、1F 正面入り口前プロモーションスペース"
+      ]
+    },
+    "SRC_EVENT_135": {
+      "title": "HARLOW ポップアップ ストア",
+      "url": "https://www.jdmc-dept.example/guide/event-135",
+      "type": "store_guide",
+      "facts_used": [
+        "HARLOW ポップアップ ストアは2026-07-22〜2026-08-18、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_131": {
+      "title": "WEAVE POP UP SHOP",
+      "url": "https://www.jdmc-dept.example/guide/event-131",
+      "type": "store_guide",
+      "facts_used": [
+        "WEAVE POP UP SHOPは2026-11-04〜2026-11-17、7F THE LIVING"
+      ]
+    },
+    "SRC_EVENT_132": {
+      "title": "〈クラフトマンワールド〉職人技が光る革小物とジュエリーの展示会",
+      "url": "https://www.jdmc-dept.example/guide/event-132",
+      "type": "store_guide",
+      "facts_used": [
+        "〈クラフトマンワールド〉職人技が光る革小物とジュエリーの展示会は2026-01-21〜2026-01-27、1F スペースオブミドリノ"
+      ]
+    },
+    "SRC_EVENT_133": {
+      "title": "クラフトマンワールド",
+      "url": "https://www.jdmc-dept.example/guide/event-133",
+      "type": "store_guide",
+      "facts_used": [
+        "クラフトマンワールドは2026-06-24〜2026-07-07、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_134": {
+      "title": "lumena GIFT ~FINEST DAYS~",
+      "url": "https://www.jdmc-dept.example/guide/event-134",
+      "type": "store_guide",
+      "facts_used": [
+        "lumena GIFT ~FINEST DAYS~は2026-11-04〜2026-11-10、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_144": {
+      "title": "MIDORINO ART FESTA 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-144",
+      "type": "store_guide",
+      "facts_used": [
+        "MIDORINO ART FESTA 2026は2026-05-20〜2026-06-01、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_145": {
+      "title": "MIDORINO ART FESTA",
+      "url": "https://www.jdmc-dept.example/guide/event-145",
+      "type": "store_guide",
+      "facts_used": [
+        "MIDORINO ART FESTAは2026-10-28〜2026-11-09、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_146": {
+      "title": "MIDORINO DOG ウェルネス サマー",
+      "url": "https://www.jdmc-dept.example/guide/event-146",
+      "type": "store_guide",
+      "facts_used": [
+        "MIDORINO DOG ウェルネス サマーは2026-06-03〜2026-06-08、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_137": {
+      "title": "kozue POP UP SHOP",
+      "url": "https://www.jdmc-dept.example/guide/event-137",
+      "type": "store_guide",
+      "facts_used": [
+        "kozue POP UP SHOPは2026-08-19〜2026-09-15、7F THE LIVING"
+      ]
+    },
+    "SRC_EVENT_138": {
+      "title": "Brandt POP UP SHOP",
+      "url": "https://www.jdmc-dept.example/guide/event-138",
+      "type": "store_guide",
+      "facts_used": [
+        "Brandt POP UP SHOPは2026-09-23〜2026-10-20、7F THE LIVING"
+      ]
+    },
+    "SRC_EVENT_139": {
+      "title": "ポッピンデパート",
+      "url": "https://www.jdmc-dept.example/guide/event-139",
+      "type": "store_guide",
+      "facts_used": [
+        "ポッピンデパートは2026-03-17〜2026-04-13、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_140": {
+      "title": "LYSFOLDのある暮らし",
+      "url": "https://www.jdmc-dept.example/guide/event-140",
+      "type": "store_guide",
+      "facts_used": [
+        "LYSFOLDのある暮らしは2026-10-07〜2026-11-17、7F THE LIVING"
+      ]
+    },
+    "SRC_EVENT_141": {
+      "title": "forme douce POP UP SHOP",
+      "url": "https://www.jdmc-dept.example/guide/event-141",
+      "type": "store_guide",
+      "facts_used": [
+        "forme douce POP UP SHOPは2026-07-17〜2026-08-18、7F THE LIVING"
+      ]
+    },
+    "SRC_EVENT_142": {
+      "title": "Meet Jewelry ~2026年4月8日スタート",
+      "url": "https://www.jdmc-dept.example/guide/event-142",
+      "type": "store_guide",
+      "facts_used": [
+        "Meet Jewelry ~2026年4月8日スタートは2026-04-08〜2026-04-14、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_143": {
+      "title": "【JDMC百貨店】Meet Jewelry",
+      "url": "https://www.jdmc-dept.example/guide/event-143",
+      "type": "store_guide",
+      "facts_used": [
+        "【JDMC百貨店】Meet Jewelryは2026-09-23〜2026-09-29、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_147": {
+      "title": "うさぎのルルと楽しむ期間限定ショップ",
+      "url": "https://www.jdmc-dept.example/guide/event-147",
+      "type": "store_guide",
+      "facts_used": [
+        "うさぎのルルと楽しむ期間限定ショップは2026-04-22〜2026-05-11、8F イベントスクエア"
+      ]
+    },
+    "SRC_EVENT_136": {
+      "title": "フムラ × フォルム・ドゥース コラボPOP UP",
+      "url": "https://www.jdmc-dept.example/guide/event-136",
+      "type": "store_guide",
+      "facts_used": [
+        "フムラ × フォルム・ドゥース コラボPOP UPは2026-01-14〜2026-02-03、7F THE LIVING"
+      ]
+    },
+    "SRC_EVENT_148": {
+      "title": "〈フィールドハウス〉20周年記念POP UP",
+      "url": "https://www.jdmc-dept.example/guide/event-148",
+      "type": "store_guide",
+      "facts_used": [
+        "〈フィールドハウス〉20周年記念POP UPは2026-04-15〜2026-04-28、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_156": {
+      "title": "SORAKIHON",
+      "url": "https://www.jdmc-dept.example/guide/event-156",
+      "type": "store_guide",
+      "facts_used": [
+        "SORAKIHONは2026-02-11〜2026-02-17、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_149": {
+      "title": "アクセル・ヨルゲン&サン POP UP SHOP",
+      "url": "https://www.jdmc-dept.example/guide/event-149",
+      "type": "store_guide",
+      "facts_used": [
+        "アクセル・ヨルゲン&サン POP UP SHOPは2026-04-29〜2026-06-02、7F THE LIVING"
+      ]
+    },
+    "SRC_EVENT_130": {
+      "title": "CHUSHIN",
+      "url": "https://www.jdmc-dept.example/guide/event-130",
+      "type": "store_guide",
+      "facts_used": [
+        "CHUSHINは2026-07-08〜2026-07-14、1F スペースオブミドリノ"
+      ]
+    },
+    "SRC_EVENT_150": {
+      "title": "Tröpfchen ジュエリー展:JDMC百貨店デザインギャラリーJ(6/10〜16)",
+      "url": "https://www.jdmc-dept.example/guide/event-150",
+      "type": "store_guide",
+      "facts_used": [
+        "Tröpfchen ジュエリー展:JDMC百貨店デザインギャラリーJ(6/10〜16)は2026-06-10〜2026-06-16、7F デザインギャラリーJ"
+      ]
+    },
+    "SRC_EVENT_151": {
+      "title": "アスコット エドワード グレイ「アスコット カントリー」ポップアップストア",
+      "url": "https://www.jdmc-dept.example/guide/event-151",
+      "type": "store_guide",
+      "facts_used": [
+        "アスコット エドワード グレイ「アスコット カントリー」ポップアップストアは2026-03-11〜2026-03-17、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_154": {
+      "title": "SHIROTSUME 30周年『くすっ』な暮らし展",
+      "url": "https://www.jdmc-dept.example/guide/event-154",
+      "type": "store_guide",
+      "facts_used": [
+        "SHIROTSUME 30周年『くすっ』な暮らし展は2026-09-16〜2026-09-22、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_152": {
+      "title": "マノン SPECIAL POP-UP STORE",
+      "url": "https://www.jdmc-dept.example/guide/event-152",
+      "type": "store_guide",
+      "facts_used": [
+        "マノン SPECIAL POP-UP STOREは2026-10-07〜2026-10-13、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_153": {
+      "title": "ガストン ルヴェル ポップインイベント",
+      "url": "https://www.jdmc-dept.example/guide/event-153",
+      "type": "store_guide",
+      "facts_used": [
+        "ガストン ルヴェル ポップインイベントは2026-10-28〜2026-11-03、2F ガストン ルヴェル"
+      ]
+    },
+    "SRC_EVENT_155": {
+      "title": "新ブランド<ルシニャン> フレグランスイベント",
+      "url": "https://www.jdmc-dept.example/guide/event-155",
+      "type": "store_guide",
+      "facts_used": [
+        "新ブランド<ルシニャン> フレグランスイベントは2026-01-28〜2026-02-03、1F プロモーション スペース"
+      ]
+    },
+    "SRC_EVENT_157": {
+      "title": "津軽ツナガルマルシェ",
+      "url": "https://www.jdmc-dept.example/guide/event-157",
+      "type": "store_guide",
+      "facts_used": [
+        "津軽ツナガルマルシェは2026-01-14〜2026-01-20、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_158": {
+      "title": "kotorimon POP UP SHOP 2026",
+      "url": "https://www.jdmc-dept.example/guide/event-158",
+      "type": "store_guide",
+      "facts_used": [
+        "kotorimon POP UP SHOP 2026は2026-04-29〜2026-05-05、1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_EVENT_159": {
+      "title": "「ソランジュ」リニューアルオープン! JDMC百貨店限定アイテムも登場 - 10月9日(金)",
+      "url": "https://www.jdmc-dept.example/guide/event-159",
+      "type": "store_guide",
+      "facts_used": [
+        "「ソランジュ」リニューアルオープン! JDMC百貨店限定アイテムも登場 - 10月9日(金)は2026-10-09〜2026-10-09、JDMC百貨店けやき通り館1階"
+      ]
+    },
+    "SRC_EVENT_160": {
+      "title": "2026年春のJDMC感謝会",
+      "url": "https://www.jdmc-dept.example/guide/event-160",
+      "type": "store_guide",
+      "facts_used": [
+        "2026年春のJDMC感謝会は2026-03-06〜2026-03-07、各階"
+      ]
+    },
+    "SRC_EVENT_161": {
+      "title": "アニメ天灯花縁展 -星河流転-",
+      "url": "https://www.jdmc-dept.example/guide/event-161",
+      "type": "store_guide",
+      "facts_used": [
+        "アニメ天灯花縁展 -星河流転-は2026-09-05〜2026-09-29、けやき通り館 2Fミドリノミライミュージアム"
+      ]
+    },
+    "SRC_FLOOR_MAP_FLOOR_1F": {
+      "title": "フロアマップ 1F",
+      "url": "https://www.jdmc-dept.example/guide/floor-map-floor-1f",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_FLOOR_MAP_FLOOR_2F": {
+      "title": "フロアマップ 2F",
+      "url": "https://www.jdmc-dept.example/guide/floor-map-floor-2f",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_FLOOR_MAP_FLOOR_3F": {
+      "title": "フロアマップ 3F",
+      "url": "https://www.jdmc-dept.example/guide/floor-map-floor-3f",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_FLOOR_MAP_FLOOR_4F": {
+      "title": "フロアマップ 4F",
+      "url": "https://www.jdmc-dept.example/guide/floor-map-floor-4f",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_FLOOR_MAP_FLOOR_5F": {
+      "title": "フロアマップ 5F",
+      "url": "https://www.jdmc-dept.example/guide/floor-map-floor-5f",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_FLOOR_MAP_FLOOR_6F": {
+      "title": "フロアマップ 6F",
+      "url": "https://www.jdmc-dept.example/guide/floor-map-floor-6f",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_FLOOR_MAP_FLOOR_7F": {
+      "title": "フロアマップ 7F",
+      "url": "https://www.jdmc-dept.example/guide/floor-map-floor-7f",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_FLOOR_MAP_FLOOR_8F": {
+      "title": "フロアマップ 8F",
+      "url": "https://www.jdmc-dept.example/guide/floor-map-floor-8f",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_FLOOR_MAP_FLOOR_B1": {
+      "title": "フロアマップ B1",
+      "url": "https://www.jdmc-dept.example/guide/floor-map-floor-b1",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_FLOOR_MAP_FLOOR_B2": {
+      "title": "フロアマップ B2",
+      "url": "https://www.jdmc-dept.example/guide/floor-map-floor-b2",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_FLOOR_MAP_FLOOR_R": {
+      "title": "フロアマップ R",
+      "url": "https://www.jdmc-dept.example/guide/floor-map-floor-r",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_HIGASHI": {
+      "title": "東みどり野駅",
+      "url": "https://www.midori-transit.example/higashi",
+      "type": "transport",
+      "facts_used": [
+        "都営かもめ線 東みどり野駅",
+        "みどりメトロ青葉線乗換"
+      ]
+    },
+    "SRC_JR_ASAHICHO": {
+      "title": "JR あさひ町駅",
+      "url": "https://www.midori-transit.example/jr-asahicho",
+      "type": "transport",
+      "facts_used": [
+        "あさひ町駅はJR線の駅",
+        "みどり野口あり"
+      ]
+    },
+    "SRC_KYOTO_FAIR": {
+      "title": "Kyoto Shichimi Hitofuriya Special Sales Event",
+      "url": "https://www.jdmc-dept.example/guide/kyoto-fair",
+      "type": "store_guide",
+      "facts_used": [
+        "2026-04-15〜2026-04-28",
+        "B2F Live Kitchen"
+      ]
+    },
+    "SRC_LIBRARY": {
+      "title": "さくら橋図書館",
+      "url": "https://www.city-midori.example/library",
+      "type": "public_office",
+      "facts_used": [
+        "東京都みどり区新港1-13-14 本の森みどり2〜5階",
+        "03-0124-1952",
+        "平日・土曜9:00〜21:00、日曜・休日9:00〜17:00"
+      ]
+    },
+    "SRC_MAKEUP": {
+      "title": "【9月開催】JDMC百貨店のメイクレッスン",
+      "url": "https://www.jdmc-dept.example/guide/makeup",
+      "type": "store_guide",
+      "facts_used": [
+        "2026-09-01〜2026-09-30",
+        "瑞香堂・ペルル・ド・ニュイ ボーテ・N·O·A・KTLは1階化粧品",
+        "瑞香堂 03-0153-3769",
+        "ペルル・ド・ニュイ ボーテ 03-0154-4142",
+        "N·O·A 03-0116-7968",
+        "KTL 03-0210-7030"
+      ]
+    },
+    "SRC_METRO_MIDORINO": {
+      "title": "みどり野駅（みどりメトロ）",
+      "url": "https://www.midori-transit.example/metro-midorino",
+      "type": "transport",
+      "facts_used": [
+        "みどり野駅C2出口にJDMC百貨店",
+        "みどり野線・つばさ線・青葉線"
+      ]
+    },
+    "SRC_METRO_MIDORINO1": {
+      "title": "みどり野一丁目駅（みどりメトロ）",
+      "url": "https://www.midori-transit.example/metro-midorino1",
+      "type": "transport",
+      "facts_used": [
+        "あさひ町線 みどり野一丁目駅"
+      ]
+    },
+    "SRC_RESTAURANT": {
+      "title": "レストラン・カフェ一覧",
+      "url": "https://www.jdmc-dept.example/guide/restaurant",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_01": {
+      "title": "ミドリノキャピタル",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-01",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_02": {
+      "title": "茶のしずく",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-02",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_03": {
+      "title": "カフェ モンテリーナ",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-03",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_08": {
+      "title": "中国名菜「みどり野翠苑」",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-08",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_04": {
+      "title": "千草発酵「発酵カフェ」",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-04",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_05": {
+      "title": "とんかつ「楓亭」",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-05",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_06": {
+      "title": "すし汐見 潮音",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-06",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_07": {
+      "title": "JDカフェ",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-07",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_09": {
+      "title": "ルーチェ クッチーナ",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-09",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_10": {
+      "title": "洋食「白樺軒」| 旬の食材を活かした大人のフランス料理 - JDMC百貨店8階",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-10",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_11": {
+      "title": "清風庵 みどりの竹林屋",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-11",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_12": {
+      "title": "寿司汐見",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-12",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_13": {
+      "title": "本町 かも八 みどり野店",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-13",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_RESTAURANT_14": {
+      "title": "港浜「瀬音本店」",
+      "url": "https://www.jdmc-dept.example/guide/restaurant-14",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_SEP_FOOD": {
+      "title": "B1F Food Event Area September Delicacies",
+      "url": "https://www.jdmc-dept.example/guide/sep-food",
+      "type": "store_guide",
+      "facts_used": [
+        "2026-09-02〜2026-09-08",
+        "B1F Food Event Space"
+      ]
+    },
+    "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT": {
+      "title": "TEL注 その他売場 取扱い一覧（電話番号）",
+      "url": "https://www.jdmc-dept.example/guide/services-tel-order-shop-contact",
+      "type": "store_guide",
+      "facts_used": []
+    },
+    "SRC_THANKS_FAIR_ARTIST": {
+      "title": "【化粧品】2026年秋のJDMC感謝会 アーティスト入店情報",
+      "url": "https://www.jdmc-dept.example/guide/thanks-fair-artist",
+      "type": "store_guide",
+      "facts_used": [
+        "2026-09-11〜2026-09-12",
+        "KTL 03-0210-7030",
+        "マルク・ドラン 03-0178-4094",
+        "オーベリー 03-0191-8943",
+        "MIKURI 03-0209-6657"
+      ]
+    },
+    "SRC_STORE": {
+      "title": "店舗紹介 - JDMC-企業サイト",
+      "url": "https://www.jdmc-dept.example/guide/store",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMC百貨店所在地: 東京都みどり区みどり野2丁目4番1号",
+        "大代表: 03-0100-1000",
+        "建物: 地下2階・地上8階",
+        "みどり野駅C2出口直結",
+        "みどり野一丁目駅5番出口徒歩3分",
+        "東みどり野駅B4出口徒歩3分",
+        "JRあさひ町駅徒歩8分"
+      ]
+    },
+    "SRC_SHIRANAMI": {
+      "title": "＜SHIRANAMI／シラナミ＞期間限定オープン",
+      "url": "https://www.jdmc-dept.example/guide/shiranami",
+      "type": "store_guide",
+      "facts_used": [
+        "2F SHIRANAMI",
+        "2026-09-03から期間限定オープン"
+      ]
+    },
+    "SRC_HALDEN": {
+      "title": "HALDEN POP-UP STORE",
+      "url": "https://www.jdmc-dept.example/guide/halden",
+      "type": "store_guide",
+      "facts_used": [
+        "2026-01-28〜2026-02-10",
+        "1F スペース・オブ・ミドリノ"
+      ]
+    },
+    "SRC_SERVICES_SUPPORT": {
+      "title": "お体の不自由なお客様・ご高齢のお客様",
+      "url": "https://www.jdmc-dept.example/guide/services-support",
+      "type": "store_guide",
+      "facts_used": [
+        "専用エレベーターは1階中央エレベーター（カステリーニ横）、地下1階〜屋上止まり"
+      ]
+    },
+    "SRC_SERVICES_CHILDREN": {
+      "title": "お子様連れのお客様",
+      "url": "https://www.jdmc-dept.example/guide/services-children",
+      "type": "store_guide",
+      "facts_used": [
+        "ベビー休憩室は6階子供服売場内。授乳室・ベビーベッドがあり、ミルクも作れる"
+      ]
+    },
+    "SRC_SERVICES_GENERALINFO": {
+      "title": "総合案内",
+      "url": "https://www.jdmc-dept.example/guide/services-generalinfo",
+      "type": "store_guide",
+      "facts_used": [
+        "店内のご案内所は1階総合案内所・さくら橋口案内所"
+      ]
+    },
+    "SRC_JDMC_POINT_FAQ": {
+      "title": "よくあるご質問（FAQ） - JDMCポイントカード",
+      "url": "https://www.jdmc-dept.example/guide/jdmc-point-faq",
+      "type": "store_guide",
+      "facts_used": [
+        "JDMC百貨店は全館で無料Wi-Fi（JDMC_Wi-Fi）を提供"
+      ]
+    },
+    "SRC_POLICE_HOKOTEN": {
+      "title": "特定禁止区域・区間の歩行者用道路（警視庁）",
+      "url": "https://www.city-midori.example/police-hokoten",
+      "type": "public_office",
+      "facts_used": [
+        "みどり野地区（みどり大通り）は土曜・日曜・休日、正午から午後6時（4月〜9月）、正午から午後5時（10月〜3月）"
+      ]
+    },
+    "SRC_SERVICES_ORDER": {
+      "title": "オーダー・名入れ",
+      "url": "https://www.jdmc-dept.example/guide/services-order",
+      "type": "store_guide",
+      "facts_used": [
+        "名入れサービスの一覧（箸の名入れは掲載なし）"
+      ]
+    }
+  }
+}

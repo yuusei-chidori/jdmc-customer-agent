@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage Make Workflows"
+  short_description: "Keep Make targets safe, consistent, documented, and testable."
+  default_prompt: "Use $manage-make-workflows to inspect and maintain this repository Make workflow."

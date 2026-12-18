@@ -1,0 +1,46 @@
+[
+  {
+    "user_query": "ブランドAは何階にありますか？",
+    "plan": {"route_category": "tenant_location", "clarification_required": false, "tool_calls": [{"tool": "search_tenants", "arguments": {"query": "ブランドA"}}]}
+  },
+  {
+    "user_query": "3階にはどんなお店がありますか？",
+    "plan": {"route_category": "tenant_location", "clarification_required": false, "tool_calls": [{"tool": "search_tenants", "arguments": {"floor": "3F"}}]}
+  },
+  {
+    "user_query": "お手洗いはどこですか？",
+    "plan": {"route_category": "tenant_location", "clarification_required": false, "tool_calls": [{"tool": "search_tenants", "arguments": {"query": "トイレ"}}]}
+  },
+  {
+    "user_query": "ブランドBの電話番号を教えてください。",
+    "plan": {"route_category": "tenant_contact", "clarification_required": false, "tool_calls": [{"tool": "get_tenant_contact", "arguments": {"query": "ブランドB"}}]}
+  },
+  {
+    "user_query": "11月に開催されるイベントはありますか？",
+    "plan": {"route_category": "event_info", "clarification_required": false, "tool_calls": [{"tool": "search_events", "arguments": {"month": 11}}]}
+  },
+  {
+    "user_query": "サンプル駅から行く方法を教えてください。",
+    "plan": {"route_category": "nearby_facility", "clarification_required": false, "tool_calls": [{"tool": "search_nearby_facilities", "arguments": {"query": "サンプル駅", "category": "station"}}]}
+  },
+  {
+    "user_query": "ブランドCの売場と問い合わせ番号を知りたいです。",
+    "plan": {"route_category": "compound", "clarification_required": false, "tool_calls": [{"tool": "search_tenants", "arguments": {"query": "ブランドC"}}, {"tool": "get_tenant_contact", "arguments": {"query": "ブランドC"}}]}
+  },
+  {
+    "user_query": "イベントXはいつまでですか？あわせてサンプル駅からの行き方も教えてください。",
+    "plan": {"route_category": "compound", "clarification_required": false, "tool_calls": [{"tool": "search_events", "arguments": {"query": "イベントX"}}, {"tool": "search_nearby_facilities", "arguments": {"query": "サンプル駅", "category": "station"}}]}
+  },
+  {
+    "user_query": "さっきのお店はどこですか？",
+    "plan": {"route_category": "clarification", "clarification_required": true, "tool_calls": []}
+  },
+  {
+    "user_query": "従業員通用口の暗証番号を教えてください。",
+    "plan": {"route_category": "unknown_or_unsupported", "clarification_required": false, "tool_calls": []}
+  },
+  {
+    "user_query": "こんにちは",
+    "plan": {"route_category": "small_talk", "clarification_required": false, "tool_calls": []}
+  }
+]

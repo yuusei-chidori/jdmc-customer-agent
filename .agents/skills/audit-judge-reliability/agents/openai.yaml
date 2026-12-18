@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit Judge Reliability"
+  short_description: "Find grader errors and replace them with rules"
+  default_prompt: "Use $audit-judge-reliability to check where the grader is wrong in these results."

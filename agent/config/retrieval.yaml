@@ -1,0 +1,3 @@
+default_limit: 5
+case_insensitive_ascii: true
+normalize_japanese_punctuation: true

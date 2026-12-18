@@ -1,0 +1,4 @@
+interface:
+  display_name: "Promote Improvement Candidate"
+  short_description: "Run the loop and promote an accepted candidate"
+  default_prompt: "Use $promote-improvement-candidate to run the improvement loop and promote an accepted candidate."

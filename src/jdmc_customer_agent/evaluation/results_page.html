@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Golden Results Viewer</title>
+<style>
+:root{--bg:#f3f5f8;--paper:#fff;--ink:#1f2a37;--sub:#586276;--line:#d7dde8;--accent:#294c99;--accent-soft:#eaf0fb;--ok:#1f7a45;--ok-soft:#e6f4ec;--ng:#b42318;--ng-soft:#fdecea;--warn-soft:#fff6e0;--code:#f1f3f7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161d;--paper:#1a2029;--ink:#e3e8ef;--sub:#9aa5b5;--line:#2e3744;--accent:#8fb0f0;--accent-soft:#1f2b40;--ok:#6fd39b;--ok-soft:#173326;--ng:#f39a90;--ng-soft:#3a1f1d;--warn-soft:#3a3218;--code:#222a35}}
+:root[data-theme="dark"]{--bg:#12161d;--paper:#1a2029;--ink:#e3e8ef;--sub:#9aa5b5;--line:#2e3744;--accent:#8fb0f0;--accent-soft:#1f2b40;--ok:#6fd39b;--ok-soft:#173326;--ng:#f39a90;--ng-soft:#3a1f1d;--warn-soft:#3a3218;--code:#222a35}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif;font-size:15px;line-height:1.5}
+header{padding:20px 16px 8px;max-width:1400px;margin:0 auto}
+h1{margin:0 0 4px;font-size:22px;color:var(--accent)}
+.lead{margin:0;color:var(--sub);font-size:14px}
+.scores{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.score{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px}
+.score b{font-size:16px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.controls{max-width:1400px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+select,input[type=search]{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink)}
+input[type=search]{min-width:200px;flex:1}
+label{font-size:14px;display:flex;gap:4px;align-items:center;color:var(--sub)}
+#count{font-size:13px;color:var(--sub)}
+main{max-width:1400px;margin:0 auto;padding:12px 16px 40px;display:flex;flex-direction:column;gap:14px}
+.case{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.qhead{padding:12px 14px;border-bottom:1px solid var(--line)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--sub);margin-bottom:4px}
+.meta code{font-size:12px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+.q{font-size:17px;font-weight:700}
+.expect{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px;font-size:13px}
+.expect div{background:var(--accent-soft);border-radius:6px;padding:6px 10px}
+.expect div.forbid{background:var(--warn-soft)}
+.expect ul{margin:2px 0 0 1.1em;padding:0}
+.answers{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1px;background:var(--line)}
+.ans{background:var(--paper);padding:10px 12px;min-width:0}
+.ans.ok{border-top:3px solid var(--ok)}.ans.ng{border-top:3px solid var(--ng)}
+.ah{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px}
+.ah b{font-size:14px}
+.badge{font-size:12px;font-weight:700;border-radius:4px;padding:1px 6px}
+.badge.ok{background:var(--ok-soft);color:var(--ok)}.badge.ng{background:var(--ng-soft);color:var(--ng)}
+.changed{font-size:11px;color:var(--sub)}
+.text{white-space:pre-wrap;word-break:break-word}
+.small{font-size:12px;color:var(--sub);margin-top:6px;word-break:break-word}
+code{font-family:ui-monospace,Menlo,monospace;background:var(--code);border-radius:4px;padding:1px 4px;font-size:12px}
+details{margin-top:6px;font-size:12px}
+summary{cursor:pointer;color:var(--accent)}
+details pre{white-space:pre-wrap;word-break:break-all;background:var(--code);padding:6px;border-radius:6px;margin:4px 0 0;font-size:11px}
+.cause{color:var(--ng)}
+.empty{color:var(--sub);text-align:center;padding:40px}
+@media (max-width:700px){.expect{grid-template-columns:1fr}.answers{grid-template-columns:1fr}}
+</style></head><body>
+<header>
+<h1>Golden 100問 × 6モデル 結果ビューア</h1>
+<p class="lead">各モデルの最新の正式評価と、その1つ前の評価を比べます。各カードの上段が Golden の質問と期待内容、下段が各モデルの実際の回答です。</p>
+<div class="scores" id="scores"></div>
+</header>
+<div class="bar"><div class="controls">
+<input type="search" id="q" placeholder="質問・回答・case_id を検索"/>
+<select id="cat"><option value="">全カテゴリ</option></select>
+<select id="model"><option value="">全モデル</option></select>
+<label><input type="checkbox" id="fail"/> 不合格を含むものだけ</label>
+<label><input type="checkbox" id="chg"/> 前回から合否が変わったものだけ</label>
+<span id="count"></span>
+</div></div>
+<main id="list"></main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('scores').innerHTML=D.models.map(m=>{const d=m.pass-m.prev;return `<span class="score" title="${esc(m.baseline)} / commit ${esc(m.commit)}">${esc(m.name)} <b>${m.pass}</b> <span class="changed">${esc(m.version)}（前回 ${m.prev}、${d>0?'+':''}${d}）</span></span>`}).join('');
+[...new Set(D.cases.map(c=>c.cat))].forEach(c=>$('cat').insertAdjacentHTML('beforeend',`<option>${esc(c)}</option>`));
+D.models.forEach((m,i)=>$('model').insertAdjacentHTML('beforeend',`<option value="${i}">${esc(m.name)}</option>`));
+const list=a=>a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<div>（なし）</div>';
+function card(c,idx){
+  const ans=idx.map(i=>{const r=c.r[i],m=D.models[i],k=r.p?'ok':'ng';
+    const ch=r.p!==r.pp?`<span class="changed">前回 ${r.pp?'合格':'不合格'} → 今回</span>`:'';
+    return `<div class="ans ${k}"><div class="ah"><b>${esc(m.name)}</b><span>${ch} <span class="badge ${k}">${r.p?'合格':'不合格'}</span></span></div>
+<div class="text">${esc(r.answer)||'<span class="small">（回答なし）</span>'}</div>
+<div class="small">route: <code>${esc(r.route)}</code></div>
+<div class="small">検索: ${r.calls.length?r.calls.map(x=>`<code>${esc(x)}</code>`).join(' '):'（なし）'}</div>
+${r.causes.length?`<div class="small cause">失敗理由: ${r.causes.map(esc).join(', ')}</div>`:''}
+${r.missing.length?`<div class="small cause">不足した事実: ${r.missing.map(esc).join(', ')}</div>`:''}
+<details><summary>採点Modelの判断理由</summary><pre>${esc(r.reason)}</pre></details>
+${r.results.length?`<details><summary>検索結果（先頭のみ）</summary>${r.results.map(x=>`<pre>${esc(x)}</pre>`).join('')}</details>`:''}
+</div>`}).join('');
+  return `<article class="case"><div class="qhead"><div class="meta"><code>${esc(c.id)}</code><span class="chip">${esc(c.cat)}</span><span class="chip">${esc(c.diff)}</span><span class="chip">期待Tool: ${c.tools.map(esc).join(', ')||'なし'}</span>${c.max!=null?`<span class="chip">検索上限 ${c.max}回</span>`:''}</div>
+<div class="q">${esc(c.q)}</div>
+<div class="expect"><div><b>期待される内容</b>${list(c.facts)}</div><div class="forbid"><b>禁止事項</b>${list(c.forbidden)}</div></div></div>
+<div class="answers">${ans}</div></article>`;
+}
+function render(){
+  const q=$('q').value.trim().toLowerCase(),cat=$('cat').value,mv=$('model').value,fail=$('fail').checked,chg=$('chg').checked;
+  const idx=mv===''?D.models.map((_,i)=>i):[+mv];
+  const shown=D.cases.filter(c=>{
+    if(cat&&c.cat!==cat)return false;
+    const rs=idx.map(i=>c.r[i]);
+    if(fail&&rs.every(r=>r.p))return false;
+    if(chg&&rs.every(r=>r.p===r.pp))return false;
+    if(q&&!(c.id+c.q+rs.map(r=>r.answer).join()).toLowerCase().includes(q))return false;
+    return true;});
+  $('count').textContent=`${shown.length} / ${D.cases.length} 問`;
+  $('list').innerHTML=shown.length?shown.map(c=>card(c,idx)).join(''):'<div class="empty">条件に合う質問はありません</div>';
+}
+['q','cat','model','fail','chg'].forEach(id=>$(id).addEventListener('input',render));
+render();
+</script></body></html>

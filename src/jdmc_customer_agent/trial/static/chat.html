@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案内Agent 試験運用</title>
+<style>
+:root { --bg:#f5f6f8; --card:#fff; --ink:#1d2433; --muted:#5d6678; --line:#d9dde5; --accent:#1f4e9c; --warn:#a65b00; --warn-bg:#fff4e0; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+header { background:var(--accent); color:#fff; padding:12px 16px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+header h1 { font-size:18px; margin:0; }
+header a { color:#fff; font-size:14px; }
+main { max-width:760px; margin:0 auto; padding:16px; }
+.notice { background:var(--warn-bg); border-left:4px solid var(--warn); padding:10px 14px; font-size:14px; border-radius:6px; }
+#log { margin:16px 0; display:flex; flex-direction:column; gap:12px; }
+.msg { padding:10px 14px; border-radius:10px; max-width:90%; white-space:pre-wrap; word-break:break-word; }
+.q { align-self:flex-end; background:#dfe8f7; }
+.a { align-self:flex-start; background:var(--card); border:1px solid var(--line); }
+.meta { font-size:12px; color:var(--muted); margin-top:4px; }
+.tag { display:inline-block; background:var(--warn-bg); color:var(--warn); border-radius:4px; padding:0 6px; margin-left:6px; }
+form { display:flex; gap:8px; position:sticky; bottom:0; background:var(--bg); padding:8px 0 16px; }
+textarea { flex:1; font:inherit; padding:10px; border:1px solid var(--line); border-radius:8px; resize:vertical; min-height:48px; }
+button { font:inherit; background:var(--accent); color:#fff; border:0; border-radius:8px; padding:0 20px; cursor:pointer; }
+button:disabled { opacity:.5; cursor:wait; }
+</style>
+</head>
+<body>
+<header><h1>JDMC百貨店 案内Agent（試験運用・スタッフ専用）</h1><a href="/review">確認画面へ</a></header>
+<main>
+<p class="notice">お客様になったつもりで質問してください。回答はすべて担当者が確認します。<br>
+電話番号・メールアドレスは自動で伏せて記録しますが、氏名などの個人情報は入力しないでください。</p>
+<div id="log"></div>
+<form id="ask">
+<textarea id="question" maxlength="500" placeholder="例：瑞香堂は何階ですか？" required></textarea>
+<button id="send" type="submit">送信</button>
+</form>
+</main>
+<script>
+const log = document.getElementById("log");
+const form = document.getElementById("ask");
+const input = document.getElementById("question");
+const send = document.getElementById("send");
+
+function bubble(cls, text) {
+  const el = document.createElement("div");
+  el.className = "msg " + cls;
+  el.textContent = text;
+  log.appendChild(el);
+  el.scrollIntoView({ block: "end" });
+  return el;
+}
+
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const question = input.value.trim();
+  if (!question) return;
+  send.disabled = true;
+  input.value = "";
+  const q = bubble("q", question);
+  const a = bubble("a", "回答を作成しています…");
+  try {
+    const response = await fetch("/api/ask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question }),
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || response.statusText);
+    q.textContent = data.question;
+    a.textContent = data.answer;
+    const meta = document.createElement("div");
+    meta.className = "meta";
+    meta.textContent = `No.${data.id}・${(data.latency_ms / 1000).toFixed(1)}秒`;
+    if (data.unfamiliar) {
+      const tag = document.createElement("span");
+      tag.className = "tag";
+      tag.textContent = "見慣れない質問";
+      meta.appendChild(tag);
+    }
+    a.appendChild(meta);
+  } catch (error) {
+    a.textContent = "エラー：" + error.message;
+  } finally {
+    send.disabled = false;
+    input.focus();
+  }
+});
+
+input.addEventListener("keydown", (event) => {
+  if (event.key === "Enter" && (event.metaKey || event.ctrlKey)) form.requestSubmit();
+});
+</script>
+</body>
+</html>

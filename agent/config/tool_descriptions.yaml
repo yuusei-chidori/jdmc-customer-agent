@@ -1,0 +1,28 @@
+search_tenants:
+  description: 店舗・ブランド・売場と、館内の設備・サービス（休憩室・エレベーター・案内所など）を検索する。階や場所の質問に使う
+  arguments:
+    query: 店舗名・ブランド名・設備名・商品名などの検索語。食べ物（お菓子・料理）の種類で探すときは、それを扱う売場の名前（例：ケーキ→洋菓子、寿司→レストランシティ MIDORINO）にする
+    floor: 階（"B2F"、"B1F"、"1F"〜"8F"、屋上は "R" の形式）
+    category: 売場カテゴリ（例：化粧品、婦人服、紳士服、宝飾・時計サロン、ゴルフ、レストランシティ MIDORINO、カフェ・イートイン、食品催場）。分からなければ省略する
+get_tenant_contact:
+  description: 店舗・ブランドの公開電話番号と問い合わせ用8桁番号を取得する
+  arguments:
+    query: 店舗名・ブランド名
+    tenant_id: search_tenants の結果にある tenant_id
+search_events:
+  description: 確認済みのイベント・催事（2026年1月〜2027年1月）を、名称・日付・月・会場で検索する。結果は開催中、これから、終了したものの順
+  arguments:
+    query: イベント名・キーワード
+    start_date: 期間の開始日（YYYY-MM-DD）
+    end_date: 期間の終了日（YYYY-MM-DD）
+    month: 月（1〜12の整数）
+    year: 年（例 2027）。質問に年があるときだけ month と一緒に使う
+    venue: 会場・階（例 "8F"）
+search_nearby_facilities:
+  description: 館外にある周辺の駅・公共施設・JDMC百貨店の駐車場と、アクセス方法・営業時間・料金を検索する。館内の設備には使わない
+  arguments:
+    query: 駅名・施設名・路線名
+    category: '"station"（駅）、"public_facility"（公共施設）、"parking"（駐車場）のいずれか'
+get_store_info:
+  description: JDMC百貨店の住所と出典IDを取得する
+  arguments: {}

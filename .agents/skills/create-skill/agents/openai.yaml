@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Skill"
+  short_description: "Create validated project-specific Skills"
+  default_prompt: "Use $create-skill to create a project Skill."

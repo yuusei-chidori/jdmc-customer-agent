@@ -1,0 +1,8 @@
+{
+  "store_id": "jdmc_dept",
+  "name": "JDMC百貨店",
+  "address": "東京都みどり区みどり野2丁目4番1号",
+  "source_ids": [
+    "SRC_STORE"
+  ]
+}

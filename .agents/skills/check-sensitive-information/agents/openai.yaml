@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sensitive Information Check"
+  short_description: "Check secrets and sensitive data before Git staging"
+  default_prompt: "Use $check-sensitive-information to report required credentials and scan intended changes before git add."

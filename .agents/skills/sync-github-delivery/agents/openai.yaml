@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Delivery Sync"
+  short_description: "Sync repository delivery evidence with GitHub"
+  default_prompt: "Use $sync-github-delivery to synchronize delivery work with GitHub Issues and Projects."

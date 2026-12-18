@@ -1,0 +1,151 @@
+[
+  {
+    "facility_id": "midorino_station",
+    "name": "みどり野駅",
+    "category": "station",
+    "address": null,
+    "phone": null,
+    "access": "みどりメトロみどり野線・つばさ線・青葉線。C2番出口がJDMC百貨店に直結",
+    "keywords": [
+      "地下鉄",
+      "みどり野線",
+      "つばさ線",
+      "青葉線",
+      "C2",
+      "最寄り"
+    ],
+    "source_ids": [
+      "SRC_ACCESS"
+    ]
+  },
+  {
+    "facility_id": "midorino_itchome",
+    "name": "みどり野一丁目駅",
+    "category": "station",
+    "address": null,
+    "phone": null,
+    "access": "みどりメトロあさひ町線。5番出口からJDMC百貨店まで徒歩3分",
+    "keywords": [
+      "あさひ町線",
+      "5番出口"
+    ],
+    "source_ids": [
+      "SRC_ACCESS"
+    ]
+  },
+  {
+    "facility_id": "higashi_midorino",
+    "name": "東みどり野駅",
+    "category": "station",
+    "address": null,
+    "phone": null,
+    "access": "都営地下鉄かもめ線。B4番出口からJDMC百貨店まで徒歩3分",
+    "keywords": [
+      "都営かもめ線",
+      "B4出口"
+    ],
+    "source_ids": [
+      "SRC_ACCESS"
+    ]
+  },
+  {
+    "facility_id": "jr_asahicho",
+    "name": "JRあさひ町駅",
+    "category": "station",
+    "address": null,
+    "phone": null,
+    "access": "JRあさひ町駅からJDMC百貨店まで徒歩8分",
+    "keywords": [
+      "JR",
+      "あさひ町"
+    ],
+    "source_ids": [
+      "SRC_ACCESS"
+    ]
+  },
+  {
+    "facility_id": "midori_city_office",
+    "name": "みどり区役所",
+    "category": "public_facility",
+    "address": "東京都みどり区港浜一丁目1番1号",
+    "phone": "03-0123-1579",
+    "access": "業務・窓口受付は午前8時30分から午後5時（毎週水曜日は一部の業務を除き午後7時まで）。あさひ町線新港町駅1番出口から徒歩1分、青葉線港浜駅3・4番出口から徒歩5分、青葉線・都営かもめ線東みどり野駅B3・B4番出口から徒歩6分。みどり野まで徒歩約10分",
+    "keywords": [
+      "区役所",
+      "水曜日",
+      "窓口",
+      "新港町駅"
+    ],
+    "source_ids": [
+      "SRC_CITY",
+      "SRC_CITY_ACCESS"
+    ]
+  },
+  {
+    "facility_id": "sakurabashi_library",
+    "name": "さくら橋図書館",
+    "category": "public_facility",
+    "address": "東京都みどり区新港1丁目13番14号 本の森みどり2階～5階",
+    "phone": null,
+    "access": "平日・土曜日は午前9時から午後9時、日曜日・休日は午前9時から午後5時",
+    "keywords": [
+      "図書館",
+      "本の森みどり",
+      "開館時間"
+    ],
+    "source_ids": [
+      "SRC_LIBRARY"
+    ]
+  },
+  {
+    "facility_id": "parking_1",
+    "name": "JDMC百貨店 第1駐車場",
+    "category": "parking",
+    "address": null,
+    "phone": null,
+    "access": "営業時間は午前10時45分－午後10時（日曜日、連休最終日は午前10時45分－午後9時30分）。はるかぜ通り（青葉方面）からの順路のみ。30分ごとに税込600円。税込4,000円以上のお買い上げで1時間、10,000円以上で2時間、60,000円以上で4時間無料",
+    "keywords": [
+      "駐車場",
+      "第1駐車場",
+      "車",
+      "駐車料金"
+    ],
+    "source_ids": [
+      "SRC_ACCESS"
+    ]
+  },
+  {
+    "facility_id": "parking_2",
+    "name": "JDMC百貨店 第2駐車場",
+    "category": "parking",
+    "address": null,
+    "phone": null,
+    "access": "営業時間は午前10時45分－午後7時30分。ひかり通りからの順路。30分ごとに税込300円。税込2,000円以上のお買い上げで1時間、5,000円以上で2時間、30,000円以上で4時間無料",
+    "keywords": [
+      "駐車場",
+      "第2駐車場",
+      "車",
+      "駐車料金"
+    ],
+    "source_ids": [
+      "SRC_ACCESS"
+    ]
+  },
+  {
+    "facility_id": "midorino_hokoten",
+    "name": "みどり野の歩行者天国（みどり大通り）",
+    "category": "public_facility",
+    "address": null,
+    "phone": null,
+    "access": "JDMC百貨店の前のみどり大通り（みどり野通り口交差点からみどり野8丁目交差点まで、約900メートル）。土曜・日曜・休日に実施。正午から午後6時（4月〜9月）、正午から午後5時（10月〜3月）。悪天候の日や年末年始は休止することがある",
+    "keywords": [
+      "歩行者天国",
+      "ホコ天",
+      "みどり大通り",
+      "みどり野通り"
+    ],
+    "source_ids": [
+      "SRC_POLICE_HOKOTEN"
+    ]
+  }
+]

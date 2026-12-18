@@ -1,0 +1,9 @@
+categories:
+  tenant_location: 店舗・売場・ブランドの階や場所、館内の設備・サービス（休憩室・エレベーター・案内所など）
+  tenant_contact: 公開電話番号・問い合わせ用内線番号
+  event_info: 催事・イベント（2026年〜2027年1月）
+  nearby_facility: 館外の駅・公共施設・駐車場・アクセス
+  compound: 複数カテゴリを含む問い合わせ
+  clarification: 対象を特定できず聞き返しが必要
+  unknown_or_unsupported: データ対象外または案内禁止
+  small_talk: お礼・挨拶などの雑談（Toolは呼ばない）

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage Decision Register"
+  short_description: "Maintain the canonical decision register"
+  default_prompt: "Use $manage-decision-register to record this decision."

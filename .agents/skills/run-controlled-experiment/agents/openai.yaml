@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run Controlled Experiment"
+  short_description: "Measure one change on every reference model"
+  default_prompt: "Use $run-controlled-experiment to test this change on all reference models."

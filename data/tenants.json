@@ -1,0 +1,6541 @@
+[
+  {
+    "tenant_id": "jdmc_dept",
+    "name": "JDMC百貨店",
+    "floor": null,
+    "category": "百貨店",
+    "description": "JDMC百貨店 本館（大代表）",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [
+      "大代表",
+      "代表電話",
+      "建物"
+    ],
+    "source_ids": [
+      "SRC_ACCESS"
+    ]
+  },
+  {
+    "tenant_id": "1f-001",
+    "name": "アイウェア ショップ",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-002",
+    "name": "ミルテ",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0204-4792",
+    "inquiry_extension": "02044792",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-003",
+    "name": "オルヴィア",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-004",
+    "name": "セバスチャン ドゥ リヨン",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0192-9316",
+    "inquiry_extension": "01929316",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-005",
+    "name": "ソワニ",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0162-7126",
+    "inquiry_extension": "01627126",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-006",
+    "name": "ヘレン・カーヴィル",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0186-7078",
+    "inquiry_extension": "01867078",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-007",
+    "name": "ベルクナー",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-008",
+    "name": "ミナモ",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0126-2698",
+    "inquiry_extension": "01262698",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-009",
+    "name": "コメットジュエリー",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0188-7824",
+    "inquiry_extension": "01887824",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-010",
+    "name": "クリスタリエ",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0120-9460",
+    "inquiry_extension": "01209460",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-011",
+    "name": "ブライトストーン シアトル",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0163-7499",
+    "inquiry_extension": "01637499",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-012",
+    "name": "トーリィ",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0214-8522",
+    "inquiry_extension": "02148522",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-013",
+    "name": "カルミナ",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0204-4792",
+    "inquiry_extension": "02044792",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-014",
+    "name": "ヴィアロッサ",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0159-6007",
+    "inquiry_extension": "01596007",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-015",
+    "name": "エリアーヌ",
+    "floor": "1F",
+    "category": "インターナショナルブティック",
+    "description": "1階インターナショナルブティック。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-016",
+    "name": "ラヴェリエ ブティック",
+    "floor": "1F",
+    "category": "インターナショナルブティック",
+    "description": "1階インターナショナルブティック。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-017",
+    "name": "ミル ミル ソウイチ アサギ",
+    "floor": "1F",
+    "category": "インターナショナルブティック",
+    "description": "1階インターナショナルブティック。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-018",
+    "name": "カステリーニ",
+    "floor": "1F",
+    "category": "インターナショナルブティック",
+    "description": "1階インターナショナルブティック",
+    "representative_phone": "03-0199-2927",
+    "inquiry_extension": "01992927",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-019",
+    "name": "オーギュスト・ヴァレル ウォッチ&ファインジュエリーサロン",
+    "floor": "1F",
+    "category": "インターナショナルブティック",
+    "description": "1階インターナショナルブティック",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-020",
+    "name": "オーギュスト・ヴァレル",
+    "floor": "1F",
+    "category": "インターナショナルブティック",
+    "description": "1階インターナショナルブティック",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-021",
+    "name": "アルベダ",
+    "floor": "1F",
+    "category": "インターナショナルブティック",
+    "description": "1階インターナショナルブティック。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-022",
+    "name": "青葉花壇",
+    "floor": "1F",
+    "category": "フラワーショップ",
+    "description": "1階フラワーショップ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "brand-001",
+    "name": "ケーティーエル",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": "03-0210-7030",
+    "inquiry_extension": "02107030",
+    "keywords": [
+      "KTL",
+      "メイク"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_MAKEUP"
+    ]
+  },
+  {
+    "tenant_id": "1f-023",
+    "name": "オルムリーフ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "brand-002",
+    "name": "マルク・ドラン",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": "03-0178-4094",
+    "inquiry_extension": "01784094",
+    "keywords": [
+      "MDR"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_THANKS_FAIR_ARTIST"
+    ]
+  },
+  {
+    "tenant_id": "1f-024",
+    "name": "LX-7",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-025",
+    "name": "マーシャ グレイン",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-026",
+    "name": "ルクト",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-027",
+    "name": "ケーエス オプティクロン",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-028",
+    "name": "アトリエ・ジェネラル・モンフォール",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-029",
+    "name": "アン・コスメティックス",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-030",
+    "name": "コトハ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-031",
+    "name": "ノクタソル",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-032",
+    "name": "スキンヴェール",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-033",
+    "name": "ベルナンス",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-034",
+    "name": "ダーマリエ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "brand-003",
+    "name": "ペルル・ド・ニュイ ボーテ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": "03-0154-4142",
+    "inquiry_extension": "01544142",
+    "keywords": [
+      "ペルルドニュイ"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_MAKEUP"
+    ]
+  },
+  {
+    "tenant_id": "1f-035",
+    "name": "モルラン",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-036",
+    "name": "コスメルミエ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "brand-004",
+    "name": "オーベリー",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": "03-0191-8943",
+    "inquiry_extension": "01918943",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_THANKS_FAIR_ARTIST"
+    ]
+  },
+  {
+    "tenant_id": "brand-005",
+    "name": "瑞香堂",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": "03-0153-3769",
+    "inquiry_extension": "01533769",
+    "keywords": [
+      "ZUIKODO",
+      "メイク",
+      "化粧品"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_MAKEUP"
+    ]
+  },
+  {
+    "tenant_id": "1f-037",
+    "name": "ロシュモン",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-038",
+    "name": "シン タカツキ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "brand-006",
+    "name": "ミクリ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": "03-0209-6657",
+    "inquiry_extension": "02096657",
+    "keywords": [
+      "MIKURI"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_THANKS_FAIR_ARTIST"
+    ]
+  },
+  {
+    "tenant_id": "1f-039",
+    "name": "サヤミ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-040",
+    "name": "ラヴェリエ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-041",
+    "name": "ソリティーク",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-042",
+    "name": "ジャック ホランド ビューティ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-043",
+    "name": "アロマノート ショップ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-044",
+    "name": "ノルドヴィク",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-045",
+    "name": "フレグランス ミナガワ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-046",
+    "name": "ヴェラ ホルンベルク",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-047",
+    "name": "ミルア",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "brand-007",
+    "name": "N・O・A",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": "03-0116-7968",
+    "inquiry_extension": "01167968",
+    "keywords": [
+      "NOA",
+      "N・O・A"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F",
+      "SRC_MAKEUP"
+    ]
+  },
+  {
+    "tenant_id": "1f-048",
+    "name": "メゾン ヴァルドー フレグランス",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-049",
+    "name": "ル カビネ デ パルファム",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-050",
+    "name": "ラ・ヴァレ",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-051",
+    "name": "サンティム",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-052",
+    "name": "ラ・リヴィエール",
+    "floor": "1F",
+    "category": "化粧品",
+    "description": "1階化粧品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "1f-053",
+    "name": "サキコハヤセ",
+    "floor": "1F",
+    "category": "プロモーションスペース",
+    "description": "1階プロモーションスペース",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_1F"
+    ]
+  },
+  {
+    "tenant_id": "2f-001",
+    "name": "オルテ",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": "03-0221-2133",
+    "inquiry_extension": "02212133",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-002",
+    "name": "フランソワ ベルタン",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": "03-0201-3673",
+    "inquiry_extension": "02013673",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-003",
+    "name": "エロイーズ",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": "03-0146-1158",
+    "inquiry_extension": "01461158",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-004",
+    "name": "ヴァンニ",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-005",
+    "name": "ドラン",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-006",
+    "name": "モンタルシィ",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": "03-0102-2746",
+    "inquiry_extension": "01022746",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-007",
+    "name": "サミー リン",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": "03-0156-4888",
+    "inquiry_extension": "01564888",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-008",
+    "name": "ノーラ ブラッドリー",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": "03-0173-2229",
+    "inquiry_extension": "01732229",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-009",
+    "name": "エリアーヌ",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "brand-008",
+    "name": "シラナミ",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "SHIRANAMI",
+      "horizon"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F"
+    ]
+  },
+  {
+    "tenant_id": "2f-010",
+    "name": "カスティリャーノ",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": "03-0161-6753",
+    "inquiry_extension": "01616753",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-011",
+    "name": "ロンバルディ",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": "03-0152-3396",
+    "inquiry_extension": "01523396",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-012",
+    "name": "ラファエル ソリス",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": "03-0227-4371",
+    "inquiry_extension": "02274371",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-013",
+    "name": "リリィリリィ",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F"
+    ]
+  },
+  {
+    "tenant_id": "2f-014",
+    "name": "アルプシエル",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-015",
+    "name": "ヴァルケン",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-016",
+    "name": "オーギュスト・ヴァレル",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F"
+    ]
+  },
+  {
+    "tenant_id": "2f-017",
+    "name": "アルベダ",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-018",
+    "name": "ガストン ルヴェル",
+    "floor": "2F",
+    "category": "インターナショナルブティック",
+    "description": "2階インターナショナルブティック。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "2f-019",
+    "name": "シューズ&バッグ リペアサロン",
+    "floor": "2F",
+    "category": "サービス・施設",
+    "description": "2階サービス・施設。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_2F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-001",
+    "name": "オーギュスト・ヴァレル",
+    "floor": "3F",
+    "category": "インターナショナルブティック",
+    "description": "3階インターナショナルブティック",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-002",
+    "name": "ブーラ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-003",
+    "name": "カザマ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-004",
+    "name": "ノルデ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-005",
+    "name": "エルワンルグラン",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": "03-0145-9785",
+    "inquiry_extension": "01459785",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-006",
+    "name": "C.L.B.R.",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": "03-0207-5911",
+    "inquiry_extension": "02075911",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-007",
+    "name": "ソレール",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": "03-0170-1110",
+    "inquiry_extension": "01701110",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-008",
+    "name": "リッジ®",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-009",
+    "name": "ベラルドッティ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": "03-0195-1435",
+    "inquiry_extension": "01951435",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-010",
+    "name": "マルコ ヴェントゥリ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": "03-0215-8895",
+    "inquiry_extension": "02158895",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-011",
+    "name": "ミレッタ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-012",
+    "name": "ジェラールバン",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-013",
+    "name": "桔梗",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-014",
+    "name": "ミチコ アサノ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": "03-0223-2879",
+    "inquiry_extension": "02232879",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-015",
+    "name": "トリスタ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": "03-0167-8991",
+    "inquiry_extension": "01678991",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-016",
+    "name": "ステファノヴェリ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-017",
+    "name": "カルリーノ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-018",
+    "name": "ヴェロ®",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-019",
+    "name": "ジョージ・ハント バッグ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": "03-0240-9220",
+    "inquiry_extension": "02409220",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-020",
+    "name": "ウミカゼ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-021",
+    "name": "スティル・エ・ロレンツォ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-022",
+    "name": "ダリオ ベンティ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-023",
+    "name": "ボヌールジュール",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-024",
+    "name": "ウィークサック",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ",
+    "representative_phone": "03-0222-2506",
+    "inquiry_extension": "02222506",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-025",
+    "name": "アンシェヌ",
+    "floor": "3F",
+    "category": "シューズ&バッグ",
+    "description": "3階シューズ&バッグ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-026",
+    "name": "ノラズジャーナル",
+    "floor": "3F",
+    "category": "レディース セレクトショップ",
+    "description": "3階レディース セレクトショップ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-027",
+    "name": "KMS",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0137-6801",
+    "inquiry_extension": "01376801",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-028",
+    "name": "ブランクページ サロン",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0136-6428",
+    "inquiry_extension": "01366428",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-029",
+    "name": "スピリット オブ リネア",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0205-5165",
+    "inquiry_extension": "02055165",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-030",
+    "name": "ドゥマンジュール",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0148-1904",
+    "inquiry_extension": "01481904",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-031",
+    "name": "エレガンスオリエンタル",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0197-2181",
+    "inquiry_extension": "01972181",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-032",
+    "name": "ハグ・ザ・オウル",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-033",
+    "name": "トリプルラインクロージング",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0231-5863",
+    "inquiry_extension": "02315863",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-034",
+    "name": "フィオラ",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0121-9833",
+    "inquiry_extension": "01219833",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-035",
+    "name": "ソーレ カミーチェ",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0112-6476",
+    "inquiry_extension": "01126476",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-036",
+    "name": "ノーヴァ セレクト",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0137-6801",
+    "inquiry_extension": "01376801",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-037",
+    "name": "ポルトブルー",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0228-4744",
+    "inquiry_extension": "02284744",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-038",
+    "name": "シーフォー",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-039",
+    "name": "シルヴェール",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-040",
+    "name": "ブラックウッド フィロソフィー",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-041",
+    "name": "ヴァロワンオンブルー",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0128-3444",
+    "inquiry_extension": "01283444",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-042",
+    "name": "リュミナ",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0148-1904",
+    "inquiry_extension": "01481904",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-043",
+    "name": "ボードリエール",
+    "floor": "3F",
+    "category": "婦人服",
+    "description": "3階婦人服",
+    "representative_phone": "03-0134-5682",
+    "inquiry_extension": "01345682",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "womens_accessories",
+    "name": "傘・ストール・ハンカチ",
+    "floor": "3F",
+    "category": "婦人雑貨",
+    "description": "3階婦人雑貨",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "婦人雑貨・傘売場",
+      "傘",
+      "雨傘",
+      "婦人靴",
+      "シューズ",
+      "婦人バッグ",
+      "バッグ"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-044",
+    "name": "婦人雑貨",
+    "floor": "3F",
+    "category": "婦人雑貨",
+    "description": "3階婦人雑貨。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-045",
+    "name": "ピエリーノ",
+    "floor": "3F",
+    "category": "婦人靴下",
+    "description": "3階婦人靴下。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-046",
+    "name": "婦人靴下",
+    "floor": "3F",
+    "category": "婦人靴下",
+    "description": "3階婦人靴下",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-047",
+    "name": "外国人顧客サービスカウンター",
+    "floor": "3F",
+    "category": "サービス・施設",
+    "description": "3階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "3f-048",
+    "name": "免税カウンター",
+    "floor": "3F",
+    "category": "サービス・施設",
+    "description": "3階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_3F"
+    ]
+  },
+  {
+    "tenant_id": "4f-001",
+    "name": "オーギュスト・ヴァレル",
+    "floor": "4F",
+    "category": "インターナショナルブティック",
+    "description": "4階インターナショナルブティック",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-002",
+    "name": "ソウイチ アサギ",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0158-5634",
+    "inquiry_extension": "01585634",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-003",
+    "name": "エラリア",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0107-4611",
+    "inquiry_extension": "01074611",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-004",
+    "name": "カーサ ベルトラーミ",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0131-4563",
+    "inquiry_extension": "01314563",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-005",
+    "name": "ルフレス",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-006",
+    "name": "ユリコ カタセ",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0194-1062",
+    "inquiry_extension": "01941062",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-007",
+    "name": "メソッド リュクス",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0142-8666",
+    "inquiry_extension": "01428666",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-008",
+    "name": "ネイルズブリス",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-009",
+    "name": "ウェーブ ウェーブ ソウイチ アサギ",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0196-1808",
+    "inquiry_extension": "01961808",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-010",
+    "name": "シンプルフォーク",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0135-6055",
+    "inquiry_extension": "01356055",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-011",
+    "name": "マンティーニ",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0220-1760",
+    "inquiry_extension": "02201760",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-012",
+    "name": "ユー ソウイチ アサギ",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0187-7451",
+    "inquiry_extension": "01877451",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-013",
+    "name": "ハイカラ",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0122-1206",
+    "inquiry_extension": "01221206",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-014",
+    "name": "ケンジタチバナ",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0111-6103",
+    "inquiry_extension": "01116103",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-015",
+    "name": "ラーシュオルセン",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0193-9689",
+    "inquiry_extension": "01939689",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-016",
+    "name": "マノン",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0149-2277",
+    "inquiry_extension": "01492277",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-017",
+    "name": "ブイズ",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0117-8341",
+    "inquiry_extension": "01178341",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-018",
+    "name": "セプトン",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-019",
+    "name": "KATANO(カタノ)",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-020",
+    "name": "ブランシャール",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-021",
+    "name": "ルミエラ",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-022",
+    "name": "グランドミナセ",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-023",
+    "name": "グランドミナセサロン",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-024",
+    "name": "アサヒナ",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-025",
+    "name": "ヴェルノー",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-026",
+    "name": "ベルナール・ルクール",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-027",
+    "name": "ミナセ",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-028",
+    "name": "フェルリーニ",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-029",
+    "name": "モロー",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-030",
+    "name": "ハーグレイヴ",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-031",
+    "name": "ルミナリス",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-032",
+    "name": "ボワジェ",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-033",
+    "name": "ベルトワ",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-034",
+    "name": "モンテリュー",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-035",
+    "name": "デュボワ&マルタン",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-036",
+    "name": "ハマユウ",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-037",
+    "name": "ファンデルベルグ",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-038",
+    "name": "宝想工房(ジュエリーリフォーム)",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-039",
+    "name": "エミール・ヴォラン",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-040",
+    "name": "ゼノ",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-041",
+    "name": "アルセン",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-042",
+    "name": "サロン・ド・ミドリノ(外商窓口)",
+    "floor": "4F",
+    "category": "サービス・施設",
+    "description": "4階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "4f-043",
+    "name": "時計修理カウンター (※置き時計・掛け時計の修理は承っておりません。あらかじめご了承ください。)",
+    "floor": "4F",
+    "category": "サービス・施設",
+    "description": "4階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "5f-001",
+    "name": "ケイエヌ・メイドイン・ミドリノ・ジャパン",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-002",
+    "name": "ソラムソラ",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)",
+    "representative_phone": "03-0103-3119",
+    "inquiry_extension": "01033119",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-003",
+    "name": "マッドラビット",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)",
+    "representative_phone": "03-0232-6236",
+    "inquiry_extension": "02326236",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-004",
+    "name": "ノクティア",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)",
+    "representative_phone": "03-0216-9268",
+    "inquiry_extension": "02169268",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-005",
+    "name": "クローゼリア",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)",
+    "representative_phone": "03-0230-5490",
+    "inquiry_extension": "02305490",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-006",
+    "name": "ウィンスロップ ブラザーズ",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)",
+    "representative_phone": "03-0226-3998",
+    "inquiry_extension": "02263998",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-007",
+    "name": "ブラックレーベル・ストーンゲート",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)",
+    "representative_phone": "03-0129-3817",
+    "inquiry_extension": "01293817",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-008",
+    "name": "ブルーレーベル・ストーンゲート",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)",
+    "representative_phone": "03-0129-3817",
+    "inquiry_extension": "01293817",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-009",
+    "name": "アスコット エドワード グレイ",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)",
+    "representative_phone": "03-0171-1483",
+    "inquiry_extension": "01711483",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-010",
+    "name": "ハリー・ウォルトン",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)",
+    "representative_phone": "03-0138-7174",
+    "inquiry_extension": "01387174",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-011",
+    "name": "ブラックウッド ロンドン",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)",
+    "representative_phone": "03-0157-5261",
+    "inquiry_extension": "01575261",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-012",
+    "name": "エリノア・ハドリー",
+    "floor": "5F",
+    "category": "キャラクター(婦人服・紳士服)",
+    "description": "5階キャラクター(婦人服・紳士服)",
+    "representative_phone": "03-0114-7222",
+    "inquiry_extension": "01147222",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-013",
+    "name": "ノルテ・ステージ メン",
+    "floor": "5F",
+    "category": "キャラクター(紳士服)",
+    "description": "5階キャラクター(紳士服)",
+    "representative_phone": "03-0198-2554",
+    "inquiry_extension": "01982554",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-014",
+    "name": "ヨツカド",
+    "floor": "5F",
+    "category": "キャラクター(紳士服)",
+    "description": "5階キャラクター(紳士服)",
+    "representative_phone": "03-0183-5959",
+    "inquiry_extension": "01835959",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-015",
+    "name": "Tホール",
+    "floor": "5F",
+    "category": "キャラクター(紳士服)",
+    "description": "5階キャラクター(紳士服)",
+    "representative_phone": "03-0183-5959",
+    "inquiry_extension": "01835959",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-016",
+    "name": "マティアス",
+    "floor": "5F",
+    "category": "キャラクター(紳士服)",
+    "description": "5階キャラクター(紳士服)",
+    "representative_phone": "03-0183-5959",
+    "inquiry_extension": "01835959",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-017",
+    "name": "アトリエメイド",
+    "floor": "5F",
+    "category": "ドレスアップラウンジ",
+    "description": "5階ドレスアップラウンジ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F"
+    ]
+  },
+  {
+    "tenant_id": "5f-018",
+    "name": "イージーオーダー",
+    "floor": "5F",
+    "category": "ドレスアップラウンジ",
+    "description": "5階ドレスアップラウンジ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-019",
+    "name": "ノーブルライン",
+    "floor": "5F",
+    "category": "ドレスアップラウンジ",
+    "description": "5階ドレスアップラウンジ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-020",
+    "name": "オーダーワイシャツ",
+    "floor": "5F",
+    "category": "ドレスアップラウンジ",
+    "description": "5階ドレスアップラウンジ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-021",
+    "name": "ネクタイ",
+    "floor": "5F",
+    "category": "ドレスアップラウンジ",
+    "description": "5階ドレスアップラウンジ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-022",
+    "name": "グラディオ",
+    "floor": "5F",
+    "category": "ドレスアップラウンジ",
+    "description": "5階ドレスアップラウンジ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-023",
+    "name": "ワイシャツ",
+    "floor": "5F",
+    "category": "ドレスアップラウンジ",
+    "description": "5階ドレスアップラウンジ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-024",
+    "name": "帽子・傘",
+    "floor": "5F",
+    "category": "帽子・傘",
+    "description": "5階帽子・傘。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-025",
+    "name": "オルテ",
+    "floor": "5F",
+    "category": "特選・クリエーター(紳士服・雑貨)",
+    "description": "5階特選・クリエーター(紳士服・雑貨)",
+    "representative_phone": "03-0110-5730",
+    "inquiry_extension": "01105730",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-026",
+    "name": "カーサ ベルトラーミ",
+    "floor": "5F",
+    "category": "特選・クリエーター(紳士服・雑貨)",
+    "description": "5階特選・クリエーター(紳士服・雑貨)",
+    "representative_phone": "03-0127-3071",
+    "inquiry_extension": "01273071",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-027",
+    "name": "エイチアールモートン",
+    "floor": "5F",
+    "category": "特選・クリエーター(紳士服・雑貨)",
+    "description": "5階特選・クリエーター(紳士服・雑貨)",
+    "representative_phone": "03-0225-3625",
+    "inquiry_extension": "02253625",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-028",
+    "name": "ハーウッド",
+    "floor": "5F",
+    "category": "特選・クリエーター(紳士服・雑貨)",
+    "description": "5階特選・クリエーター(紳士服・雑貨)。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-029",
+    "name": "ケンジタチバナ",
+    "floor": "5F",
+    "category": "特選・クリエーター(紳士服・雑貨)",
+    "description": "5階特選・クリエーター(紳士服・雑貨)",
+    "representative_phone": "03-0119-9087",
+    "inquiry_extension": "01199087",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-030",
+    "name": "ヴォルフ",
+    "floor": "5F",
+    "category": "特選(婦人服・紳士服)",
+    "description": "5階特選(婦人服・紳士服)。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-031",
+    "name": "紳士用品・紳士靴下",
+    "floor": "5F",
+    "category": "紳士用品・紳士靴下",
+    "description": "5階紳士用品・紳士靴下",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F"
+    ]
+  },
+  {
+    "tenant_id": "5f-032",
+    "name": "紳士雑貨",
+    "floor": "5F",
+    "category": "紳士雑貨",
+    "description": "5階紳士雑貨。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-033",
+    "name": "紳士靴",
+    "floor": "5F",
+    "category": "紳士靴",
+    "description": "5階紳士靴。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-034",
+    "name": "トラベライン",
+    "floor": "5F",
+    "category": "紳士鞄・革小物・トラベル",
+    "description": "5階紳士鞄・革小物・トラベル。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-035",
+    "name": "ヴォヤジェ",
+    "floor": "5F",
+    "category": "紳士鞄・革小物・トラベル",
+    "description": "5階紳士鞄・革小物・トラベル",
+    "representative_phone": "03-0211-7403",
+    "inquiry_extension": "02117403",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-036",
+    "name": "ヴォヤジェ ブラックレーベル",
+    "floor": "5F",
+    "category": "紳士鞄・革小物・トラベル",
+    "description": "5階紳士鞄・革小物・トラベル",
+    "representative_phone": "03-0211-7403",
+    "inquiry_extension": "02117403",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-037",
+    "name": "ミネオ",
+    "floor": "5F",
+    "category": "紳士鞄・革小物・トラベル",
+    "description": "5階紳士鞄・革小物・トラベル",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F"
+    ]
+  },
+  {
+    "tenant_id": "5f-038",
+    "name": "ケストレル",
+    "floor": "5F",
+    "category": "紳士鞄・革小物・トラベル",
+    "description": "5階紳士鞄・革小物・トラベル",
+    "representative_phone": "03-0105-3865",
+    "inquiry_extension": "01053865",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-039",
+    "name": "ブレナン",
+    "floor": "5F",
+    "category": "紳士鞄・革小物・トラベル",
+    "description": "5階紳士鞄・革小物・トラベル",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F"
+    ]
+  },
+  {
+    "tenant_id": "5f-040",
+    "name": "リフォームサロン",
+    "floor": "5F",
+    "category": "サービス・施設",
+    "description": "5階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F"
+    ]
+  },
+  {
+    "tenant_id": "6f-001",
+    "name": "セレスタ",
+    "floor": "6F",
+    "category": "ゴルフウェア・ゴルフ用品",
+    "description": "6階ゴルフウェア・ゴルフ用品",
+    "representative_phone": "03-0243-1339",
+    "inquiry_extension": "02431339",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-002",
+    "name": "ドゥパッセ",
+    "floor": "6F",
+    "category": "ゴルフウェア・ゴルフ用品",
+    "description": "6階ゴルフウェア・ゴルフ用品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-003",
+    "name": "マグネリア",
+    "floor": "6F",
+    "category": "ゴルフウェア・ゴルフ用品",
+    "description": "6階ゴルフウェア・ゴルフ用品。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-004",
+    "name": "TR-Q",
+    "floor": "6F",
+    "category": "ゴルフウェア・ゴルフ用品",
+    "description": "6階ゴルフウェア・ゴルフ用品",
+    "representative_phone": "03-0179-4467",
+    "inquiry_extension": "01794467",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-005",
+    "name": "シルバーブリッジズ",
+    "floor": "6F",
+    "category": "ゴルフウェア・ゴルフ用品",
+    "description": "6階ゴルフウェア・ゴルフ用品",
+    "representative_phone": "03-0151-3023",
+    "inquiry_extension": "01513023",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-006",
+    "name": "ファルコーネクラブ",
+    "floor": "6F",
+    "category": "ゴルフウェア・ゴルフ用品",
+    "description": "6階ゴルフウェア・ゴルフ用品",
+    "representative_phone": "03-0238-8474",
+    "inquiry_extension": "02388474",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-007",
+    "name": "ハリー・ウォルトン ゴルフ",
+    "floor": "6F",
+    "category": "ゴルフウェア・ゴルフ用品",
+    "description": "6階ゴルフウェア・ゴルフ用品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-008",
+    "name": "アスコット ゴルフ",
+    "floor": "6F",
+    "category": "ゴルフウェア・ゴルフ用品",
+    "description": "6階ゴルフウェア・ゴルフ用品",
+    "representative_phone": "03-0234-6982",
+    "inquiry_extension": "02346982",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-009",
+    "name": "マスターフォックスエディション",
+    "floor": "6F",
+    "category": "ゴルフウェア・ゴルフ用品",
+    "description": "6階ゴルフウェア・ゴルフ用品",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-010",
+    "name": "ハリントンウェア",
+    "floor": "6F",
+    "category": "ゴルフウェア・ゴルフ用品",
+    "description": "6階ゴルフウェア・ゴルフ用品",
+    "representative_phone": "03-0206-5538",
+    "inquiry_extension": "02065538",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-011",
+    "name": "ヴァロワンスポール",
+    "floor": "6F",
+    "category": "ゴルフウェア・ゴルフ用品",
+    "description": "6階ゴルフウェア・ゴルフ用品",
+    "representative_phone": "03-0206-5538",
+    "inquiry_extension": "02065538",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-012",
+    "name": "ブランノワール(婦人フォーマル)",
+    "floor": "6F",
+    "category": "婦人フォーマル",
+    "description": "6階婦人フォーマル",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-013",
+    "name": "リラジュン・ミニ",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供用品・玩具",
+    "description": "6階ベビー・子供服・子供用品・玩具",
+    "representative_phone": "03-0239-8847",
+    "inquiry_extension": "02398847",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-014",
+    "name": "ローラ・ベイカー シカゴ キッズ",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供用品・玩具",
+    "description": "6階ベビー・子供服・子供用品・玩具",
+    "representative_phone": "03-0239-8847",
+    "inquiry_extension": "02398847",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-015",
+    "name": "ハート オブ ブルーム",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供用品・玩具",
+    "description": "6階ベビー・子供服・子供用品・玩具",
+    "representative_phone": "03-0239-8847",
+    "inquiry_extension": "02398847",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-016",
+    "name": "ブリオッシュ エ コンフィチュール",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供用品・玩具",
+    "description": "6階ベビー・子供服・子供用品・玩具",
+    "representative_phone": "03-0174-2602",
+    "inquiry_extension": "01742602",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-017",
+    "name": "ポプリーナ",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供用品・玩具",
+    "description": "6階ベビー・子供服・子供用品・玩具",
+    "representative_phone": "03-0184-6332",
+    "inquiry_extension": "01846332",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-018",
+    "name": "ベルポム",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供用品・玩具",
+    "description": "6階ベビー・子供服・子供用品・玩具",
+    "representative_phone": "03-0203-4419",
+    "inquiry_extension": "02034419",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-019",
+    "name": "アスコット エドワード グレイ",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供用品・玩具",
+    "description": "6階ベビー・子供服・子供用品・玩具",
+    "representative_phone": "03-0155-4515",
+    "inquiry_extension": "01554515",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-020",
+    "name": "ジョージ・ハント ジュニア",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供用品・玩具",
+    "description": "6階ベビー・子供服・子供用品・玩具",
+    "representative_phone": "03-0180-4840",
+    "inquiry_extension": "01804840",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "brand-009",
+    "name": "ミモハウス",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供用品・玩具",
+    "description": "6階ベビー・子供服・子供用品・玩具",
+    "representative_phone": "03-0109-5357",
+    "inquiry_extension": "01095357",
+    "keywords": [
+      "子ども",
+      "子供服"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-021",
+    "name": "ミモハウスダブルK",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供用品・玩具",
+    "description": "6階ベビー・子供服・子供用品・玩具",
+    "representative_phone": "03-0109-5357",
+    "inquiry_extension": "01095357",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-022",
+    "name": "ミモハウスベビー",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供用品・玩具",
+    "description": "6階ベビー・子供服・子供用品・玩具",
+    "representative_phone": "03-0109-5357",
+    "inquiry_extension": "01095357",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-023",
+    "name": "マルセリート",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-024",
+    "name": "アトリエ・プルミエ",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」",
+    "representative_phone": "03-0141-8293",
+    "inquiry_extension": "01418293",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-025",
+    "name": "リネンクラブ",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-026",
+    "name": "スリムエ",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-027",
+    "name": "ベルフィーナ",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」",
+    "representative_phone": "03-0113-6849",
+    "inquiry_extension": "01136849",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-028",
+    "name": "ティッキータッキー",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-029",
+    "name": "ラウロ",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-030",
+    "name": "ソノミア",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-031",
+    "name": "ロマンジェリー",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」",
+    "representative_phone": "03-0219-1387",
+    "inquiry_extension": "02191387",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-032",
+    "name": "エマプリュム",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」",
+    "representative_phone": "03-0242-9966",
+    "inquiry_extension": "02429966",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-033",
+    "name": "フェリーヌ",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-034",
+    "name": "フェリーヌサイズオーダー",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-035",
+    "name": "フェリーヌ 3D スマート&トライ",
+    "floor": "6F",
+    "category": "ランジェリー「ドゥース ナイト」",
+    "description": "6階ランジェリー「ドゥース ナイト」。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-036",
+    "name": "ノクトジャパン",
+    "floor": "6F",
+    "category": "寝具・ナイトウェア「& DREAM」",
+    "description": "6階寝具・ナイトウェア「& DREAM」",
+    "representative_phone": "03-0224-3252",
+    "inquiry_extension": "02243252",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-037",
+    "name": "アンド ドリーム",
+    "floor": "6F",
+    "category": "寝具・ナイトウェア「& DREAM」",
+    "description": "6階寝具・ナイトウェア「& DREAM」。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-038",
+    "name": "ニュイ ブランシュ",
+    "floor": "6F",
+    "category": "寝具・ナイトウェア「& DREAM」",
+    "description": "6階寝具・ナイトウェア「& DREAM」",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-039",
+    "name": "クラウドレスト",
+    "floor": "6F",
+    "category": "寝具・ナイトウェア「& DREAM」",
+    "description": "6階寝具・ナイトウェア「& DREAM」",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-040",
+    "name": "ベッドフォード",
+    "floor": "6F",
+    "category": "寝具・ナイトウェア「& DREAM」",
+    "description": "6階寝具・ナイトウェア「& DREAM」。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-041",
+    "name": "明和川瀬",
+    "floor": "6F",
+    "category": "寝具・ナイトウェア「& DREAM」",
+    "description": "6階寝具・ナイトウェア「& DREAM」",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-042",
+    "name": "ソフトリン®",
+    "floor": "6F",
+    "category": "寝具・ナイトウェア「& DREAM」",
+    "description": "6階寝具・ナイトウェア「& DREAM」",
+    "representative_phone": "03-0176-3348",
+    "inquiry_extension": "01763348",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-043",
+    "name": "kawase",
+    "floor": "6F",
+    "category": "寝具・ナイトウェア「& DREAM」",
+    "description": "6階寝具・ナイトウェア「& DREAM」",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-044",
+    "name": "Zzz Lab",
+    "floor": "6F",
+    "category": "寝具・ナイトウェア「& DREAM」",
+    "description": "6階寝具・ナイトウェア「& DREAM」",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-045",
+    "name": "ねむりや枕工房",
+    "floor": "6F",
+    "category": "寝具・ナイトウェア「& DREAM」",
+    "description": "6階寝具・ナイトウェア「& DREAM」",
+    "representative_phone": "03-0175-2975",
+    "inquiry_extension": "01752975",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-046",
+    "name": "カフェ",
+    "floor": "6F",
+    "category": "サービス・施設",
+    "description": "6階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-047",
+    "name": "ファッションコンサルティングサービス",
+    "floor": "6F",
+    "category": "サービス・施設",
+    "description": "6階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-048",
+    "name": "ヘアサロン",
+    "floor": "6F",
+    "category": "サービス・施設",
+    "description": "6階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F"
+    ]
+  },
+  {
+    "tenant_id": "6f-049",
+    "name": "ベビー休憩室",
+    "floor": "6F",
+    "category": "サービス・施設",
+    "description": "6階子供服売場内。授乳室やベビーベッドがあり、ミルクも作れる。ペットとの入室は不可",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "授乳室",
+      "おむつ替え",
+      "オムツ",
+      "ベビーベッド",
+      "ミルク",
+      "赤ちゃん"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_6F",
+      "SRC_SERVICES_CHILDREN"
+    ]
+  },
+  {
+    "tenant_id": "7f-001",
+    "name": "アシュフォード",
+    "floor": "7F",
+    "category": "テーブルライフ",
+    "description": "7階テーブルライフ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-002",
+    "name": "ブラウエン/ココリエ",
+    "floor": "7F",
+    "category": "テーブルライフ",
+    "description": "7階テーブルライフ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-003",
+    "name": "アマナギ",
+    "floor": "7F",
+    "category": "テーブルライフ",
+    "description": "7階テーブルライフ",
+    "representative_phone": "03-0147-1531",
+    "inquiry_extension": "01471531",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-004",
+    "name": "ラ・マルミット",
+    "floor": "7F",
+    "category": "テーブルライフ",
+    "description": "7階テーブルライフ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-005",
+    "name": "遊びのギャラリーJ",
+    "floor": "7F",
+    "category": "デザインコレクション",
+    "description": "7階デザインコレクション。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-006",
+    "name": "デザインギャラリーJ",
+    "floor": "7F",
+    "category": "デザインコレクション",
+    "description": "7階デザインコレクション。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "design_collection",
+    "name": "デザインコレクション",
+    "floor": "7F",
+    "category": "デザインコレクション",
+    "description": "7階デザインコレクション。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [
+      "デザイングッズ"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "brand-010",
+    "name": "ハンセン & ルンド",
+    "floor": "7F",
+    "category": "デザインコレクション",
+    "description": "7階デザインコレクション",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "Hansen & Lund JDMC百貨店",
+      "Hansen & Lund",
+      "ハンセンアンドルンド"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-007",
+    "name": "ヒナタ バス&リラクゼーション",
+    "floor": "7F",
+    "category": "バス&リラックス",
+    "description": "7階バス&リラックス",
+    "representative_phone": "03-0140-7920",
+    "inquiry_extension": "01407920",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-008",
+    "name": "ルーシーウェア・ブリリアンスタイル",
+    "floor": "7F",
+    "category": "バス&リラックス",
+    "description": "7階バス&リラックス",
+    "representative_phone": "03-0181-5213",
+    "inquiry_extension": "01815213",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-009",
+    "name": "タオルノートラボ",
+    "floor": "7F",
+    "category": "バス&リラックス",
+    "description": "7階バス&リラックス",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-010",
+    "name": "ブルメン",
+    "floor": "7F",
+    "category": "バス&リラックス",
+    "description": "7階バス&リラックス",
+    "representative_phone": "03-0160-6380",
+    "inquiry_extension": "01606380",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-011",
+    "name": "ヌクモリ",
+    "floor": "7F",
+    "category": "バス&リラックス",
+    "description": "7階バス&リラックス",
+    "representative_phone": "03-0213-8149",
+    "inquiry_extension": "02138149",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-012",
+    "name": "こだま眼鏡",
+    "floor": "7F",
+    "category": "メガネ・補聴器",
+    "description": "7階メガネ・補聴器",
+    "representative_phone": "03-0130-4190",
+    "inquiry_extension": "01304190",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-013",
+    "name": "ブルーパウ&テイル ごはんの広場(ドッグフード・キャットフード専門店)",
+    "floor": "7F",
+    "category": "ライフスタイル",
+    "description": "7階ライフスタイル",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-014",
+    "name": "S・O・R・A K・I・H・O・N(ソラ キホン)",
+    "floor": "7F",
+    "category": "ライフスタイル",
+    "description": "7階ライフスタイル",
+    "representative_phone": "03-0236-7728",
+    "inquiry_extension": "02367728",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-015",
+    "name": "シロツメ",
+    "floor": "7F",
+    "category": "ライフスタイル",
+    "description": "7階ライフスタイル。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-016",
+    "name": "ハルティア",
+    "floor": "7F",
+    "category": "ライフスタイル",
+    "description": "7階ライフスタイル",
+    "representative_phone": "03-0165-8245",
+    "inquiry_extension": "01658245",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-017",
+    "name": "ブイズフォーリビング",
+    "floor": "7F",
+    "category": "ライフスタイル",
+    "description": "7階ライフスタイル",
+    "representative_phone": "03-0139-7547",
+    "inquiry_extension": "01397547",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-018",
+    "name": "モリノハウス",
+    "floor": "7F",
+    "category": "リビング・インテリア",
+    "description": "7階リビング・インテリア",
+    "representative_phone": "03-0164-7872",
+    "inquiry_extension": "01647872",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-019",
+    "name": "ザ・リビング",
+    "floor": "7F",
+    "category": "リビング・インテリア",
+    "description": "7階リビング・インテリア。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-020",
+    "name": "アサギリ",
+    "floor": "7F",
+    "category": "リビング・インテリア",
+    "description": "7階リビング・インテリア",
+    "representative_phone": "03-0218-1014",
+    "inquiry_extension": "02181014",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-021",
+    "name": "イトワークス",
+    "floor": "7F",
+    "category": "リビング・インテリア",
+    "description": "7階リビング・インテリア。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-022",
+    "name": "鋳心",
+    "floor": "7F",
+    "category": "リビング・インテリア",
+    "description": "7階リビング・インテリア。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-023",
+    "name": "ササラ",
+    "floor": "7F",
+    "category": "リビング・インテリア",
+    "description": "7階リビング・インテリア",
+    "representative_phone": "03-0202-4046",
+    "inquiry_extension": "02024046",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-024",
+    "name": "ペルシア絨毯",
+    "floor": "7F",
+    "category": "リビング・インテリア",
+    "description": "7階リビング・インテリア",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-025",
+    "name": "ひのき木工舎",
+    "floor": "7F",
+    "category": "リビング・インテリア",
+    "description": "7階リビング・インテリア。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "gift_lounge",
+    "name": "ときどき ギフトラウンジ",
+    "floor": "7F",
+    "category": "商品券・ギフトサロン",
+    "description": "7階商品券・ギフトサロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "ギフトラウンジ",
+      "ギフト"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-026",
+    "name": "商品券",
+    "floor": "7F",
+    "category": "商品券・ギフトサロン",
+    "description": "7階商品券・ギフトサロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-027",
+    "name": "箱膳屋",
+    "floor": "7F",
+    "category": "商品券・ギフトサロン",
+    "description": "7階商品券・ギフトサロン。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-028",
+    "name": "えらべる舎 カタログブティック",
+    "floor": "7F",
+    "category": "商品券・ギフトサロン",
+    "description": "7階商品券・ギフトサロン。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-029",
+    "name": "ミルフェーヌ",
+    "floor": "7F",
+    "category": "美と健康",
+    "description": "7階美と健康",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-030",
+    "name": "ナチュレーズみどり野",
+    "floor": "7F",
+    "category": "美と健康",
+    "description": "7階美と健康",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-031",
+    "name": "漢方あおい堂薬局",
+    "floor": "7F",
+    "category": "美と健康",
+    "description": "7階美と健康",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-032",
+    "name": "アルプス・エクセレンス",
+    "floor": "7F",
+    "category": "美と健康",
+    "description": "7階美と健康",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-033",
+    "name": "暮らしの森",
+    "floor": "7F",
+    "category": "美と健康",
+    "description": "7階美と健康",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-034",
+    "name": "セラリンクル",
+    "floor": "7F",
+    "category": "美と健康",
+    "description": "7階美と健康",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-035",
+    "name": "ディーフォース ハウスオブアイリス",
+    "floor": "7F",
+    "category": "美と健康",
+    "description": "7階美と健康",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-036",
+    "name": "クレール(ファッションウィッグ)",
+    "floor": "7F",
+    "category": "美と健康",
+    "description": "7階美と健康",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-037",
+    "name": "すこやか一番",
+    "floor": "7F",
+    "category": "美と健康",
+    "description": "7階美と健康",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "brand-012",
+    "name": "発酵カフェ",
+    "floor": "7F",
+    "category": "美と健康",
+    "description": "7階美と健康",
+    "representative_phone": "03-0237-8101",
+    "inquiry_extension": "02378101",
+    "keywords": [
+      "千草発酵「発酵カフェ」",
+      "Hakuro Café",
+      "Hakuro Cafe",
+      "カフェ"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_04"
+    ]
+  },
+  {
+    "tenant_id": "7f-038",
+    "name": "ケアライフ(健康食品)",
+    "floor": "7F",
+    "category": "美と健康",
+    "description": "7階美と健康",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-039",
+    "name": "お客様相談室",
+    "floor": "7F",
+    "category": "サービス・施設",
+    "description": "7階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "7f-040",
+    "name": "カードセンター",
+    "floor": "7F",
+    "category": "サービス・施設",
+    "description": "7階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_7F"
+    ]
+  },
+  {
+    "tenant_id": "8f-001",
+    "name": "JDテラス",
+    "floor": "8F",
+    "category": "JDテラス",
+    "description": "8階JDテラス",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F"
+    ]
+  },
+  {
+    "tenant_id": "event_square",
+    "name": "イベントスクエア",
+    "floor": "8F",
+    "category": "イベントスクエア",
+    "description": "8階イベントスクエア",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "催事",
+      "イベント"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F"
+    ]
+  },
+  {
+    "tenant_id": "8f-002",
+    "name": "白樺軒(洋食)",
+    "floor": "8F",
+    "category": "レストランシティ MIDORINO",
+    "description": "8階レストランシティ MIDORINO",
+    "representative_phone": "03-0177-3721",
+    "inquiry_extension": "01773721",
+    "keywords": [
+      "洋食 「白樺軒」"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_10"
+    ]
+  },
+  {
+    "tenant_id": "8f-003",
+    "name": "JDカフェ",
+    "floor": "8F",
+    "category": "レストランシティ MIDORINO",
+    "description": "8階レストランシティ MIDORINO",
+    "representative_phone": "03-0108-4984",
+    "inquiry_extension": "01084984",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_07"
+    ]
+  },
+  {
+    "tenant_id": "8f-004",
+    "name": "みどり野翠苑(中国名菜)",
+    "floor": "8F",
+    "category": "レストランシティ MIDORINO",
+    "description": "8階レストランシティ MIDORINO",
+    "representative_phone": "03-0185-6705",
+    "inquiry_extension": "01856705",
+    "keywords": [
+      "中国名菜 「みどり野翠苑」"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_08"
+    ]
+  },
+  {
+    "tenant_id": "8f-005",
+    "name": "楓亭(とんかつ)",
+    "floor": "8F",
+    "category": "レストランシティ MIDORINO",
+    "description": "8階レストランシティ MIDORINO",
+    "representative_phone": "03-0190-8570",
+    "inquiry_extension": "01908570",
+    "keywords": [
+      "とんかつ 「楓亭」"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_05"
+    ]
+  },
+  {
+    "tenant_id": "8f-006",
+    "name": "すし汐見 潮音(寿司)",
+    "floor": "8F",
+    "category": "レストランシティ MIDORINO",
+    "description": "8階レストランシティ MIDORINO",
+    "representative_phone": "03-0150-2650",
+    "inquiry_extension": "01502650",
+    "keywords": [
+      "すし汐見 潮音"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_06"
+    ]
+  },
+  {
+    "tenant_id": "8f-007",
+    "name": "みなとはま 瀬音本店(うなぎ)",
+    "floor": "8F",
+    "category": "レストランシティ MIDORINO",
+    "description": "8階レストランシティ MIDORINO",
+    "representative_phone": "03-0169-9737",
+    "inquiry_extension": "01699737",
+    "keywords": [
+      "みなとはま 「瀬音本店」"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_14"
+    ]
+  },
+  {
+    "tenant_id": "8f-008",
+    "name": "本町かも八(天ぷら)",
+    "floor": "8F",
+    "category": "レストランシティ MIDORINO",
+    "description": "8階レストランシティ MIDORINO",
+    "representative_phone": "03-0168-9364",
+    "inquiry_extension": "01689364",
+    "keywords": [
+      "本町 かも八 みどり野店"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_13"
+    ]
+  },
+  {
+    "tenant_id": "8f-009",
+    "name": "ルーチェ クッチーナ",
+    "floor": "8F",
+    "category": "レストランシティ MIDORINO",
+    "description": "8階レストランシティ MIDORINO",
+    "representative_phone": "03-0125-2325",
+    "inquiry_extension": "01252325",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_09"
+    ]
+  },
+  {
+    "tenant_id": "8f-010",
+    "name": "清風庵みどりの竹林屋(手打ちそば)",
+    "floor": "8F",
+    "category": "レストランシティ MIDORINO",
+    "description": "8階レストランシティ MIDORINO",
+    "representative_phone": "03-0106-4238",
+    "inquiry_extension": "01064238",
+    "keywords": [
+      "清風庵 みどりの竹林屋"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_11"
+    ]
+  },
+  {
+    "tenant_id": "8f-011",
+    "name": "外貨両替",
+    "floor": "8F",
+    "category": "サービス・施設(外貨両替)",
+    "description": "8階サービス・施設(外貨両替)",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F"
+    ]
+  },
+  {
+    "tenant_id": "b1f-001",
+    "name": "ローリエマーケット",
+    "floor": "B1F",
+    "category": "デリマルシェ",
+    "description": "地下1階デリマルシェ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-002",
+    "name": "ViNEA(ヴィネア)",
+    "floor": "B1F",
+    "category": "デリマルシェ",
+    "description": "地下1階デリマルシェ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-003",
+    "name": "シャルキュトリー ハヤマ",
+    "floor": "B1F",
+    "category": "デリマルシェ",
+    "description": "地下1階デリマルシェ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-004",
+    "name": "フロマージュ館",
+    "floor": "B1F",
+    "category": "デリマルシェ",
+    "description": "地下1階デリマルシェ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-005",
+    "name": "マルカート",
+    "floor": "B1F",
+    "category": "デリマルシェ",
+    "description": "地下1階デリマルシェ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-006",
+    "name": "kawaichi",
+    "floor": "B1F",
+    "category": "デリマルシェ",
+    "description": "地下1階デリマルシェ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-007",
+    "name": "はるのは",
+    "floor": "B1F",
+    "category": "デリマルシェ",
+    "description": "地下1階デリマルシェ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-008",
+    "name": "みどり野柏屋",
+    "floor": "B1F",
+    "category": "パン",
+    "description": "地下1階パン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-009",
+    "name": "ブランジェ 森野屋",
+    "floor": "B1F",
+    "category": "パン",
+    "description": "地下1階パン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-010",
+    "name": "BREAD NOTE (ブレッド ノート)",
+    "floor": "B1F",
+    "category": "パン",
+    "description": "地下1階パン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-011",
+    "name": "メゾン ベルナール",
+    "floor": "B1F",
+    "category": "パン",
+    "description": "地下1階パン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-012",
+    "name": "海陽軒",
+    "floor": "B1F",
+    "category": "中華・エスニック惣菜",
+    "description": "地下1階中華・エスニック惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-013",
+    "name": "みどり野翠苑",
+    "floor": "B1F",
+    "category": "中華・エスニック惣菜",
+    "description": "地下1階中華・エスニック惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-014",
+    "name": "ラムヤイ",
+    "floor": "B1F",
+    "category": "中華・エスニック惣菜",
+    "description": "地下1階中華・エスニック惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-015",
+    "name": "デリマルシェSAKE",
+    "floor": "B1F",
+    "category": "和・洋酒 ワインセラー",
+    "description": "地下1階和・洋酒 ワインセラー",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-016",
+    "name": "デリマルシェ ヴァン",
+    "floor": "B1F",
+    "category": "和・洋酒 ワインセラー",
+    "description": "地下1階和・洋酒 ワインセラー",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-017",
+    "name": "おたふくMinoru",
+    "floor": "B1F",
+    "category": "和惣菜",
+    "description": "地下1階和惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-018",
+    "name": "紫水茶寮",
+    "floor": "B1F",
+    "category": "和惣菜",
+    "description": "地下1階和惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-019",
+    "name": "茶懐石 双葉居",
+    "floor": "B1F",
+    "category": "和惣菜",
+    "description": "地下1階和惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-020",
+    "name": "天雅",
+    "floor": "B1F",
+    "category": "和惣菜",
+    "description": "地下1階和惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-021",
+    "name": "とんかつ和楽",
+    "floor": "B1F",
+    "category": "和惣菜",
+    "description": "地下1階和惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-022",
+    "name": "煮しめ庵",
+    "floor": "B1F",
+    "category": "和惣菜",
+    "description": "地下1階和惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-023",
+    "name": "瀬音本店",
+    "floor": "B1F",
+    "category": "和惣菜",
+    "description": "地下1階和惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-024",
+    "name": "雅鶏",
+    "floor": "B1F",
+    "category": "和惣菜",
+    "description": "地下1階和惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-025",
+    "name": "里見栗右衛門",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-026",
+    "name": "菓心ふじえ",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-027",
+    "name": "結匠庵",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-028",
+    "name": "いっこく職人",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-029",
+    "name": "みどり野 竹本煎餅",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-030",
+    "name": "みどり野ひなた",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-031",
+    "name": "Usa5",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-032",
+    "name": "KOMAKICHI(こま吉)",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-033",
+    "name": "白帆",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-034",
+    "name": "藤新堂",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-035",
+    "name": "朝霧総本家",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-036",
+    "name": "竹雲堂",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-037",
+    "name": "白露堂本店",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-038",
+    "name": "宗家 雅 喜楽庵",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-039",
+    "name": "こまや",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-040",
+    "name": "望岳堂",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-041",
+    "name": "洋燈堂",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-042",
+    "name": "豆清",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-043",
+    "name": "まめや北都千久",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-044",
+    "name": "御園屋",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-045",
+    "name": "与平だんご",
+    "floor": "B1F",
+    "category": "和菓子",
+    "description": "地下1階和菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-046",
+    "name": "ミドリノ リュミエ",
+    "floor": "B1F",
+    "category": "喫茶・イートイン",
+    "description": "地下1階喫茶・イートイン",
+    "representative_phone": "03-0144-9412",
+    "inquiry_extension": "01449412",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_01"
+    ]
+  },
+  {
+    "tenant_id": "b1f-047",
+    "name": "寿司汐見",
+    "floor": "B1F",
+    "category": "喫茶・イートイン",
+    "description": "地下1階喫茶・イートイン",
+    "representative_phone": "03-0189-8197",
+    "inquiry_extension": "01898197",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_12"
+    ]
+  },
+  {
+    "tenant_id": "b1f-048",
+    "name": "茶のしずく",
+    "floor": "B1F",
+    "category": "喫茶・イートイン",
+    "description": "地下1階喫茶・イートイン",
+    "representative_phone": "03-0172-1856",
+    "inquiry_extension": "01721856",
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1",
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_02"
+    ]
+  },
+  {
+    "tenant_id": "b1f-049",
+    "name": "ジャルダン ドゥ テ",
+    "floor": "B1F",
+    "category": "喫茶・イートイン",
+    "description": "地下1階喫茶・イートイン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-050",
+    "name": "おべんとう 千代小膳",
+    "floor": "B1F",
+    "category": "寿司・弁当",
+    "description": "地下1階寿司・弁当",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-051",
+    "name": "柿の葉すし本舗かわもと",
+    "floor": "B1F",
+    "category": "寿司・弁当",
+    "description": "地下1階寿司・弁当",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-052",
+    "name": "みどり野八石本店",
+    "floor": "B1F",
+    "category": "寿司・弁当",
+    "description": "地下1階寿司・弁当",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-053",
+    "name": "JDMCPREMIUM",
+    "floor": "B1F",
+    "category": "寿司・弁当",
+    "description": "地下1階寿司・弁当",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-054",
+    "name": "ゆうなぎ 葵",
+    "floor": "B1F",
+    "category": "寿司・弁当",
+    "description": "地下1階寿司・弁当",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-055",
+    "name": "米丸",
+    "floor": "B1F",
+    "category": "寿司・弁当",
+    "description": "地下1階寿司・弁当",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-056",
+    "name": "マルチェロズデリ",
+    "floor": "B1F",
+    "category": "洋惣菜",
+    "description": "地下1階洋惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-057",
+    "name": "DL7",
+    "floor": "B1F",
+    "category": "洋惣菜",
+    "description": "地下1階洋惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-058",
+    "name": "サラダデリリゼット",
+    "floor": "B1F",
+    "category": "洋惣菜",
+    "description": "地下1階洋惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-059",
+    "name": "プレート・オン 谷町岩城ミートデリカテッセン",
+    "floor": "B1F",
+    "category": "洋惣菜",
+    "description": "地下1階洋惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-060",
+    "name": "ゴールデンポテトコロッケ本舗",
+    "floor": "B1F",
+    "category": "洋惣菜",
+    "description": "地下1階洋惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-061",
+    "name": "ヴァイスベルク",
+    "floor": "B1F",
+    "category": "洋惣菜",
+    "description": "地下1階洋惣菜",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-062",
+    "name": "AURORE(オロール)",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-063",
+    "name": "エミール・ラフォン",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-064",
+    "name": "湧水屋本店",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-065",
+    "name": "AKAZU MIDORINO",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-066",
+    "name": "ガトーメゾン ヒラノ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-067",
+    "name": "モンテリーナ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-068",
+    "name": "ミドリノスイート",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-069",
+    "name": "みなと月光堂",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-070",
+    "name": "ドゥクール",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-071",
+    "name": "カカオリエ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-072",
+    "name": "瑞香堂パーラー",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-073",
+    "name": "ソファール",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-074",
+    "name": "ヴィーネル",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-075",
+    "name": "カリーナチョコレート",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-076",
+    "name": "ラーレ・ユルドゥズ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-077",
+    "name": "ソラケ ミドリノ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-078",
+    "name": "ボボ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-079",
+    "name": "グランドホテルみどり野 スイーツブティック",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-080",
+    "name": "マルセル・ブリュネ・パリ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-081",
+    "name": "ヘーゼルマニア",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-082",
+    "name": "フォルナーリ ドルチ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-083",
+    "name": "ブールダンジュ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-084",
+    "name": "ラクトリエ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-085",
+    "name": "ジャルダン ドゥ テ(紅茶)",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-086",
+    "name": "フイユテ メゾン ノルマン",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-087",
+    "name": "ヴォルコフ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-088",
+    "name": "ヴァルトハイム",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-089",
+    "name": "ブリエック",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-090",
+    "name": "ヨーグルト サンシャインズ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-091",
+    "name": "アピテール",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-092",
+    "name": "ラ・ボワット・ア・カカオ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-093",
+    "name": "菓子工房ポルカ",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-094",
+    "name": "迎賓楼",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-095",
+    "name": "東雲亭",
+    "floor": "B1F",
+    "category": "洋菓子",
+    "description": "地下1階洋菓子",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-096",
+    "name": "緑茗園",
+    "floor": "B1F",
+    "category": "茶・コーヒー",
+    "description": "地下1階茶・コーヒー",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-097",
+    "name": "瑞芳園",
+    "floor": "B1F",
+    "category": "茶・コーヒー",
+    "description": "地下1階茶・コーヒー",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-098",
+    "name": "清翠園",
+    "floor": "B1F",
+    "category": "茶・コーヒー",
+    "description": "地下1階茶・コーヒー",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-099",
+    "name": "柳町今辰",
+    "floor": "B1F",
+    "category": "銘店ギフト",
+    "description": "地下1階銘店ギフト",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-100",
+    "name": "汐浦せきね",
+    "floor": "B1F",
+    "category": "銘店ギフト",
+    "description": "地下1階銘店ギフト",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-101",
+    "name": "鮭浜屋",
+    "floor": "B1F",
+    "category": "銘店ギフト",
+    "description": "地下1階銘店ギフト",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-102",
+    "name": "浪宗",
+    "floor": "B1F",
+    "category": "銘店ギフト",
+    "description": "地下1階銘店ギフト",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-103",
+    "name": "源右衛門",
+    "floor": "B1F",
+    "category": "銘店ギフト",
+    "description": "地下1階銘店ギフト",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-104",
+    "name": "中通り 万果屋総本店",
+    "floor": "B1F",
+    "category": "銘店ギフト",
+    "description": "地下1階銘店ギフト",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-105",
+    "name": "ツキノシズク",
+    "floor": "B1F",
+    "category": "銘店ギフト",
+    "description": "地下1階銘店ギフト",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-106",
+    "name": "白峰和泉傳",
+    "floor": "B1F",
+    "category": "銘店ギフト",
+    "description": "地下1階銘店ギフト",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-107",
+    "name": "食品ギフトカウンター",
+    "floor": "B1F",
+    "category": "食品ギフトカウンター",
+    "description": "地下1階食品ギフトカウンター",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1_food_event",
+    "name": "食品催場",
+    "floor": "B1F",
+    "category": "食品催場",
+    "description": "地下1階食品催場",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "食品イベントスペース",
+      "地下の食品催事",
+      "食品イベント",
+      "食品催事"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-108",
+    "name": "外貨両替機",
+    "floor": "B1F",
+    "category": "サービス・施設",
+    "description": "地下1階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-109",
+    "name": "ステラ銀行ATM",
+    "floor": "B1F",
+    "category": "サービス・施設",
+    "description": "地下1階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b1f-110",
+    "name": "コインロッカー(有料)",
+    "floor": "B1F",
+    "category": "サービス・施設",
+    "description": "地下1階サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B1"
+    ]
+  },
+  {
+    "tenant_id": "b2f-001",
+    "name": "寿福",
+    "floor": "B2F",
+    "category": "漬物・梅干",
+    "description": "地下2階漬物・梅干",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B2"
+    ]
+  },
+  {
+    "tenant_id": "b2f-002",
+    "name": "ザ・グロッサリー",
+    "floor": "B2F",
+    "category": "瓶缶詰・調味料・乳製品・乾物・紅茶・飲料",
+    "description": "地下2階瓶缶詰・調味料・乳製品・乾物・紅茶・飲料",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B2"
+    ]
+  },
+  {
+    "tenant_id": "b2f-003",
+    "name": "米処 稔屋",
+    "floor": "B2F",
+    "category": "米・雑穀",
+    "description": "地下2階米・雑穀",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B2"
+    ]
+  },
+  {
+    "tenant_id": "b2f-004",
+    "name": "お肉処 牛和",
+    "floor": "B2F",
+    "category": "精肉・加工肉",
+    "description": "地下2階精肉・加工肉",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B2"
+    ]
+  },
+  {
+    "tenant_id": "b2f-005",
+    "name": "本町 朝山",
+    "floor": "B2F",
+    "category": "精肉・加工肉",
+    "description": "地下2階精肉・加工肉",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B2"
+    ]
+  },
+  {
+    "tenant_id": "b2f-006",
+    "name": "味噌蔵善兵衛",
+    "floor": "B2F",
+    "category": "調味料・だし",
+    "description": "地下2階調味料・だし",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B2"
+    ]
+  },
+  {
+    "tenant_id": "b2f-007",
+    "name": "五平とうふ",
+    "floor": "B2F",
+    "category": "豆腐",
+    "description": "地下2階豆腐",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B2"
+    ]
+  },
+  {
+    "tenant_id": "b2f-008",
+    "name": "やおはる",
+    "floor": "B2F",
+    "category": "野菜・果物",
+    "description": "地下2階野菜・果物",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B2"
+    ]
+  },
+  {
+    "tenant_id": "b2f-009",
+    "name": "丸青",
+    "floor": "B2F",
+    "category": "鮮魚・塩干物",
+    "description": "地下2階鮮魚・塩干物",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B2"
+    ]
+  },
+  {
+    "tenant_id": "b2f-010",
+    "name": "川吉",
+    "floor": "B2F",
+    "category": "鮮魚・塩干物",
+    "description": "地下2階鮮魚・塩干物",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_B2"
+    ]
+  },
+  {
+    "tenant_id": "r-001",
+    "name": "ゴルフテラス",
+    "floor": "R",
+    "category": "サービス・施設",
+    "description": "屋上サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_R"
+    ]
+  },
+  {
+    "tenant_id": "1f-054",
+    "name": "フィオリーレ",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0104-3492",
+    "inquiry_extension": "01043492",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "1f-055",
+    "name": "オーロラル",
+    "floor": "1F",
+    "category": "アクセサリー",
+    "description": "1階アクセサリー",
+    "representative_phone": "03-0104-3492",
+    "inquiry_extension": "01043492",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-049",
+    "name": "スケッチライン",
+    "floor": "3F",
+    "category": "キャリアスタイル",
+    "description": "3階キャリアスタイル",
+    "representative_phone": "03-0212-7776",
+    "inquiry_extension": "02127776",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-050",
+    "name": "ジュネ",
+    "floor": "3F",
+    "category": "キャリアスタイル",
+    "description": "3階キャリアスタイル",
+    "representative_phone": "03-0233-6609",
+    "inquiry_extension": "02336609",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "3f-051",
+    "name": "アトリエ ビズ",
+    "floor": "3F",
+    "category": "婦人雑貨",
+    "description": "3階婦人雑貨。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-044",
+    "name": "ベルトランモラン",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0143-9039",
+    "inquiry_extension": "01439039",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-045",
+    "name": "ルシアンボネ",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0143-9039",
+    "inquiry_extension": "01439039",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-046",
+    "name": "スウェイスウェイ/ノールダム",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0166-8618",
+    "inquiry_extension": "01668618",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-047",
+    "name": "ロレンツァ ガッティ",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0229-5117",
+    "inquiry_extension": "02295117",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-048",
+    "name": "グレイスエレガンス(アルティーノ/ヴェルデ42/ガンマ)",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0118-8714",
+    "inquiry_extension": "01188714",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "4f-049",
+    "name": "レスカル",
+    "floor": "4F",
+    "category": "婦人服",
+    "description": "4階婦人服",
+    "representative_phone": "03-0200-3300",
+    "inquiry_extension": "02003300",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-041",
+    "name": "アトリエメイド パターンオーダー",
+    "floor": "5F",
+    "category": "ドレスアップラウンジ",
+    "description": "5階ドレスアップラウンジ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-042",
+    "name": "鞄・革小物・ベルト・スーツケース",
+    "floor": "5F",
+    "category": "紳士雑貨 靴・鞄 旅行用品",
+    "description": "5階紳士雑貨 靴・鞄 旅行用品。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "5f-043",
+    "name": "紳士用品・紳士靴下・ハンカチ",
+    "floor": "5F",
+    "category": "紳士雑貨 靴・鞄 旅行用品",
+    "description": "5階紳士雑貨 靴・鞄 旅行用品。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-050",
+    "name": "クラウドレスト",
+    "floor": "6F",
+    "category": "寝具・婦人紳士ナイトウェア",
+    "description": "6階寝具・婦人紳士ナイトウェア",
+    "representative_phone": "03-0175-2975",
+    "inquiry_extension": "01752975",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-051",
+    "name": "エアーコンディショニングショップ",
+    "floor": "6F",
+    "category": "寝具・婦人紳士ナイトウェア",
+    "description": "6階寝具・婦人紳士ナイトウェア",
+    "representative_phone": "03-0182-5586",
+    "inquiry_extension": "01825586",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-052",
+    "name": "川瀬スリープナビ",
+    "floor": "6F",
+    "category": "寝具・婦人紳士ナイトウェア",
+    "description": "6階寝具・婦人紳士ナイトウェア",
+    "representative_phone": "03-0182-5586",
+    "inquiry_extension": "01825586",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "brand-011",
+    "name": "ノーヴァゴルフ",
+    "floor": "6F",
+    "category": "ゴルフ・スポーツ・ゴルフ用品",
+    "description": "6階ゴルフ・スポーツ・ゴルフ用品",
+    "representative_phone": "03-0132-4936",
+    "inquiry_extension": "01324936",
+    "keywords": [
+      "ゴルフウェア"
+    ],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-053",
+    "name": "スリムエ(ベルフィーナ)",
+    "floor": "6F",
+    "category": "ランジェリー",
+    "description": "6階ランジェリー",
+    "representative_phone": "03-0113-6849",
+    "inquiry_extension": "01136849",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-054",
+    "name": "ラウロ(フェリーヌ)",
+    "floor": "6F",
+    "category": "ランジェリー",
+    "description": "6階ランジェリー。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-055",
+    "name": "玩具・ベビー用品",
+    "floor": "6F",
+    "category": "ベビー・子供服・子供洋品・玩具",
+    "description": "6階ベビー・子供服・子供洋品・玩具。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-056",
+    "name": "Blanc Noir(ブランノワール)",
+    "floor": "6F",
+    "category": "婦人フォーマル",
+    "description": "6階婦人フォーマル",
+    "representative_phone": "03-0241-9593",
+    "inquiry_extension": "02419593",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-041",
+    "name": "テーブルライフ(和食器、洋食器、特選和食器、キッチン用品、スリッパ)",
+    "floor": "7F",
+    "category": "テーブルライフ",
+    "description": "7階テーブルライフ。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-042",
+    "name": "タオルノートラボbyタオルアーカイブ",
+    "floor": "7F",
+    "category": "バス&リラックス",
+    "description": "7階バス&リラックス",
+    "representative_phone": "03-0235-7355",
+    "inquiry_extension": "02357355",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-043",
+    "name": "ごはんの広場",
+    "floor": "7F",
+    "category": "ドッグフード専門店",
+    "description": "7階ドッグフード専門店",
+    "representative_phone": "03-0208-6284",
+    "inquiry_extension": "02086284",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-044",
+    "name": "ときどき Gift Lounge",
+    "floor": "7F",
+    "category": "リビング・家具",
+    "description": "7階リビング・家具。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-045",
+    "name": "ホクトサドル",
+    "floor": "7F",
+    "category": "リビング・家具",
+    "description": "7階リビング・家具",
+    "representative_phone": "03-0217-9641",
+    "inquiry_extension": "02179641",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-046",
+    "name": "シルクロードラグ",
+    "floor": "7F",
+    "category": "リビング・家具",
+    "description": "7階リビング・家具。直通電話はなく、大代表から呼び出し",
+    "representative_phone": "03-0100-1000",
+    "inquiry_extension": "01001000",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "7f-047",
+    "name": "ソランジュ",
+    "floor": "7F",
+    "category": "商品券・ギフトサロン",
+    "description": "7階商品券・ギフトサロン",
+    "representative_phone": "03-0115-7595",
+    "inquiry_extension": "01157595",
+    "keywords": [],
+    "source_ids": [
+      "SRC_SERVICES_TEL_ORDER_SHOP_CONTACT"
+    ]
+  },
+  {
+    "tenant_id": "6f-057",
+    "name": "カフェ モンテリーナ",
+    "floor": "6F",
+    "category": "カフェ・イートイン",
+    "description": "6階カフェ・イートイン",
+    "representative_phone": "03-0133-5309",
+    "inquiry_extension": "01335309",
+    "keywords": [],
+    "source_ids": [
+      "SRC_RESTAURANT",
+      "SRC_RESTAURANT_03"
+    ]
+  },
+  {
+    "tenant_id": "jewelry_watch",
+    "name": "宝飾・時計サロン",
+    "floor": "4F",
+    "category": "宝飾・時計サロン",
+    "description": "4階宝飾・時計サロン",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "時計",
+      "時計修理",
+      "宝飾時計サロン"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_4F"
+    ]
+  },
+  {
+    "tenant_id": "mens_floor",
+    "name": "紳士服・ドレスアップラウンジ",
+    "floor": "5F",
+    "category": "ドレスアップラウンジ",
+    "description": "5階ドレスアップラウンジ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "紳士服",
+      "紳士靴",
+      "革靴",
+      "スーツ",
+      "ドレスアップラウンジ"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_5F"
+    ]
+  },
+  {
+    "tenant_id": "restaurant_city",
+    "name": "レストランシティMIDORINO",
+    "floor": "8F",
+    "category": "レストランシティ MIDORINO",
+    "description": "8階レストランシティ MIDORINO",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "レストラン街",
+      "食事",
+      "レストランシティ"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_8F"
+    ]
+  },
+  {
+    "tenant_id": "1f-svc-001",
+    "name": "専用エレベーター",
+    "floor": "1F",
+    "category": "サービス・施設",
+    "description": "1階中央エレベーター（カステリーニ横）。地下1階〜屋上に停止。お体の不自由なお客様・ご高齢のお客様・ベビーカーご利用のお客様専用。地下2階へは従業員が案内",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "エレベーター",
+      "車椅子",
+      "車いす",
+      "障がい者",
+      "バリアフリー",
+      "ベビーカー"
+    ],
+    "source_ids": [
+      "SRC_SERVICES_SUPPORT",
+      "SRC_SERVICES_CHILDREN"
+    ]
+  },
+  {
+    "tenant_id": "1f-svc-002",
+    "name": "総合案内所・さくら橋口案内所",
+    "floor": "1F",
+    "category": "サービス・施設",
+    "description": "1階。店内のご案内、車椅子・歩行車・ベビーカーの貸し出し",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "案内所",
+      "インフォメーション",
+      "車椅子",
+      "歩行車",
+      "ベビーカー",
+      "貸し出し"
+    ],
+    "source_ids": [
+      "SRC_SERVICES_GENERALINFO",
+      "SRC_SERVICES_SUPPORT",
+      "SRC_SERVICES_CHILDREN"
+    ]
+  },
+  {
+    "tenant_id": "r-svc-001",
+    "name": "礼拝室",
+    "floor": "R",
+    "category": "サービス・施設",
+    "description": "屋上サービス・施設",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "礼拝",
+      "お祈り",
+      "祈祷室"
+    ],
+    "source_ids": [
+      "SRC_FLOOR_MAP_FLOOR_R"
+    ]
+  },
+  {
+    "tenant_id": "all-svc-001",
+    "name": "無料Wi-Fi（JDMC_Wi-Fi）",
+    "floor": null,
+    "category": "サービス・施設",
+    "description": "全館で無料Wi-Fiを提供。各階エスカレーター近くのフロアマップの二次元バーコードを読み取るか、端末のWi-Fi設定でJDMC_Wi-Fiを選ぶ",
+    "representative_phone": null,
+    "inquiry_extension": null,
+    "keywords": [
+      "Wi-Fi",
+      "WiFi",
+      "ワイファイ",
+      "インターネット",
+      "無線LAN"
+    ],
+    "source_ids": [
+      "SRC_JDMC_POINT_FAQ"
+    ]
+  }
+]

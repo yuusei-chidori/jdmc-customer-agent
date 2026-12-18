@@ -1,0 +1,401 @@
+# Canonical record of project decisions. Maintained with $manage-decision-register.
+# Status: open | proposed | decided | validated | deferred | rejected
+decisions:
+  - decision_id: AGENT-001
+    category: agent
+    title: Do not add a search automatically when the planner skips one
+    status: decided
+    decided_on: 2026-09-30
+    value: >-
+      The agent never injects a default tool call. Searching is improved through the
+      planner guide, argument schemas and vague-query repair, and scored by the grounding gate.
+    rationale: >-
+      Every tool call must come from the plan, so the evaluation measures what the planner
+      actually decided.
+    alternatives:
+      - Retry with a shorter keyword, then run the default search for the route
+    impacted_files:
+      - src/jdmc_customer_agent/agent/planner.py
+      - README.md
+    acceptance_criteria:
+      - No code path adds a tool call that is not in the planner output
+
+  - decision_id: AGENT-002
+    category: agent
+    title: Route in-store services, product requests, small talk and empty results explicitly
+    status: decided
+    decided_on: 2026-12-16
+    value: >-
+      In-store facilities and services (baby room, elevator, information desks and so on) are
+      searched with search_tenants; search_nearby_facilities is only for places outside the
+      store. A request by product, dish or purpose searches the sales floor that carries it
+      instead of asking back. Thanks and greetings go to the small_talk route, which calls no
+      tool and answers in one line. When a search returns nothing, the answer says it was not
+      found (取り扱い・該当はないようです) instead of asking for a brand name. Search treats
+      spelling variants (子ども/子供, オムツ/おむつ, 車いす/車椅子, 障がい/障害) as one word, and a
+      floor or category list without a search word returns up to 20 records.
+    rationale: >-
+      Trial questions showed these as the main failure causes: in-store services sent to the
+      nearby search, product and list requests answered with a question back, small talk
+      refused, and "not found" answered with a question back.
+    alternatives:
+      - Add a fallback store search when the nearby search finds nothing (rejected; AGENT-001)
+      - Reply to small talk with a fixed sentence (rejected; greetings and thanks need
+        different replies)
+    impacted_files:
+      - agent/config/routing.yaml
+      - agent/config/tool_descriptions.yaml
+      - agent/config/few_shot.json
+      - agent/prompts/planner.md
+      - agent/prompts/system.md
+      - src/jdmc_customer_agent/agent/runtime.py
+      - src/jdmc_customer_agent/schemas/models.py
+      - src/jdmc_customer_agent/tools/knowledge.py
+    acceptance_criteria:
+      - The trial_stage1 golden cases improve on the six-model formal evaluation
+      - The other golden cases stay within noise
+
+  - decision_id: MODEL-001
+    category: model
+    title: Use local Ollama models only
+    status: validated
+    decided_on: 2026-09-30
+    value: The agent, judge, embedding and improvement-proposer models all run locally through Ollama.
+    rationale: No API keys or cloud services; everything runs on a single local machine.
+    alternatives:
+      - A cloud model for the improvement proposer
+    impacted_files:
+      - src/jdmc_customer_agent/common/settings.py
+      - src/jdmc_customer_agent/providers/ollama.py
+    acceptance_criteria:
+      - Every formal baseline records Ollama model identities only
+    evidence:
+      - tests/test_ollama.py
+
+  - decision_id: MODEL-002
+    category: model
+    title: Default agent model is gemma4:26b
+    status: decided
+    decided_on: 2026-10-01
+    value: gemma4:26b replaces qwen3:1.7b as the default agent model.
+    rationale: >-
+      It scored highest among the reference models in formal comparisons and is reproducible at
+      temperature 0 with a fixed seed; gpt-oss:20b is not reproducible between identical runs.
+    alternatives:
+      - gpt-oss:20b
+      - qwen3:30b
+    impacted_files:
+      - src/jdmc_customer_agent/common/settings.py
+    acceptance_criteria:
+      - gemma4:26b has the highest Outcome PASS in the six-model comparison
+
+  - decision_id: MODEL-003
+    category: model
+    title: Compare six mid-size reference agent models
+    status: decided
+    decided_on: 2026-11-03
+    value: >-
+      The six reference agent models are gemma4:26b, gpt-oss:20b, qwen3:30b, qwen3.6:35b-a3b,
+      mistral-small3.2:24b and gemma4:12b (MODEL-004). Small models such as qwen3:1.7b are not
+      used as agent models; qwen3:1.7b stays installed as the judge so scores remain comparable.
+    rationale: >-
+      Small models are no longer realistic choices for this task. Each family is represented by
+      the largest model that loads in 48 GB of memory with the current Ollama; Mistral Small 3.2
+      (24B) is used because no official Ollama build of a newer Mistral Small fits.
+    alternatives:
+      - A larger community build of a newer Mistral Small (does not fit in 48 GB of memory)
+      - Switch the judge as well (rejected; every score would move)
+    impacted_files:
+      - Makefile
+      - AGENTS.md
+      - README.md
+    acceptance_criteria:
+      - REFERENCE_MODELS in the Makefile lists the six models
+
+  - decision_id: MODEL-004
+    category: model
+    title: Include gemma4:12b to test for Gemma overfitting
+    status: decided
+    decided_on: 2026-11-04
+    value: >-
+      The sixth reference agent model is gemma4:12b, a smaller model of the same family as the
+      default agent model.
+    rationale: >-
+      The planner prompts were tuned on gemma4:26b over the first golden cases. A smaller model
+      of the same family shows whether the golden set and prompts favour Gemma: if they did, both
+      Gemma models would score clearly higher on the original cases than on the later ones.
+    alternatives:
+      - gemma3:27b (previous generation; differs from gemma4:26b in more than size)
+      - Add gemma4:12b as a seventh model (rejected; the lineup stays at six)
+    impacted_files:
+      - Makefile
+      - AGENTS.md
+      - README.md
+    acceptance_criteria:
+      - REFERENCE_MODELS in the Makefile includes gemma4:12b
+
+  - decision_id: EVAL-001
+    category: evaluation
+    title: Split the golden set into working and hidden cases
+    status: validated
+    decided_on: 2026-09-30
+    value: >-
+      The improvement proposer sees only working-set failures; a candidate must not lose
+      hidden-set passes. The split is deterministic, stratified by category and committed in
+      eval/datasets/splits/golden_v001.json (224 working / 95 hidden). Cases added later are
+      split on their own so earlier assignments never move.
+    rationale: Prevents tuning the agent to the exact questions it is scored on.
+    alternatives:
+      - Use all cases for both proposing and judging
+      - Re-split all cases whenever cases are added (rejected; cases would move between sets)
+    impacted_files:
+      - eval/datasets/splits/golden_v001.json
+      - src/jdmc_customer_agent/improvement/loop.py
+    acceptance_criteria:
+      - The committed split equals the generator output
+    evidence:
+      - tests/test_improvement_loop.py
+
+  - decision_id: EVAL-002
+    category: evaluation
+    title: A corrected vague-query repair is a valid tool call
+    status: validated
+    decided_on: 2026-10-01
+    value: >-
+      A plan rejected only for a vague search query and then corrected by the model is not
+      counted as an invalid tool call; it is recorded as vague_query_repair_count.
+    rationale: The rejection is a harness guardrail working as designed, not a model error.
+    impacted_files:
+      - src/jdmc_customer_agent/agent/planner.py
+      - src/jdmc_customer_agent/schemas/models.py
+    acceptance_criteria:
+      - invalid_tool_call_count excludes corrected vague-query repairs
+
+  - decision_id: EVAL-003
+    category: evaluation
+    title: Score answer shapes with fixed answers by structure, not by the judge
+    status: validated
+    decided_on: 2026-10-23
+    value: >-
+      Clarification cases pass when the agent chooses clarification without searching.
+      Unknown-or-unsupported cases pass when the answer refuses and states no floor, number
+      or date absent from the question, tool results and snapshot date.
+    rationale: >-
+      The small judge model rejected correct clarifications and refusals and accepted an
+      invented answer.
+    impacted_files:
+      - src/jdmc_customer_agent/evaluation/offline.py
+      - src/jdmc_customer_agent/evaluation/facts.py
+    acceptance_criteria:
+      - Judge disagreements are recorded as JUDGE_REJECTED_* or JUDGE_ACCEPTED_* causes
+    evidence:
+      - tests/test_facts.py
+
+  - decision_id: EVAL-004
+    category: evaluation
+    title: Require place names from the expected facts, and record the Ollama version
+    status: decided
+    decided_on: 2026-12-16
+    value: >-
+      When an expected fact names an in-store facility (data category サービス・施設) or a nearby
+      facility (for example the baby room or a station), the answer must name it too, unless the
+      question already does; a station name with or without its rail-operator prefix counts as
+      the same. The decline check also accepts 「該当…はないようです」. Formal manifests record the
+      Ollama server version in runtime.ollama_version.
+    rationale: >-
+      The grader passed answers that said they could not confirm the place only because they
+      mentioned the floor. Ollama can update itself and change answer wording with identical
+      model files, so the server version must be recorded.
+    alternatives:
+      - Require every tenant name in the facts (rejected; too many short names would match by
+        accident)
+    impacted_files:
+      - src/jdmc_customer_agent/evaluation/facts.py
+      - src/jdmc_customer_agent/evaluation/baselines.py
+      - src/jdmc_customer_agent/providers/ollama.py
+      - src/jdmc_customer_agent/cli/main.py
+    acceptance_criteria:
+      - New formal manifests contain runtime.ollama_version
+      - tests/test_facts.py covers the place check
+
+  - decision_id: DATA-001
+    category: data
+    title: Answer only from the fictional store knowledge base with a fixed 2026-11-01 snapshot
+    status: decided
+    decided_on: 2026-11-03
+    value: >-
+      data/ is the knowledge base of the fictional store JDMC百貨店 (floor guide, contact list,
+      events, in-store services and nearby facilities, including parking). Every record keeps
+      source_ids that resolve in eval/datasets/source_catalog.json. The fixed current date is
+      2026-11-01, the knowledge snapshot.
+    rationale: >-
+      Answers may rely only on the store's knowledge base, and a fixed snapshot date keeps the
+      expected answers stable.
+    alternatives:
+      - Include third-party sources such as station or map services (rejected)
+    impacted_files:
+      - data/
+      - eval/datasets/source_catalog.json
+      - src/jdmc_customer_agent/common/settings.py
+      - src/jdmc_customer_agent/schemas/models.py
+      - agent/config/
+    acceptance_criteria:
+      - Every tenant, event and facility has source_ids found in source_catalog.json
+      - AGENT_CURRENT_DATE defaults to 2026-11-01
+
+  - decision_id: DATA-002
+    category: evaluation
+    title: Use golden_v001 (319 cases) as the evaluation set
+    status: decided
+    decided_on: 2026-11-03
+    value: >-
+      golden_v001 has 319 cases, including cases taken from trial questions (tag trial_stage1),
+      cases for in-store services and a small_talk category. A person reviews every row
+      (eval/datasets/review/golden_v001_review.csv) before it is used. Every expected answer must
+      be reachable from data/ without guessing; a product question with no product data expects
+      guidance to the sales floor that carries it, and answering "I can't confirm that" is wrong
+      when the store offers the service. The improvement loop uses splits/golden_v001.json
+      (EVAL-001).
+    rationale: >-
+      Enough cases per category to tell a real change from noise, and cases for the questions
+      real users ask.
+    alternatives:
+      - Score trial questions separately (rejected; the formal comparison would not see them)
+    impacted_files:
+      - eval/datasets/golden_v001.jsonl
+      - eval/datasets/splits/golden_v001.json
+      - eval/datasets/review/golden_v001_review.csv
+      - src/jdmc_customer_agent/cli/main.py
+      - src/jdmc_customer_agent/evaluation/dataset.py
+      - src/jdmc_customer_agent/improvement/loop.py
+    acceptance_criteria:
+      - Formal baselines record dataset_version golden_v001
+      - The dataset loader checks the category and difficulty counts
+      - Every case cites a source in source_catalog.json
+
+  - decision_id: IMPROVE-001
+    category: improvement
+    title: Promote loop candidates only through a separate reviewed PR
+    status: validated
+    decided_on: 2026-10-02
+    value: >-
+      The self-improvement loop never writes to agent/. A person reviews an accepted
+      candidate, removes accidental edits, and promotes it in its own PR with a six-model
+      formal evaluation.
+    rationale: Loop scores are measured on the default model only and can differ from the promoted text.
+    impacted_files:
+      - src/jdmc_customer_agent/improvement/loop.py
+    acceptance_criteria:
+      - Every promoted candidate has a formal six-model evaluation summarised in its PR
+    evidence:
+      - tests/test_improvement_loop.py
+
+  - decision_id: TRIAL-001
+    category: evaluation
+    title: Staff trial chat page with review, personal-data filter and 90-day logs
+    status: decided
+    decided_on: 2026-11-04
+    value: >-
+      The staff trial runs `trial-server`: a chat page (/) and a review page (/review) served
+      with the Python standard library. It answers only loopback and private (office network)
+      addresses and refuses to bind to a public address. Phone numbers and email addresses are
+      blanked before the question reaches the agent and before anything is saved; numbers
+      published in the store data are kept. Each question, answer, search calls and results,
+      latency, model, harness version, date and data folder are saved in
+      trial-logs/trial.sqlite3 (never committed). Reviewers mark each answer correct, wrong or
+      dangerous and may type the right answer. Records older than 90 days are deleted at
+      start-up, every hour while the server runs, and by `trial-purge`. A question whose nearest
+      golden question has cosine similarity below 0.65 (qwen3-embedding:0.6b) is flagged as
+      unfamiliar; OOD_THRESHOLD overrides it. `trial-export` writes reviewed records as golden
+      candidates for a person to check; nothing is added to the golden set automatically.
+    rationale: >-
+      Staff-only shadow mode with no personal data and logs deleted after 90 days. Success is at
+      least 90 percent correct, no dangerous answers and a typical answer under 5 seconds. The
+      0.65 cutoff sits in the low tail of nearest-neighbour similarity among golden questions, so
+      it flags off-topic questions and in-scope questions the golden set does not cover yet. The
+      flag only marks questions for review and does not change any answer.
+    alternatives:
+      - A web framework such as FastAPI (rejected; adds dependencies for two pages)
+      - Keep logs until manually deleted (rejected; the limit is 90 days)
+      - Leave the unfamiliar flag off during the trial (rejected; reviewers need it)
+    impacted_files:
+      - src/jdmc_customer_agent/trial/
+      - src/jdmc_customer_agent/cli/main.py
+      - src/jdmc_customer_agent/common/settings.py
+      - .gitignore
+      - README.md
+    acceptance_criteria:
+      - Clients outside loopback and private ranges get 403; a public bind address is refused
+      - No personal phone number or email address is stored or sent to the agent
+      - Evaluations refuse AGENT_DATA_DIR other than data/
+    evidence:
+      - tests/test_trial.py
+
+  - decision_id: TRIAL-002
+    category: evaluation
+    title: Run an owner-only trial stage first, with a separate trial data folder
+    status: decided
+    decided_on: 2026-11-04
+    value: >-
+      The trial has two stages. In stage 1 one person acts as both tester and reviewer on their
+      own machine, with `trial-server` bound to 127.0.0.1, the default agent model, the real date
+      (AGENT_CURRENT_DATE=today) and the 0.65 unfamiliar-question cutoff. Data that is newer than
+      the golden snapshot (for example events published after 2026-11-01) goes into a separate
+      folder selected with AGENT_DATA_DIR; data/ and the golden set stay unchanged. Stage 1 aims
+      for at least 100 reviewed questions with roughly the golden category mix and uses the
+      TRIAL-001 success targets. Stage 2 (staff) is decided after stage 1 is analysed.
+    rationale: >-
+      Testing alone first finds obvious problems before staff time is spent. With the real date,
+      questions about current events would fail for missing data rather than agent behaviour, so
+      newer data is needed; a separate folder keeps evaluations reproducible. 100 questions give
+      a correct rate to within about 6 points.
+    alternatives:
+      - Use data/ unchanged (rejected; current events would be missing)
+      - Start with staff testers immediately (rejected)
+    impacted_files:
+      - docs/trial/stage1-guide.md
+      - src/jdmc_customer_agent/cli/main.py
+      - README.md
+    acceptance_criteria:
+      - data/ and the golden set are unchanged; evaluations refuse any other data folder
+      - At the end of stage 1 the log holds at least 100 reviewed questions and is exported
+
+  - decision_id: DELIVERY-001
+    category: delivery
+    title: Every PR follows implement, evaluate, commit, open
+    status: decided
+    decided_on: 2026-10-01
+    value: >-
+      Each PR is implemented, then evaluated (a six-model formal evaluation for changes to
+      agent/, src/, scoring or golden data, tagged with a new harness version before the
+      evaluation starts), then committed and opened. The PR description reports the finished
+      evaluation: a summary, the results table, findings including losses and noise, and a test
+      plan. Documentation-only changes explain why no model evaluation was needed.
+    rationale: Reviewers read results that were measured, not predicted.
+    impacted_files:
+      - .agents/skills/deliver-pr/SKILL.md
+    acceptance_criteria:
+      - No PR that changes agent/, src/ or golden data is opened before its evaluation finishes
+
+  - decision_id: SKILL-001
+    category: tooling
+    title: Keep one copy of each project skill for both Claude Code and Codex
+    status: decided
+    decided_on: 2026-09-30
+    value: >-
+      Skills live in .agents/skills/<name>/ with SKILL.md and agents/openai.yaml for Codex.
+      .claude/skills/<name> is a symlink to the same directory for Claude Code. AGENTS.md
+      holds project facts for both tools; CLAUDE.md imports it.
+    rationale: One source of truth avoids the two formats drifting apart.
+    alternatives:
+      - Separate copies per tool
+    impacted_files:
+      - .agents/skills/
+      - .claude/skills/
+      - AGENTS.md
+      - CLAUDE.md
+    acceptance_criteria:
+      - Every skill passes the skill validation tests
+      - Every .agents/skills entry has a matching .claude/skills symlink
+    evidence:
+      - tests/test_skills.py

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Eval Failures"
+  short_description: "Explain score changes case by case"
+  default_prompt: "Use $analyze-eval-failures to explain why this evaluation run failed or changed."

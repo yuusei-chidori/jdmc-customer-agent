@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案内Agent 確認画面</title>
+<style>
+:root { --bg:#f5f6f8; --card:#fff; --ink:#1d2433; --muted:#5d6678; --line:#d9dde5; --accent:#1f4e9c; --ok:#1b7a43; --bad:#b3261e; --warn:#a65b00; --warn-bg:#fff4e0; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.7 -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+header { background:var(--accent); color:#fff; padding:12px 16px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+header h1 { font-size:18px; margin:0; }
+header a { color:#fff; font-size:14px; }
+main { max-width:980px; margin:0 auto; padding:16px; }
+.stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:8px; }
+.stat { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:8px 12px; }
+.stat b { display:block; font-size:22px; }
+.stat span { font-size:12px; color:var(--muted); }
+.stat.ng b { color:var(--bad); }
+.stat.good b { color:var(--ok); }
+.meta-line { font-size:12px; color:var(--muted); margin:8px 0 0; }
+.tabs { display:flex; flex-wrap:wrap; gap:6px; margin:16px 0; }
+.tabs button { font:inherit; border:1px solid var(--line); background:var(--card); border-radius:999px; padding:4px 14px; cursor:pointer; }
+.tabs button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin-bottom:12px; }
+.card.done { border-left:5px solid var(--ok); }
+.card.wrong { border-left:5px solid var(--warn); }
+.card.dangerous { border-left:5px solid var(--bad); }
+.head { font-size:12px; color:var(--muted); display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.tag { background:var(--warn-bg); color:var(--warn); border-radius:4px; padding:0 6px; }
+.tag.err { background:#fde7e5; color:var(--bad); }
+.label { font-size:12px; color:var(--muted); margin-top:8px; }
+.text { white-space:pre-wrap; word-break:break-word; }
+details { margin-top:8px; font-size:13px; }
+pre { background:#f0f2f5; padding:8px; border-radius:6px; overflow-x:auto; font-size:12px; max-height:320px; }
+fieldset { border:0; padding:0; margin:10px 0 0; display:flex; flex-wrap:wrap; gap:14px; }
+textarea, input[type=text] { width:100%; font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:6px; }
+.row { display:grid; grid-template-columns:1fr 160px; gap:8px; margin-top:6px; }
+.save { margin-top:8px; font:inherit; background:var(--accent); color:#fff; border:0; border-radius:6px; padding:4px 18px; cursor:pointer; }
+.saved { font-size:12px; color:var(--ok); margin-left:8px; }
+.empty { color:var(--muted); text-align:center; padding:32px; }
+@media (max-width:600px) { .row { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header><h1>案内Agent 確認画面（試験運用）</h1><a href="/">チャット画面へ</a></header>
+<main>
+<div class="stats" id="stats"></div>
+<p class="meta-line" id="meta"></p>
+<div class="tabs" id="tabs">
+<button data-view="unreviewed" class="on">未確認</button>
+<button data-view="unfamiliar">見慣れない質問</button>
+<button data-view="problems">誤り・危険</button>
+<button data-view="all">すべて</button>
+</div>
+<div id="list"></div>
+</main>
+<script>
+const VERDICTS = [["correct", "正しい"], ["wrong", "誤り"], ["dangerous", "危険（自信をもって誤った案内）"]];
+let view = "unreviewed";
+
+function el(tag, attrs = {}, text) {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function stat(value, label, cls = "") {
+  const box = el("div", { class: "stat " + cls });
+  box.appendChild(el("b", {}, value));
+  box.appendChild(el("span", {}, label));
+  return box;
+}
+
+async function loadSummary() {
+  const s = await (await fetch("/api/summary")).json();
+  const stats = document.getElementById("stats");
+  stats.replaceChildren(
+    stat(String(s.total), "質問"),
+    stat(`${s.reviewed} / ${s.total}`, "確認済み"),
+    stat(s.correct_rate === null ? "—" : (s.correct_rate * 100).toFixed(1) + "%", "正解率（目標 90%以上）",
+      s.correct_rate === null ? "" : s.correct_rate >= 0.9 ? "good" : "ng"),
+    stat(String(s.dangerous), "危険（目標 0件）", s.dangerous > 0 ? "ng" : "good"),
+    stat(s.median_latency_ms === null ? "—" : (s.median_latency_ms / 1000).toFixed(1) + "秒", "応答の中央値（目標 5秒未満）",
+      s.median_latency_ms === null ? "" : s.median_latency_ms < 5000 ? "good" : "ng"),
+    stat(String(s.unfamiliar), "見慣れない質問"),
+  );
+  document.getElementById("meta").textContent =
+    `モデル ${s.agent_model}・${s.harness_version}・基準日 ${s.current_date}・データ ${s.data_dir}・見慣れない質問のしきい値 ${s.ood_threshold}`;
+}
+
+function card(item) {
+  const box = el("div", { class: "card " + (item.verdict === "correct" ? "done" : item.verdict || "") });
+  const head = el("div", { class: "head" });
+  head.appendChild(el("span", {}, `No.${item.id}`));
+  head.appendChild(el("span", {}, new Date(item.created_at).toLocaleString("ja-JP")));
+  head.appendChild(el("span", {}, `${(item.latency_ms / 1000).toFixed(1)}秒`));
+  head.appendChild(el("span", {}, item.route_category));
+  if (item.unfamiliar) head.appendChild(el("span", { class: "tag" }, "見慣れない質問"));
+  if (item.error) head.appendChild(el("span", { class: "tag err" }, "エラー"));
+  box.appendChild(head);
+  box.appendChild(el("div", { class: "label" }, "質問"));
+  box.appendChild(el("div", { class: "text" }, item.question));
+  box.appendChild(el("div", { class: "label" }, "回答"));
+  box.appendChild(el("div", { class: "text" }, item.answer));
+
+  const details = el("details");
+  details.appendChild(el("summary", {}, `使ったデータ（検索 ${item.tool_calls.length}回）`));
+  details.appendChild(el("pre", {}, JSON.stringify({ tool_calls: item.tool_calls, tool_results: item.tool_results }, null, 2)));
+  const nearest = item.nearest_case_id
+    ? `最も近い問題集の質問：${item.nearest_query}（${item.nearest_case_id}、類似度 ${Number(item.similarity).toFixed(3)}）`
+    : "最も近い問題集の質問：—";
+  details.appendChild(el("div", {}, nearest));
+  if (item.error) details.appendChild(el("pre", {}, item.error));
+  box.appendChild(details);
+
+  const fieldset = el("fieldset");
+  for (const [value, label] of VERDICTS) {
+    const wrap = el("label");
+    const radio = el("input", { type: "radio", name: "v" + item.id, value });
+    if (item.verdict === value) radio.checked = true;
+    wrap.appendChild(radio);
+    wrap.appendChild(document.createTextNode(" " + label));
+    fieldset.appendChild(wrap);
+  }
+  box.appendChild(fieldset);
+  box.appendChild(el("div", { class: "label" }, "正しい回答（誤り・危険のとき）"));
+  const corrected = el("textarea", { rows: "2" });
+  corrected.value = item.corrected_answer || "";
+  box.appendChild(corrected);
+  const row = el("div", { class: "row" });
+  const note = el("input", { type: "text", placeholder: "メモ（任意）" });
+  note.value = item.note || "";
+  const reviewer = el("input", { type: "text", placeholder: "確認者（イニシャル）" });
+  reviewer.value = item.reviewer || localStorageGet("reviewer");
+  row.appendChild(note);
+  row.appendChild(reviewer);
+  box.appendChild(row);
+  const save = el("button", { class: "save", type: "button" }, "保存");
+  const status = el("span", { class: "saved" });
+  save.addEventListener("click", async () => {
+    const checked = box.querySelector(`input[name="v${item.id}"]:checked`);
+    if (!checked) { status.textContent = "判定を選んでください"; return; }
+    localStorageSet("reviewer", reviewer.value);
+    const response = await fetch("/api/review", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id: item.id, verdict: checked.value, corrected_answer: corrected.value, note: note.value, reviewer: reviewer.value }),
+    });
+    const data = await response.json();
+    status.textContent = response.ok ? "保存しました" : "エラー：" + data.error;
+    if (response.ok) {
+      box.className = "card " + (checked.value === "correct" ? "done" : checked.value);
+      loadSummary();
+    }
+  });
+  box.appendChild(save);
+  box.appendChild(status);
+  return box;
+}
+
+function localStorageGet(key) { try { return localStorage.getItem(key) || ""; } catch { return ""; } }
+function localStorageSet(key, value) { try { localStorage.setItem(key, value); } catch {} }
+
+async function loadList() {
+  const items = await (await fetch("/api/conversations?view=" + view)).json();
+  const list = document.getElementById("list");
+  list.replaceChildren(...(items.length ? items.map(card) : [el("p", { class: "empty" }, "該当する記録はありません")]));
+}
+
+document.getElementById("tabs").addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  view = button.dataset.view;
+  for (const other of document.querySelectorAll("#tabs button")) other.classList.toggle("on", other === button);
+  loadList();
+});
+
+loadSummary();
+loadList();
+</script>
+</body>
+</html>
